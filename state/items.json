@@ -5084,6 +5084,7 @@
   "first_seen": "2026-11-21",
   "kind": "read",
   "published": "2026-11-20",
+  "shown": "2026-11-22",
   "snippet": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing access to the agent's underlying runtime. This enables security teams to detect risks like rogue…",
   "source": "google-developers-ai",
   "status": "passed",
@@ -6046,6 +6047,7 @@
   "first_seen": "2026-11-21",
   "kind": "read",
   "published": "2026-11-20",
+  "shown": "2026-11-22",
   "snippet": "How to build agents that consider time constraints and keep working while waiting for user input",
   "source": "openai-developer",
   "status": "passed",
@@ -6984,6 +6986,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "arize-phoenix: v22.0.0"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.1": {
+  "first_seen": "2026-11-22",
+  "kind": "release",
+  "published": "2026-11-21",
+  "snippet": "22.0.1 (2026-11-21) Bug Fixes server: stop cancelled loader batches from freezing the server ( #18111 ) ( d561e7d )",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix: v22.0.1"
  },
  "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.266": {
   "first_seen": "2026-10-05",
@@ -11684,6 +11695,15 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.10"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.11": {
+  "first_seen": "2026-11-22",
+  "kind": "release",
+  "published": "2026-11-21",
+  "snippet": "What's Changed Increase isolated production database to eight vCPUs by @rdimitrov in #1873 Promote registry v1.8.10 to production by @rdimitrov in #1874 Provision the UI-built Grafana dashboards from the repository by @rdimitrov in #1875 Provision the Grafana alert rules and Discord contact point from the repository by @rdimitrov in #1876 Add usage collector for the hosted registry by @rdimitrov…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.11"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.2": {
   "first_seen": "2026-10-24",
@@ -29527,6 +29547,16 @@
   "what": "A LangChain‑powered RAG setup that pulls embedded SEC filings via Kay and Cybersyn’s Retriever with no manual setup.",
   "why": "Engineers can quickly prototype RAG pipelines on regulatory data using the open‑source Retriever and embed it in their own LangChain workflows."
  },
+ "https://www.langchain.com/blog/knowledge-factory": {
+  "first_seen": "2026-11-22",
+  "kind": "read",
+  "published": "2026-11-21",
+  "shown": "2026-11-22",
+  "snippet": "The knowledge factory is how LangChain keeps its agents' company knowledge current: agents flag what's missing, and a curator agent fixes it in the background.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "How to build a knowledge factory for AI agents"
+ },
  "https://www.langchain.com/blog/langchain-agentcore-payments": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -30835,6 +30865,7 @@
   "first_seen": "2026-11-21",
   "kind": "watch",
   "published": "2026-10-31",
+  "shown": "2026-11-22",
   "snippet": "Data agents need more than file access. Dmitry Petrov, creator of the open source tool DVC and founder of DataChain, explains how to build the semantic layer that lets an AI agent understand what is inside the files in an S3 bucket. Without that layer, an agent rebuilds the same understanding from zero on every question, and every follow-up repeats the full compute cost. This talk shows how to…",
   "source": "yt-aaif",
   "status": "passed",
@@ -32376,6 +32407,7 @@
   "first_seen": "2026-11-21",
   "kind": "watch",
   "published": "2026-11-20",
+  "shown": "2026-11-22",
   "snippet": "A year ago most teams had one or two agents in production. Now many have dozens, built by different teams on different frameworks, and Jess Weng, Education Engineer at LangChain, walks through four LangSmith updates for keeping track of them. LangSmith is now organized around agents, so each agent is managed in one place across its full lifecycle. Agents also get views tailored to their type, and…",
   "source": "yt-langchain",
   "status": "passed",

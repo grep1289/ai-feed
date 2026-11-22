@@ -284,6 +284,13 @@
    "https://www.langchain.com/blog/langsmith-tool-gateway",
    "https://www.youtube.com/watch?v=GojQtxCT3dg",
    "https://www.youtube.com/watch?v=sof3vW4mHTs"
+  ],
+  "2026-11-22": [
+   "https://www.langchain.com/blog/knowledge-factory",
+   "https://developers.openai.com/blog/time-awareness-and-async-input-for-personal-agents",
+   "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds",
+   "https://www.youtube.com/watch?v=G-4VnMltDlc",
+   "https://www.youtube.com/watch?v=0o93aKBvuYQ"
   ]
  },
  "rollup": {
@@ -401,7 +408,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
