@@ -5255,6 +5255,7 @@
   "first_seen": "2026-11-21",
   "kind": "read",
   "published": "2026-11-20",
+  "shown": "2026-11-23",
   "snippet": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent and plain-language rules to prevent unauthorized data sharing and prompt injection attacks. Developers can easily attach natural-language constraints to their agents and monitor…",
   "source": "google-developers-ai",
   "status": "passed",
@@ -5760,6 +5761,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-06-26",
+  "shown": "2026-11-23",
   "snippet": "How we preserved private network boundaries while supporting MCP streaming, authentication, and an inspectable client.",
   "source": "openai-developer",
   "status": "passed",
@@ -11704,6 +11706,42 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.11"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.12": {
+  "first_seen": "2026-11-23",
+  "kind": "release",
+  "published": "2026-11-22",
+  "snippet": "What's Changed Promote registry v1.8.11 to production and switch on the usage collector by @rdimitrov in #1886 Remove four dashboard panels that their neighbours already cover by @rdimitrov in #1887 Manage production's alert rules and Discord contact point from the repository by @rdimitrov in #1888 build(deps): bump the go-dependencies group across 1 directory with 5 updates by @dependabot [bot]…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.12"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.13": {
+  "first_seen": "2026-11-23",
+  "kind": "release",
+  "published": "2026-11-22",
+  "snippet": "What's Changed Promote registry v1.8.12 to production and switch on the malware sweep by @rdimitrov in #1891 Describe the malware sweep as it now runs in production by @rdimitrov in #1892 Start every malware alert's email subject with the cluster's name by @rdimitrov in #1894 Fix and tidy the three operational Grafana dashboards by @rdimitrov in #1893 Report entries whose package is gone, and end…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.13"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.14": {
+  "first_seen": "2026-11-23",
+  "kind": "release",
+  "published": "2026-11-22",
+  "snippet": "What's Changed Promote registry v1.8.13 to production by @rdimitrov in #1897 Run the staging malware sweep on demand by @rdimitrov in #1899 Fix moderation guidance, warning event counts, and idle-day collection by @rdimitrov in #1900 Full Changelog : v1.8.13...v1.8.14",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.14"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.15": {
+  "first_seen": "2026-11-23",
+  "kind": "release",
+  "published": "2026-11-22",
+  "snippet": "What's Changed Use imageTag alone with the next production release by @rdimitrov in #1901 Confirm missing packages before sending sweep findings by @rdimitrov in #1902 Full Changelog : v1.8.14...v1.8.15",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.15"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.2": {
   "first_seen": "2026-10-24",
@@ -24524,6 +24562,15 @@
   "status": "passed",
   "title": "Inside our approach to the Model Spec"
  },
+ "https://openai.com/index/perplexity-and-intelligence": {
+  "first_seen": "2026-11-23",
+  "kind": "read",
+  "published": "2026-11-22",
+  "snippet": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+  "source": "openai-research",
+  "status": "passed",
+  "title": "Perplexity and Intelligence"
+ },
  "https://openai.com/index/pixelcnn-plus-plus": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -29087,6 +29134,7 @@
   "first_seen": "2026-11-19",
   "kind": "read",
   "published": "2026-11-18",
+  "shown": "2026-11-23",
   "snippet": "Learn why coding agent bills spiral out of control — and how to trace, compare, and govern spend across Claude Code, Cursor, Copilot, and more in one place.",
   "source": "langchain-blog",
   "status": "passed",
@@ -32718,6 +32766,15 @@
   "status": "dropped:keyword",
   "title": "Code, Containers, and Clusters: The Next Chapter of... Kathryn Baldauf & Vince Prignano, Apple (ASL)"
  },
+ "https://www.youtube.com/watch?v=JNexz3Tbiu8": {
+  "first_seen": "2026-11-23",
+  "kind": "watch",
+  "published": "2026-11-22",
+  "snippet": "Earendil's Pi coding agent has the same core tools it had a year ago, yet it does far more because the models got better. Armin Ronacher shows his own session data: fewer corrections, tasks running 14 minutes instead of two and a half, and 141 projects started but only 10 to 15 kept alive. His case: human attention is still the limit, so build a workshop that produces excellent software before…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Build the Workshop Before the Software Factory — Armin Ronacher, Earendil"
+ },
  "https://www.youtube.com/watch?v=JS3msvZFw8o": {
   "first_seen": "2026-10-22",
   "kind": "watch",
@@ -34957,6 +35014,7 @@
   "first_seen": "2026-11-20",
   "kind": "watch",
   "published": "2026-11-19",
+  "shown": "2026-11-23",
   "snippet": "Introducing LangSmith Tool Gateway, a managed tool layer that handles credentials, identity, and access for every tool call an agent makes. Now in Public Beta on the LangSmith Agent Platform, where it sits alongside LLM Gateway, so you can govern both the model calls and the tool calls your agents make. Agents route tool requests through a single kit URL, a curated set of tools that scopes each…",
   "source": "yt-langchain",
   "status": "passed",
@@ -37364,6 +37422,16 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "Treating Backstage Like a Product: Observability with OpenTelemetry - Ekansh Gupta"
+ },
+ "https://www.youtube.com/watch?v=xDnheQC5GIg": {
+  "first_seen": "2026-11-23",
+  "kind": "watch",
+  "published": "2026-11-22",
+  "shown": "2026-11-23",
+  "snippet": "Multi-Agent SRE: What Happens When Your Agents Want Opposite Things - Aditi Mewada, Apple As SRE teams adopt multi-agent systems, a new class of problem emerges: agents with conflicting objectives operating on the same infrastructure at the same time. Your remediation agent wants to spin up three new nodes to absorb a traffic spike. Your cost-optimization agent wants to terminate underutilized…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Multi-Agent SRE: What Happens When Your Agents Want Opposite Things - Aditi Mewada, Apple"
  },
  "https://www.youtube.com/watch?v=xIEzjwReF2s": {
   "first_seen": "2026-10-22",

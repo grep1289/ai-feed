@@ -291,124 +291,131 @@
    "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds",
    "https://www.youtube.com/watch?v=G-4VnMltDlc",
    "https://www.youtube.com/watch?v=0o93aKBvuYQ"
+  ],
+  "2026-11-23": [
+   "https://www.langchain.com/blog/fix-your-coding-agent-bill",
+   "https://developers.openai.com/blog/connect-private-mcp-servers-to-openai-products",
+   "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies",
+   "https://www.youtube.com/watch?v=xDnheQC5GIg",
+   "https://www.youtube.com/watch?v=achbbrgQnRA"
   ]
  },
  "rollup": {
-  "date": "2026-11-16",
+  "date": "2026-11-23",
   "items": [
    {
-    "count": 5,
+    "count": 4,
     "name": "aaif-goose/goose",
-    "title": "v1.59.2",
-    "url": "https://github.com/aaif-goose/goose/releases/tag/v1.59.2"
+    "title": "v1.60.2",
+    "url": "https://github.com/aaif-goose/goose/releases/tag/v1.60.2"
    },
    {
-    "count": 3,
+    "count": 5,
     "name": "anthropics/claude-agent-sdk-python",
-    "title": "v0.2.182",
-    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.182"
+    "title": "v0.2.187",
+    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.187"
    },
    {
     "count": 1,
     "name": "anthropics/skills",
-    "title": "Update docx, pptx, xlsx, and pdf skills (#2217)",
-    "url": "https://github.com/anthropics/skills/commit/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064"
+    "title": "Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.p…",
+    "url": "https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
    },
    {
-    "count": 7,
+    "count": 15,
     "name": "Arize-ai/phoenix",
-    "title": "arize-phoenix: v21.1.0",
-    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v21.1.0"
-   },
-   {
-    "count": 1,
-    "name": "containers/kubernetes-mcp-server",
-    "title": "v0.1.3",
-    "url": "https://github.com/containers/kubernetes-mcp-server/releases/tag/v0.1.3"
+    "title": "arize-phoenix: v22.0.1",
+    "url": "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.0.1"
    },
    {
     "count": 3,
     "name": "crewAIInc/crewAI",
-    "title": "1.15.41",
-    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.41"
+    "title": "1.15.44",
+    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.44"
+   },
+   {
+    "count": 1,
+    "name": "github/github-mcp-server",
+    "title": "GitHub MCP Server 2.2.0",
+    "url": "https://github.com/github/github-mcp-server/releases/tag/v2.2.0"
    },
    {
     "count": 1,
     "name": "google/adk-python",
-    "title": "v2.14.1",
-    "url": "https://github.com/google/adk-python/releases/tag/v2.14.1"
-   },
-   {
-    "count": 2,
-    "name": "kagent-dev/kagent",
-    "title": "v1.0.1",
-    "url": "https://github.com/kagent-dev/kagent/releases/tag/v1.0.1"
+    "title": "v2.15.0",
+    "url": "https://github.com/google/adk-python/releases/tag/v2.15.0"
    },
    {
     "count": 1,
     "name": "kubernetes-sigs/agent-sandbox",
-    "title": "v1.0.11",
-    "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.11"
+    "title": "v1.0.12",
+    "url": "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.12"
    },
    {
-    "count": 8,
+    "count": 11,
     "name": "langchain-ai/deepagents",
-    "title": "langchain-modal==0.0.8",
-    "url": "https://github.com/langchain-ai/deepagents/releases/tag/langchain-modal%3D%3D0.0.8"
+    "title": "deepagents-talon==0.1.1",
+    "url": "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-talon%3D%3D0.1.1"
    },
    {
-    "count": 6,
+    "count": 3,
     "name": "langchain-ai/langgraph",
-    "title": "langgraph-prebuilt==1.1.2",
-    "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.1.2"
+    "title": "langgraph==1.2.24",
+    "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.24"
    },
    {
-    "count": 5,
+    "count": 3,
     "name": "langfuse/langfuse",
-    "title": "v4.80.0",
-    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.80.0"
-   },
-   {
-    "count": 1,
-    "name": "microsoft/agent-framework",
-    "title": "python-1.26.0: Python: Lower Hyperlight dependency floors for 1.26 release (#10313)",
-    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.26.0"
-   },
-   {
-    "count": 1,
-    "name": "modelcontextprotocol/registry",
-    "title": "v1.8.9",
-    "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.9"
-   },
-   {
-    "count": 4,
-    "name": "openai/codex",
-    "title": "rust-v0.169.0",
-    "url": "https://github.com/openai/codex/releases/tag/rust-v0.169.0"
-   },
-   {
-    "count": 2,
-    "name": "pydantic/pydantic-ai",
-    "title": "v2.68.0 (2026-11-11)",
-    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.68.0"
+    "title": "v4.83.0",
+    "url": "https://github.com/langfuse/langfuse/releases/tag/v4.83.0"
    },
    {
     "count": 6,
-    "name": "strands-agents/sdk-python",
-    "title": "typescript/v1.25.0",
-    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.25.0"
+    "name": "modelcontextprotocol/registry",
+    "title": "v1.8.15",
+    "url": "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.15"
+   },
+   {
+    "count": 3,
+    "name": "openai/codex",
+    "title": "0.171.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.171.0"
+   },
+   {
+    "count": 1,
+    "name": "openai/openai-agents-python",
+    "title": "v0.25.0",
+    "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.25.0"
    },
    {
     "count": 2,
+    "name": "promptfoo/promptfoo",
+    "title": "code-scan-action: 0.2.3",
+    "url": "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.3"
+   },
+   {
+    "count": 3,
+    "name": "pydantic/pydantic-ai",
+    "title": "v2.71.0 (2026-11-18)",
+    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.71.0"
+   },
+   {
+    "count": 3,
+    "name": "strands-agents/sdk-python",
+    "title": "typescript/v1.26.0",
+    "url": "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.26.0"
+   },
+   {
+    "count": 1,
     "name": "UKGovernmentBEIS/inspect_ai",
-    "title": "v0.3.290",
-    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.290"
+    "title": "v0.3.291",
+    "url": "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.291"
    }
   ]
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-11-22",
+  "date": "2026-11-23",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
