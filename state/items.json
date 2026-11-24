@@ -330,6 +330,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-06-18",
+  "shown": "2026-11-24",
   "snippet": "The Enterprise-Managed Authorization extension to the Model Context Protocol is now stable, enabling organizations to centrally provision MCP server access through their identity provider so users get connected servers on first login without per-app OAuth.",
   "source": "mcp-blog",
   "status": "passed",
@@ -3636,6 +3637,14 @@
   "status": "dropped:category",
   "title": "Eight trends defining how software gets built in 2026"
  },
+ "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "The enterprise guide to securing coding agents"
+ },
  "https://claude.com/resources/articles/enterprise-managed-auth": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -4148,6 +4157,14 @@
   "status": "dropped:category",
   "title": "Introducing Citations on the Anthropic API"
  },
+ "https://claude.com/resources/articles/introducing-claude-ship": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Introducing Claude Ship"
+ },
  "https://claude.com/resources/articles/introducing-dynamic-workflows-in-claude-code": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -4211,6 +4228,14 @@
   "source": "claude-blog",
   "status": "dropped:category",
   "title": "What are the key benefits of transitioning to agentic coding for software development?"
+ },
+ "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "KPMG's Todd Lohr on AI when your data is also your clients' data"
  },
  "https://claude.com/resources/articles/linked-billing-on-claude-platform": {
   "first_seen": "2026-11-18",
@@ -4868,6 +4893,14 @@
   "status": "dropped:category",
   "title": "What’s new in Claude: Turning Claude into your thinking partner"
  },
+ "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Zero data retention with Enterprise Frontier Safeguards is now in beta"
+ },
  "https://claude.com/resources/articles/zero-trust-for-ai-agents": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -5288,6 +5321,15 @@
   "title": "Cost per task: Using cheap classifiers to route across Gemini models and thinking levels",
   "what": "A Google Engineering post describing how to use lightweight classifiers to route tasks across Gemini models and thinking levels to reduce API costs for autonomous agents.",
   "why": "Engineers can apply the routing strategy and trade‑off analysis to design cheaper, more efficient agent pipelines in their own deployments."
+ },
+ "https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "snippet": "Semantic governance policies protect AI agents from indirect prompt injection and intent hijacking by validating every proposed tool call against user intent and natural language constraints before execution. As demonstrated on the AgentDojo benchmark using a Gemini 2.5 Flash agent, this mechanism reduced attack success rates from 48.7% to 0.9% while maintaining high task utility. Developers can…",
+  "source": "google-developers-ai",
+  "status": "passed",
+  "title": "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies"
  },
  "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext": {
   "first_seen": "2026-11-20",
@@ -5728,6 +5770,16 @@
   "source": "openai-developer",
   "status": "passed",
   "title": "Building frontend UIs with Codex and Figma"
+ },
+ "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "shown": "2026-11-24",
+  "snippet": "Four principles for integrating security reviews into development with Codex Security and the CLI.",
+  "source": "openai-developer",
+  "status": "passed",
+  "title": "Building security review into your SDLC with Codex Security"
  },
  "https://developers.openai.com/blog/codex-as-a-platform": {
   "first_seen": "2026-10-05",
@@ -6401,6 +6453,15 @@
   "status": "passed",
   "title": "@arizeai/phoenix-cli@1.24.0"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.24.1": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "Patch Changes Updated dependencies [ ea5a688 ] @arizeai/phoenix-client@8.0.3",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-cli@1.24.1"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%407.15.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -6510,6 +6571,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "@arizeai/phoenix-client@8.0.2"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.0.3": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "Patch Changes ea5a688 : Acceptance criteria results now report eligibleRunCount (non-skipped runs in the suite) next to sampleCount (runs that logged the criterion's annotation), and the reporter shows coverage as 70 of 100 runs . Pass/fail semantics are unchanged: a criterion is computed over the runs that logged its annotation.",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-client@8.0.3"
  },
  "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-config%400.5.1": {
   "first_seen": "2026-10-22",
@@ -6683,6 +6753,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "arize-phoenix-client: v3.7.0"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v3.8.0": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "3.8.0 (2026-11-23) Features client: add secrets resource to the Python client ( #17447 ) ( fe8ed61 ) Bug Fixes client: serialize harbor agent path kwargs as posix paths ( #17960 ) ( a111c1d ) Documentation remove Slack community links from READMEs ( #18109 ) ( 02ed180 )",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix-client: v3.8.0"
  },
  "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v3.10.0": {
   "first_seen": "2026-11-10",
@@ -7222,6 +7301,15 @@
   "source": "gh-ukgovernmentbeis-inspect_ai",
   "status": "passed",
   "title": "v0.3.291"
+ },
+ "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.292": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "0.3.292 (2026-11-23) Breaking Changes exclude_samples() and zero_samples() now return None , and DispositionResult is no longer exported. Read the affected samples and scores from the log instead of result.applied or result.unchanged . inspect log exclude and inspect log zero no longer accept --json and print a summary instead of per-sample lines; update scripts to read the log or the summary.…",
+  "source": "gh-ukgovernmentbeis-inspect_ai",
+  "status": "passed",
+  "title": "v0.3.292"
  },
  "https://github.com/a2aproject/A2A/releases/tag/v0.2.1": {
   "first_seen": "2026-10-05",
@@ -8150,6 +8238,15 @@
   "status": "passed",
   "title": "v0.2.187"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.188": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.188/ pip install claude-agent-sdk==0.2.188",
+  "source": "gh-anthropics-claude-agent-sdk-python",
+  "status": "passed",
+  "title": "v0.2.188"
+ },
  "https://github.com/anthropics/skills/commit/0a64e398ec6bb34a494f0c347e8ccae53a862f8e": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -8816,6 +8913,15 @@
   "status": "passed",
   "title": "1.15.44"
  },
+ "https://github.com/crewAIInc/crewAI/releases/tag/1.15.45": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "What's Changed Features Add ability to save HTML or markdown output as a PDF artifact. Bug Fixes Fix dependency issue by bumping e2b for Python >=3.11 to pull patched wcmatch. Wrap file-like inputs in normalize_input_files . Reject negative checkpoint prune retention counts. Report MongoDB tool's real environment variables. Enable Bedrock S3 uploads with prefer_upload . Validate foreign models…",
+  "source": "gh-crewaiinc-crewai",
+  "status": "passed",
+  "title": "1.15.45"
+ },
  "https://github.com/github/github-mcp-server/releases/tag/latest-release": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -9371,6 +9477,15 @@
   "source": "gh-kagent-dev-kagent",
   "status": "passed",
   "title": "v0.10.6"
+ },
+ "https://github.com/kagent-dev/kagent/releases/tag/v0.10.7": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "What's Changed Bug Fixes fix: retry the ModelConfig update when the controller writes its status first by @Charlesthebird in #3546 fix(deps): fix v0.10.6 image CVEs and the rolling upgrade test flake on release/v0.10.x by @danielle-mustillo in #3738 fix(ui): use the install namespace on the prompts page by @rogan297 in #3407 fix(deps): bump mcp to 1.30.0 and kagent-tools to 0.3.2 on…",
+  "source": "gh-kagent-dev-kagent",
+  "status": "passed",
+  "title": "v0.10.7"
  },
  "https://github.com/kagent-dev/kagent/releases/tag/v1.0.0": {
   "first_seen": "2026-11-10",
@@ -10118,6 +10233,15 @@
   "source": "gh-langchain-ai-deepagents",
   "status": "passed",
   "title": "deepagents-code==0.2.13"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.14": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "Bug Fixes Fixed attribution of side-request spending in the /cost breakdown ( #7912 ). Fixed local context detection on Windows ( #7938 ). Corrected flag hints for verbose settings ( #7946 ). Dependencies (3 changes) deepagents-acp : >=0.0.13,<1.0.0 → >=0.1.0,<1.0.0 langgraph-runtime-inmem : >=0.38.3,<1.0.0 → >=0.38.4,<1.0.0 langsmith[sandbox] : >=0.15.1 → >=0.16.0 Full changelog Thanks to our…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.14"
  },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.2": {
   "first_seen": "2026-10-27",
@@ -11234,6 +11358,15 @@
   "status": "passed",
   "title": "v4.83.0"
  },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.84.0": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "What's Changed Features feat(mcp): add batchCreateAnnotationQueueItems tool by @tobi12345 in #20477 feat(web): show Intent topic shares in the tracing pulse chart header by @nmtrang29 in #20482 feat(billing): ship the billable_events ledger as a ClickHouse migration by @Steffen911 in #20458 feat(annotation-queue): Embed updated session view by @bezbac in #19225 feat(topics): describe how…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.84.0"
+ },
  "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.19.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -11742,6 +11875,15 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.15"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.16": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "What's Changed Promote registry v1.8.15 to production by @rdimitrov in #1904 Reduce database work during edits and skip documentation-only staging deploys by @rdimitrov in #1908 Separate the usage collector and backup identities in stages by @rdimitrov in #1909 Preserve moderator holds on withdrawn server versions by @rdimitrov in #1910 Full Changelog : v1.8.15...v1.8.16",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.16"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.2": {
   "first_seen": "2026-10-24",
@@ -13021,6 +13163,14 @@
   "status": "dropped:prerelease",
   "title": "0.171.0-alpha.13.1"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.13.2": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.171.0-alpha.13.2"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.171.0-alpha.2": {
   "first_seen": "2026-11-13",
   "kind": "release",
@@ -13085,6 +13235,15 @@
   "status": "dropped:prerelease",
   "title": "0.171.0-alpha.9"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.172.0": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "New Features Follow thread links from search results and transcripts to open saved conversations and nested agents in the terminal. ( #62332 ) Press Tab to complete arguments for supported slash commands. For example, /mcp lo completes to /mcp login . ( #62343 ) Jump between task groups in the agent command center with Shift+Up and Shift+Down . ( #62200 ) Optional stdio MCP servers with cached…",
+  "source": "gh-openai-codex",
+  "status": "passed",
+  "title": "0.172.0"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.1": {
   "first_seen": "2026-11-19",
   "kind": "release",
@@ -13100,6 +13259,14 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.172.0-alpha.2"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.172.0-alpha.2.1": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.172.0-alpha.2.1"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.1": {
   "first_seen": "2026-11-20",
@@ -13132,6 +13299,22 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.173.0-alpha.4"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.173.0-alpha.5": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.173.0-alpha.5"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.1": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.174.0-alpha.1"
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.19.4": {
   "first_seen": "2026-10-05",
@@ -13265,6 +13448,15 @@
   "status": "passed",
   "title": "v0.25.0"
  },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "0.26.0 (2026-11-24) Features Upgrade the GPT-Live demo to 1.1 ( 6c4e4a2 ) Bug Fixes allow SDK 0.25 in the external provider example ( #6068 ) ( 9b17858 ) apply the Docker removal CPU limit to path inspection ( 14d13f4 ) bound TAR path validation work per component ( abc55bd ) check Realtime output guardrails at turn completion ( dc84a13 ) give per-call MCP metadata priority over discovery…",
+  "source": "gh-openai-openai-agents-python",
+  "status": "passed",
+  "title": "v0.26.0"
+ },
  "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1": {
   "first_seen": "2026-11-21",
   "kind": "release",
@@ -13272,6 +13464,14 @@
   "source": "gh-openai-openai-agents-python",
   "status": "dropped:prerelease",
   "title": "Agents SDK v1.0.0-alpha.1"
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "source": "gh-openai-openai-agents-python",
+  "status": "dropped:prerelease",
+  "title": "Agents SDK v1.0.0-alpha.2"
  },
  "https://github.com/promptfoo/promptfoo/releases/tag/0.121.17": {
   "first_seen": "2026-10-05",
@@ -13714,6 +13914,15 @@
   "status": "passed",
   "title": "v2.71.0 (2026-11-18)"
  },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.73.0": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "What's Changed ⚠️ Compatibility Notes Warn with DeprecatedModelWarning when a request targets a model Anthropic or OpenAI has deprecated by @dsfaccini in #14038 [cache] Surface OpenAI Responses input_transformations in provider_details and on the model request span by @dsfaccini in #14056 Raises the openai floor from 3.31.0 to 3.50.0 on every extra that installs openai . Add capabilities to…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v2.73.0 (2026-11-23)"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.1.2": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -13875,6 +14084,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "harness-python/v0.4.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.5.0": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "harness-python/v0.5.0 Auto-drafted from commits in harness-python/v0.4.0..harness-python/v0.5.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(context-manager)!: graduate out of experimental and rename stash to archive (TS) ( #6386 ) ( d1b2b6b ) feat(sandbox): stop…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-python/v0.5.0"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript%2Fv0.1.1": {
   "first_seen": "2026-10-05",
@@ -14091,6 +14309,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "python/v1.65.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.66.0": {
+  "first_seen": "2026-11-24",
+  "kind": "release",
+  "published": "2026-11-23",
+  "snippet": "python/v1.66.0 Auto-drafted from commits in python/v1.65.0..python/v1.66.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(sandbox): stop running shell and python_repl commands on agent.cancel() ( #6413 ) ( 4ef16b2 ) feat(site): widen the docs content column to 55rem (…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "python/v1.66.0"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.19.0": {
   "first_seen": "2026-10-05",
@@ -14939,6 +15166,15 @@
   "status": "passed",
   "title": "Anatomy of a Frontier Lab Agent Intrusion: A Technical Timeline of the July 2026 Incident"
  },
+ "https://huggingface.co/blog/agentic-evals": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "snippet": "",
+  "source": "huggingface-blog",
+  "status": "passed",
+  "title": "How to build and maintain an agentic evaluation"
+ },
  "https://huggingface.co/blog/agentic-resource-discovery-launch": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -15135,6 +15371,14 @@
   "source": "huggingface-blog",
   "status": "dropped:keyword",
   "title": "OlmoEarth v1.3: State-of-the-art embeddings for the whole planet"
+ },
+ "https://huggingface.co/blog/allenai/robotrack": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "RoboTrack: Point tracking for real-world robotic manipulation"
  },
  "https://huggingface.co/blog/allenai/statebench": {
   "first_seen": "2026-11-04",
@@ -22538,6 +22782,14 @@
   "status": "dropped:keyword",
   "title": "Scheduling the removal of the kube-proxy IPVS backend"
  },
+ "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "source": "kubernetes-blog",
+  "status": "dropped:keyword",
+  "title": "Kubernetes v1.38 Sneak Peek"
+ },
  "https://martinfowler.com/articles/2026-dont-like-llms.html": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -27665,6 +27917,15 @@
   "what": "Anthropic research paper on the capabilities of robot agents.",
   "why": "Not actionable for a practitioner; provides high-level insights but no concrete implementation guidance."
  },
+ "https://www.anthropic.com/research/working-with-ai": {
+  "first_seen": "2026-11-24",
+  "kind": "read",
+  "published": "2026-11-23",
+  "snippet": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
+  "source": "anthropic-research",
+  "status": "passed",
+  "title": "Working with AI"
+ },
  "https://www.anthropic.com/research/writing-tools-for-agents": {
   "first_seen": "2026-10-21",
   "kind": "read",
@@ -29717,6 +29978,7 @@
   "first_seen": "2026-11-19",
   "kind": "read",
   "published": "2026-11-18",
+  "shown": "2026-11-24",
   "snippet": "Set up real‑time notifications on error rates, run latency & feedback scores to spot failures before your customers do.",
   "source": "langchain-blog",
   "status": "passed",
@@ -30778,6 +31040,16 @@
   "status": "dropped:keyword",
   "title": "You need a better headshot."
  },
+ "https://www.youtube.com/watch?v=-NFMsM2y0Vk": {
+  "first_seen": "2026-11-24",
+  "kind": "watch",
+  "published": "2026-11-23",
+  "shown": "2026-11-24",
+  "snippet": "The best model scores about 16% on Slop Code Bench, a new benchmark for how well agents evolve a code base over time. Dex Horthy uses that data to argue that software factories aren't new: they are good engineering with agents doing the building. He lays out 12 practices, from forward and back pressure to planning, visual alignment, lint rules against slop and a unified forge. Then he launches…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "12 Rules for a Software Factory That Doesn't Ship Slop — Dex Horthy, Factory"
+ },
  "https://www.youtube.com/watch?v=-O0tMcyH4Wo": {
   "first_seen": "2026-11-18",
   "kind": "watch",
@@ -30926,6 +31198,16 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "Why Cybersecurity Needs AI | Cisco’s Jeetu Patel"
+ },
+ "https://www.youtube.com/watch?v=0vz5slHWAp8": {
+  "first_seen": "2026-11-24",
+  "kind": "watch",
+  "published": "2026-11-23",
+  "shown": "2026-11-24",
+  "snippet": "Sydney Runkle, product manager for open source at LangChain, talks with Sasha Sheng, co-founder of TypeSafe AI, whose team builds the training data behind Jev. Sasha explains why TypeSafe built a model that returns typed answers with a confidence score rather than generated text, and how to break a fuzzy problem into small questions that Jev answers in parallel. They also get into where Jev fits…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Jev Explained: How TypeSafe's System One Model Fits into Your Agents"
  },
  "https://www.youtube.com/watch?v=13YZ1EB9hjU": {
   "first_seen": "2026-10-12",
@@ -32401,6 +32683,14 @@
   "status": "dropped:keyword",
   "title": "Yes, It Is Possible to Create Stunning User Interfaces for... - Olivier Liechti & Ana Marques"
  },
+ "https://www.youtube.com/watch?v=FMS86GLWYQA": {
+  "first_seen": "2026-11-24",
+  "kind": "watch",
+  "published": "2026-11-23",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Life After Strimzi 1.0.0 - Jakub Scholz, Cloudera"
+ },
  "https://www.youtube.com/watch?v=FNTz0CdqL6g": {
   "first_seen": "2026-11-10",
   "kind": "watch",
@@ -33163,6 +33453,14 @@
   "status": "dropped:keyword",
   "title": "How Oracle Uses ChatGPT Work to Transform Recruitment"
  },
+ "https://www.youtube.com/watch?v=MpsO8Ds8uyo": {
+  "first_seen": "2026-11-24",
+  "kind": "watch",
+  "published": "2026-11-23",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Investigating Linux Vulnerabilities with GPT-6 Cyber"
+ },
  "https://www.youtube.com/watch?v=N5kTmoCKbe0": {
   "first_seen": "2026-10-08",
   "kind": "watch",
@@ -33470,6 +33768,14 @@
   "title": "Meet the New Codex CLI",
   "what": "Codex CLI product launch video",
   "why": "No actionable technical content for building or operating agents"
+ },
+ "https://www.youtube.com/watch?v=PXKvR8ta22Q": {
+  "first_seen": "2026-11-24",
+  "kind": "watch",
+  "published": "2026-11-23",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "How Franklin Templeton uses AI for investment research | OpenAI"
  },
  "https://www.youtube.com/watch?v=PZqFqae-7DI": {
   "first_seen": "2026-10-08",
@@ -35468,6 +35774,15 @@
   "source": "yt-langchain",
   "status": "passed",
   "title": "Closing the Loop | Introduction to LangSmith (11/12)"
+ },
+ "https://www.youtube.com/watch?v=emId9_O2sU8": {
+  "first_seen": "2026-11-24",
+  "kind": "watch",
+  "published": "2026-11-23",
+  "snippet": "Content Studio is the design agent LangChain runs in Slack, and it's now open source. It has made over 3,000 assets for us, including work for some of our biggest launches. Every graphic it makes is an HTML page and every video is an animation timeline, so the work stays editable and on-brand. We walk through how it's built, then deploy it to a Slack workspace in three steps. Once it's live, we…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "We Open Sourced Our Design Brain"
  },
  "https://www.youtube.com/watch?v=enPbh_A5F7E": {
   "first_seen": "2026-10-10",

@@ -298,6 +298,13 @@
    "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies",
    "https://www.youtube.com/watch?v=xDnheQC5GIg",
    "https://www.youtube.com/watch?v=achbbrgQnRA"
+  ],
+  "2026-11-24": [
+   "https://developers.openai.com/blog/building-security-review-into-your-sdlc-with-codex-security",
+   "https://www.langchain.com/blog/langsmith-alerts",
+   "https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth",
+   "https://www.youtube.com/watch?v=0vz5slHWAp8",
+   "https://www.youtube.com/watch?v=-NFMsM2y0Vk"
   ]
  },
  "rollup": {
@@ -415,7 +422,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-11-23",
+  "date": "2026-11-24",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
