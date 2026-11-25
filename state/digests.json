@@ -305,6 +305,13 @@
    "https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth",
    "https://www.youtube.com/watch?v=0vz5slHWAp8",
    "https://www.youtube.com/watch?v=-NFMsM2y0Vk"
+  ],
+  "2026-11-25": [
+   "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith",
+   "https://blog.modelcontextprotocol.io/posts/mcp-turns-two",
+   "https://developers.openai.com/blog/production-monitoring-with-codex",
+   "https://www.youtube.com/watch?v=ID6SE3eY3PY",
+   "https://www.youtube.com/watch?v=O7czSnUtZ14"
   ]
  },
  "rollup": {
@@ -422,7 +429,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-11-24",
+  "date": "2026-11-25",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

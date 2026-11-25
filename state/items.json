@@ -366,6 +366,16 @@
   "status": "passed",
   "title": "The New MCP Roadmap"
  },
+ "https://blog.modelcontextprotocol.io/posts/mcp-turns-two": {
+  "first_seen": "2026-11-25",
+  "kind": "read",
+  "published": "2026-11-24",
+  "shown": "2026-11-25",
+  "snippet": "This week, our little open-source project, the Model Context Protocol (MCP), turns two years old . And what better way to mark this occasion than by celebrating the people who helped us build it and everyone building with it. When MCP first launched, we could not have imagined how creative and ambitious the community would get with it, or how many people would jump in to help make it become what…",
+  "source": "mcp-blog",
+  "status": "passed",
+  "title": "Two Years of MCP Builders"
+ },
  "https://blog.modelcontextprotocol.io/posts/ruby-sdk-1-0": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -4109,6 +4119,14 @@
   "status": "dropped:category",
   "title": "Improving skill-creator: Test, measure, and refine Agent Skills"
  },
+ "https://claude.com/resources/articles/install-as-app": {
+  "first_seen": "2026-11-25",
+  "kind": "read",
+  "published": "2026-11-24",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Turn artifacts into Mac and Windows apps"
+ },
  "https://claude.com/resources/articles/integrate-apis-seamlessly": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -4564,6 +4582,14 @@
   "source": "claude-blog",
   "status": "dropped:category",
   "title": "Skills explained: How Skills compares to prompts, Projects, MCP, and subagents"
+ },
+ "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more": {
+  "first_seen": "2026-11-25",
+  "kind": "read",
+  "published": "2026-11-24",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "MCP servers can now ship skills, run tasks, and more with Claude"
  },
  "https://claude.com/resources/articles/smart-reports-surveys-pooled-budgets": {
   "first_seen": "2026-10-29",
@@ -5382,6 +5408,15 @@
   "what": "Product update announcement for A2UI",
   "why": "Not sufficient technical detail to build anything"
  },
+ "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval": {
+  "first_seen": "2026-11-25",
+  "kind": "read",
+  "published": "2026-11-24",
+  "snippet": "Agent Retrieval in Vertex AI introduces managed ingestion and SearchDocuments to replace custom chunking and embedding pipelines. Developers can now import document and video files directly from Cloud Storage and query them with a single API call for cited page numbers and timestamped results. The feature supports hybrid retrieval, metadata filtering, reranking, and multimodal video audio search.",
+  "source": "google-developers-ai",
+  "status": "passed",
+  "title": "From Files to Cited Answers in One API Call: Managed Ingestion and SearchDocuments in Agent Retrieval"
+ },
  "https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio": {
   "first_seen": "2026-11-10",
   "kind": "read",
@@ -5948,6 +5983,16 @@
   "source": "openai-developer",
   "status": "passed",
   "title": "OpenAI for Developers in 2025"
+ },
+ "https://developers.openai.com/blog/production-monitoring-with-codex": {
+  "first_seen": "2026-11-25",
+  "kind": "read",
+  "published": "2026-11-24",
+  "shown": "2026-11-25",
+  "snippet": "Investigate production failures with Codex using telemetry, deployment history, and code.",
+  "source": "openai-developer",
+  "status": "passed",
+  "title": "Production monitoring with Codex"
  },
  "https://developers.openai.com/blog/prompting-multilingual-voice-agents": {
   "first_seen": "2026-11-20",
@@ -7481,6 +7526,14 @@
   "status": "dropped:prerelease",
   "title": "oi-kit-v0.1.0-alpha.15"
  },
+ "https://github.com/aaif-goose/goose/releases/tag/oi-kit-v0.1.0-alpha.16": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-25",
+  "source": "gh-aaif-goose-goose",
+  "status": "dropped:prerelease",
+  "title": "oi-kit-v0.1.0-alpha.16: chore(oi-kit): release v0.1.0-alpha.16 (#13580)"
+ },
  "https://github.com/aaif-goose/goose/releases/tag/v1.49.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -7642,6 +7695,15 @@
   "source": "gh-aaif-goose-goose",
   "status": "passed",
   "title": "v1.60.2"
+ },
+ "https://github.com/aaif-goose/goose/releases/tag/v1.61.0": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-25",
+  "snippet": "✨ Features Show the provider before the model on the model button #13491 Gemini 4 Neon added to the model catalog #13684 Treat all headers as secret in mcpServers configs over ACP #13435 MCP extension operation for goose-agent #13620 Import MCP's server.json format into goose config #11934 Compaction operation for goose-agent #13575 llmman declarative Ollama-compatible provider #11974 amazee.ai…",
+  "source": "gh-aaif-goose-goose",
+  "status": "passed",
+  "title": "v1.61.0"
  },
  "https://github.com/agentgateway/agentgateway/releases/tag/v1.4.0": {
   "first_seen": "2026-10-05",
@@ -8246,6 +8308,15 @@
   "source": "gh-anthropics-claude-agent-sdk-python",
   "status": "passed",
   "title": "v0.2.188"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.189": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-25",
+  "snippet": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.189/ pip install claude-agent-sdk==0.2.189",
+  "source": "gh-anthropics-claude-agent-sdk-python",
+  "status": "passed",
+  "title": "v0.2.189"
  },
  "https://github.com/anthropics/skills/commit/0a64e398ec6bb34a494f0c347e8ccae53a862f8e": {
   "first_seen": "2026-10-05",
@@ -9072,6 +9143,15 @@
   "status": "passed",
   "title": "GitHub MCP Server 2.2.0"
  },
+ "https://github.com/github/github-mcp-server/releases/tag/v2.3.0": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "Highlights Security product update tools Swift added global security advisories Lots of dependency upgrades What's Changed Remove thread_resolution_reason feature flag by @cagesellchen in #3727 Add experimental pull request artifact tools by @talum in #3843 Add Dependabot alert update tool by @belaltaher8 in #3887 Add code scanning alert update tool by @belaltaher8 in #3888 Add secret scanning…",
+  "source": "gh-github-github-mcp-server",
+  "status": "passed",
+  "title": "GitHub MCP Server 2.3.0"
+ },
  "https://github.com/google/adk-python/releases/tag/v1.39.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -9152,6 +9232,15 @@
   "source": "gh-google-adk-python",
   "status": "passed",
   "title": "v2.15.0"
+ },
+ "https://github.com/google/adk-python/releases/tag/v2.15.1": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-25",
+  "snippet": "2.15.1 (2026-11-24) Highlights This release focuses on stability and integration bug fixes across model sampling, agent-to-agent streaming, tool call validation, and instruction routing. Models : Maintain compatibility across Anthropic SDK versions 1.x and 2.x when configuring Claude sampling settings. ( debf43d ) A2A : Fix streamed output persistence behavior for RemoteA2aAgent calls to prevent…",
+  "source": "gh-google-adk-python",
+  "status": "passed",
+  "title": "v2.15.1"
  },
  "https://github.com/google/adk-python/releases/tag/v2.7.0": {
   "first_seen": "2026-10-05",
@@ -10342,6 +10431,15 @@
   "status": "passed",
   "title": "deepagents-talon==0.1.1"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-talon%3D%3D0.1.2": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "Features Discover MCP tools on demand. ( #7977 ) Send messages to local Claude Code sessions through inbox sockets, Codex sessions, and dcode sessions through event sockets. ( #7685 , #7686 , #7956 ) Support confidential OAuth clients for MCP servers. ( #7958 ) Bug Fixes Honor approval settings when messaging local sessions and scoped authorization when retrieving local CLI data. ( #7975 , #7887…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-talon==0.1.2"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/langchain-daytona%3D%3D0.0.9": {
   "first_seen": "2026-10-24",
   "kind": "release",
@@ -11366,6 +11464,24 @@
   "source": "gh-langfuse-langfuse",
   "status": "passed",
   "title": "v4.84.0"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.85.0": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "What's Changed Features feat(billing): meter Stripe from the billable units ledger by @Steffen911 in #20526 feat(web): Use unified session & trace view for session table by @bezbac in #20373 feat(skills): remove beta badge from skill management by @tobi12345 in #20715 feat(topics): allow Topics and events dispatch on self-hosted instances by @LysanderKie in #20652 feat(topics): estimate topic…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.85.0"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.86.0": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-24",
+  "snippet": "What's Changed chore(deps): bump msgpackr to 2.1.4 for BullMQ by @nimarb in #20773 feat(mcp): render charts inline as an MCP App, served by Next.js by @tobi12345 in #20727 fix(ingestion): match TypeScript tool-column normalization by @nkabardin in #20752 fix(web): Add no-capture to session entity header by @bezbac in #20755 refactor(web): Remove code only used by stories by @bezbac in #20785…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.86.0"
  },
  "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.19.0": {
   "first_seen": "2026-10-05",
@@ -13316,6 +13432,38 @@
   "status": "dropped:prerelease",
   "title": "0.174.0-alpha.1"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.2": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.174.0-alpha.2"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.3": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.174.0-alpha.3"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.4": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.174.0-alpha.4"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.5": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-25",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.174.0-alpha.5"
+ },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.19.4": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -13653,6 +13801,15 @@
   "status": "passed",
   "title": "v1.107.10 (2026-11-04)"
  },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.11": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-25",
+  "snippet": "What's Changed 🛡️ Security GHSA-7xcv-6766-v6v5 (medium, CVE-2026-136643): Online evaluation let OpenTelemetry baggage in the current context set attributes on its gen_ai.evaluation.result events that the evaluation left unset, such as error.type and gen_ai.evaluation.score.value , so a client sending a baggage header could have a passing evaluation recorded with an error type, or a failed one…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v1.107.11 (2026-11-24)"
+ },
  "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.7": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -13922,6 +14079,15 @@
   "source": "gh-pydantic-pydantic-ai",
   "status": "passed",
   "title": "v2.73.0 (2026-11-23)"
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.74.0": {
+  "first_seen": "2026-11-25",
+  "kind": "release",
+  "published": "2026-11-25",
+  "snippet": "What's Changed 🛡️ Security GHSA-wm3r-gc4c-q7qg (medium, CVE-2026-136639): Pydantic AI Harness's PlaywrightBrowser private-address block did not refuse IPv6 site-local addresses ( fec0::/10 ), so on a network that still routes that range, a page or URL an attacker influences could make the browser open an internal address and return its content to the model. You are affected if you use…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v2.74.0 (2026-11-24)"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.1.2": {
   "first_seen": "2026-10-05",
@@ -19582,6 +19748,14 @@
   "source": "huggingface-blog",
   "status": "passed",
   "title": "Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS"
+ },
+ "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance": {
+  "first_seen": "2026-11-25",
+  "kind": "read",
+  "published": "2026-11-24",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton"
  },
  "https://huggingface.co/blog/nvidia/multi-llm-nim": {
   "first_seen": "2026-10-05",
@@ -28777,6 +28951,16 @@
   "what": "A LangChain blog post describing how to build a Slack‑based agent that processes real Stripe payments using Stripe’s Link and the Machine Payments Protocol.",
   "why": "It shows concrete code, architecture, and trade‑offs so engineers can replicate a payment‑enabled agent in their own Slack or other platforms this month."
  },
+ "https://www.langchain.com/blog/ai-governance-iso-iec-42001-langsmith": {
+  "first_seen": "2026-11-25",
+  "kind": "read",
+  "published": "2026-11-25",
+  "shown": "2026-11-25",
+  "snippet": "LangChain earned ISO/IEC 42001 certification, the international standard for AI management systems, using LangSmith. Learn how.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "How We Achieved ISO 42001 with LangSmith"
+ },
  "https://www.langchain.com/blog/aligning-llm-as-a-judge-with-human-preferences": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -30750,6 +30934,15 @@
   "status": "passed",
   "title": "Structured Tools"
  },
+ "https://www.langchain.com/blog/the-agent-lake": {
+  "first_seen": "2026-11-25",
+  "kind": "read",
+  "published": "2026-11-25",
+  "snippet": "An agent lake holds every trace your agents produce. See how LangSmith finds high-signal traces at scale and turns them into fixes and fine-tuned models.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "The Agent Lake"
+ },
  "https://www.langchain.com/blog/the-art-of-loop-engineering": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -31304,6 +31497,15 @@
   "status": "dropped:keyword",
   "title": "Kubeflow Graduation: Powering the Next Era of... Ron K., Andrey V., Vara B., Ekin K. & Manabu M."
  },
+ "https://www.youtube.com/watch?v=1u0hTd86_HU": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "snippet": "Craig Dennis had never drawn an SVG by hand or used Blender. With the SVG & 3D Design plugin for Codex, he shows how to turn a reference image into an editable graphic or 3D model, then ask for changes in plain language. See how a small change in SVG code can make a character’s eyes follow your cursor, and how Codex uses Blender to check a model from another angle. Enable SVG & 3D Design in Codex…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "Experiment with SVG & 3D Design with the Codex Plugin"
+ },
  "https://www.youtube.com/watch?v=20IRGgQwPkc": {
   "first_seen": "2026-10-22",
   "kind": "watch",
@@ -31326,6 +31528,14 @@
   "source": "yt-ai-engineer",
   "status": "passed",
   "title": "What the Top Companies Do Differently With AI Coding - Martin Harrysson & Prakhar Dixit, McKinsey"
+ },
+ "https://www.youtube.com/watch?v=2DUJ2whBJRM": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Make sense of your day | with ChatGPT"
  },
  "https://www.youtube.com/watch?v=2H5QbeHalKo": {
   "first_seen": "2026-11-20",
@@ -31580,6 +31790,14 @@
   "status": "dropped:keyword",
   "title": "How Figma Is Building Self-Serve Analytics with OpenAI"
  },
+ "https://www.youtube.com/watch?v=4MFBNFyBmQg": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Make a day of it | with ChatGPT"
+ },
  "https://www.youtube.com/watch?v=4UtrRVtUN_g": {
   "first_seen": "2026-10-29",
   "kind": "watch",
@@ -31708,6 +31926,14 @@
   "title": "Pull Requests Are Dead, Long Live Peer Review",
   "what": "Event promotion for AGNTCon + MCPCon 2026",
   "why": "Not applicable, no technical content to build from"
+ },
+ "https://www.youtube.com/watch?v=5p8CdiQGqV4": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Conheça o novíssimo ChatGPT Modo Voz."
  },
  "https://www.youtube.com/watch?v=633YwioFkQY": {
   "first_seen": "2026-10-05",
@@ -32421,6 +32647,14 @@
   "status": "passed",
   "title": "When AIs act emotional"
  },
+ "https://www.youtube.com/watch?v=DLV3XRdJAog": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Make your day move | with ChatGPT"
+ },
  "https://www.youtube.com/watch?v=DQHtmW9ZlIs": {
   "first_seen": "2026-10-22",
   "kind": "watch",
@@ -32683,6 +32917,15 @@
   "status": "dropped:keyword",
   "title": "Yes, It Is Possible to Create Stunning User Interfaces for... - Olivier Liechti & Ana Marques"
  },
+ "https://www.youtube.com/watch?v=FHucrnYRW9o": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-25",
+  "snippet": "Connect with the cloud native community and explore CNCF events: https://kubecon.io Containerd: Project Update and Deep Dive - Wei Fu, Microsoft & Samuel Karp, Google Join containerd maintainers for project update and deep dive into the latest updates on containerd. LLM-assisted vulnerability discovery has had a big impact on containerd: we'll discuss the impact on the project and changes we've…",
+  "source": "yt-cncf",
+  "status": "passed",
+  "title": "Containerd: Project Update and Deep Dive - Wei Fu, Microsoft & Samuel Karp, Google"
+ },
  "https://www.youtube.com/watch?v=FMS86GLWYQA": {
   "first_seen": "2026-11-24",
   "kind": "watch",
@@ -32724,6 +32967,14 @@
   "title": "Just-in-Time Ontologies: What Cheap Intelligence Means for Data — Hrishi Olickel, Southbridge AI",
   "what": "A talk on the pitfalls of data ontologies and their impact on AI models",
   "why": "Highlights the importance of contextual data handling, but offers limited actionable guidance for building agents"
+ },
+ "https://www.youtube.com/watch?v=Faoam45LT-Q": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Make room in your day | with ChatGPT"
  },
  "https://www.youtube.com/watch?v=Fp9zjCrabvQ": {
   "first_seen": "2026-11-20",
@@ -32905,6 +33156,16 @@
   "title": "How VS Code Went from Monthly to Weekly Releases with AI — Harald Kirschner",
   "what": "A Microsoft product manager explains how VS Code shifted to weekly releases powered by AI agents.",
   "why": "It shows a concrete engineering workflow that can inspire similar release‑engineering practices in other projects."
+ },
+ "https://www.youtube.com/watch?v=ID6SE3eY3PY": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "shown": "2026-11-25",
+  "snippet": "Danny Lambert, who leads GTM engineering at LangChain, talks with Julia Schottenstein about the GTM agent his team built on Deep Agents. It started by drafting personalized emails for inbound leads and is now one central agent with 47 graphs that half the company uses every week. Danny walks through how requests are routed by role before they reach the harness, and how LangSmith Engine found a…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Inside LangChain’s GTM agent: one agent, 47 use cases"
  },
  "https://www.youtube.com/watch?v=IGwFVa8rIdg": {
   "first_seen": "2026-11-13",
@@ -33598,6 +33859,16 @@
   "what": "Video case study of Skyworks using LangGraph and LangSmith for semiconductor agent tasks",
   "why": "Not suitable, mainly a customer story with limited technical depth"
  },
+ "https://www.youtube.com/watch?v=O7czSnUtZ14": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "shown": "2026-11-25",
+  "snippet": "Should This Be an AI Agent? A Product Framework for Enterprise Adoption - Takeshwari Kamal, Uber As enterprises rush to adopt AI agents, many teams skip the most important product question: should this workflow be agentic at all? This session introduces a practical framework for deciding when an AI agent is the right solution, when a simpler automation or human-in-the-loop workflow is safer, and…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Should This Be an AI Agent? A Product Framework for Enterprise Adoption - Takeshwari Kamal, Uber"
+ },
  "https://www.youtube.com/watch?v=OAe8pB6VVBE": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -34144,6 +34415,14 @@
   "status": "passed",
   "title": "What does LangChain even do these days?"
  },
+ "https://www.youtube.com/watch?v=SRhXgeNluIk": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "source": "yt-ai-engineer",
+  "status": "dropped:keyword",
+  "title": "Software Factories: Escape from Trash Mountain — Steve Yegge, Gas Town"
+ },
  "https://www.youtube.com/watch?v=SXCfs7mitPo": {
   "first_seen": "2026-10-08",
   "kind": "watch",
@@ -34206,6 +34485,15 @@
   "title": "Inside the AI Economy: What Stripe's Data Reveals — Nilofer Rajpurkar, Stripe",
   "what": "",
   "why": ""
+ },
+ "https://www.youtube.com/watch?v=T5ULj8VEJZo": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "snippet": "Allie Laabs, Founding Developer Advocate at TypeSafe AI, explains why the company calls its model Jev a System One model, after Daniel Kahneman's term for the quick, intuitive judgments a knowledgeable person makes in seconds. With a customer support routing example, she shows how putting a whole decision into one Jev question leads to prompt gymnastics. Her alternative is to ask Jev only the…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Don't Call It a Decision Model: Allie Laabs on Jev and System One"
  },
  "https://www.youtube.com/watch?v=TC_Nqbky72I": {
   "first_seen": "2026-10-05",
@@ -34283,6 +34571,15 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "Longhorn: The 2026 Wrap-up Edition - Divya Mohan, SUSE"
+ },
+ "https://www.youtube.com/watch?v=TvsF67C2F54": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "snippet": "Jarred Sumner, creator of Bun, recently merged a PR of several million lines that adds an ahead-of-time compiler to Bun, the runtime behind Claude Code. It went through five rewrites in about a month, and the result uses about 4x less memory and starts about 2x faster. He explains why the team made JavaScript faster instead of rewriting Claude Code in Rust, why tests that predate the project are…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "How to Ship Millions of Lines of Agent-Written Code — Jarred Sumner, Anthropic"
  },
  "https://www.youtube.com/watch?v=TyPpSRXGhbc": {
   "first_seen": "2026-10-10",
@@ -34710,6 +35007,15 @@
   "source": "yt-ai-engineer",
   "status": "dropped:keyword",
   "title": "Is Speculative Decoding Worth It? Profiling vLLM on NVIDIA Blackwell — Akamai"
+ },
+ "https://www.youtube.com/watch?v=XZmTpF8JVmc": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-25",
+  "snippet": "Connect with the cloud native community and explore CNCF events: https://kubecon.io CoHDI: Bridging Kubernetes and Disaggregated Memory for Memory-Aware LLM Inference - Naoki Oguchi, Fsas Technologies Inc. & Hidetsugu Sugiyama, Red Hat LLM inference is becoming memory-centric, where capacity, bandwidth, and data movement dominate performance and cost. Techniques such as continuous batching and…",
+  "source": "yt-cncf",
+  "status": "passed",
+  "title": "CoHDI: Bridging Kubernetes and Disaggregated Memory for Memory... Naoki Oguchi & Hidetsugu Sugiyama"
  },
  "https://www.youtube.com/watch?v=XcsspzECTKA": {
   "first_seen": "2026-10-10",
@@ -35381,6 +35687,14 @@
   "status": "dropped:keyword",
   "title": "Closing Remarks"
  },
+ "https://www.youtube.com/watch?v=bGiFYYrmnAg": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "School Day | Make A Day Do Anything with ChatGPT"
+ },
  "https://www.youtube.com/watch?v=bJldMYfRvMQ": {
   "first_seen": "2026-11-09",
   "kind": "watch",
@@ -35427,6 +35741,15 @@
   "source": "yt-anthropic",
   "status": "passed",
   "title": "Your tools are now interactive in Claude"
+ },
+ "https://www.youtube.com/watch?v=btuLWMpzwtI": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "snippet": "How Contexts Fail (and How to Fix Them) - Drew Breunig, cmpnd.ai Million-token context windows promised to make agent-building easy: connect every tool, dump in every document, and let the model sort it out. In practice, the opposite happens. As an agent's context grows, performance degrades in surprising ways. And the failures get worse precisely in the situations agents live in: multi-step tool…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "How Contexts Fail (and How to Fix Them) - Drew Breunig, cmpnd.ai"
  },
  "https://www.youtube.com/watch?v=bv1qgkbWhms": {
   "first_seen": "2026-10-10",
@@ -36914,6 +37237,15 @@
   "status": "dropped:keyword",
   "title": "One Prompt. A Feature Built and Tested. | Ramp × GPT-6 Astra"
  },
+ "https://www.youtube.com/watch?v=p8lvQQebvpg": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "snippet": "Two amateur astronomers, Kevin Bond and Ethan Byrd, independently found signals that could point to planets around distant stars. They knew you didn't need your own telescope for this kind of hunt. Kevin used Codex and Ethan used Astra to search public telescope data for tiny, recurring dips in starlight that an orbiting planet can cause. Both found signals worth a second look.…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "How to Search for Exoplanets"
+ },
  "https://www.youtube.com/watch?v=pIW_8VyvCuQ": {
   "first_seen": "2026-11-12",
   "kind": "watch",
@@ -36968,6 +37300,14 @@
   "title": "Meet Chris Maher - Speaker at KubeCon + CloudNativeCon North America",
   "what": "A KubeCon+CloudNativeCon talk on extending Kubernetes to schedule LLM inference across heterogeneous GPU hardware.",
   "why": "It teaches techniques for GPU runtime plug‑ins, model lifecycle management, multi‑GPU sharding, and Prometheus‑based observability that engineers can implement this month."
+ },
+ "https://www.youtube.com/watch?v=pabmGK3pwAo": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-25",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "When in-toto Met OPA: Turning Attestations into E2E Security &... Snahil Singh & Trishank Kuppusamy"
  },
  "https://www.youtube.com/watch?v=pb-AAvvQZ-U": {
   "first_seen": "2026-10-05",
@@ -37114,6 +37454,15 @@
   "title": "How to Decide What Your AI Agent Should Remember - Wojciech Pluta, Oracle",
   "what": "Video on managing memory for AI agents by Oracle AI Database engineer",
   "why": "Learn a practical memory‑management technique to decide what agents should persist and how to integrate it into your own agent workflows"
+ },
+ "https://www.youtube.com/watch?v=qquIt--ANqI": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "snippet": "Sydney Runkle, Product Manager on LangChain's open source team, walks through where decision models like TypeSafe AI's Jev fit in an agent harness, the layer around the core agent loop where much of the logic runs on extra LLM calls that slow the application down. In one LangChain A/B test, routed threads took much longer than unrouted ones because of the routing LLM call itself, which she only…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Building Agent Harnesses with Jev: Where Decision Models Fit"
  },
  "https://www.youtube.com/watch?v=r1iJzoxFBtg": {
   "first_seen": "2026-11-09",
@@ -37922,6 +38271,14 @@
   "title": "How Legora is transforming legal work with OpenAI",
   "what": "A marketing video about a legal AI service",
   "why": "Not useful for engineering lead seeking actionable open‑source tools"
+ },
+ "https://www.youtube.com/watch?v=ysB92NJfNNo": {
+  "first_seen": "2026-11-25",
+  "kind": "watch",
+  "published": "2026-11-24",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "KCD Gujarat 2026 Highlight Reel"
  },
  "https://www.youtube.com/watch?v=yzx4IuEh_tU": {
   "first_seen": "2026-11-12",
