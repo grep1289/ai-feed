@@ -312,6 +312,13 @@
    "https://developers.openai.com/blog/production-monitoring-with-codex",
    "https://www.youtube.com/watch?v=ID6SE3eY3PY",
    "https://www.youtube.com/watch?v=O7czSnUtZ14"
+  ],
+  "2026-11-26": [
+   "https://www.anthropic.com/research/migrating-api-to-rust",
+   "https://www.langchain.com/blog/the-agent-lake",
+   "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
+   "https://www.youtube.com/watch?v=AekKS44xBhI",
+   "https://www.youtube.com/watch?v=btuLWMpzwtI"
   ]
  },
  "rollup": {
@@ -429,7 +436,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-11-25",
+  "date": "2026-11-26",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
