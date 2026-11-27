@@ -11538,6 +11538,24 @@
   "status": "passed",
   "title": "v4.86.0"
  },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.87.0": {
+  "first_seen": "2026-11-27",
+  "kind": "release",
+  "published": "2026-11-26",
+  "snippet": "What's Changed feat(evals): mark the evaluated observation in the sample trace view by @marliessophie in #20810 fix(topics): back off on summary rate limits instead of resending them by @LysanderKie in #20817 fix(ai-gateway): filter gateway key options by selected users by @wochinge in #20835 feat(ai-gateway): block or log requests whose last turn matches a guardrail by @wochinge in #20734…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.87.0"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.88.0": {
+  "first_seen": "2026-11-27",
+  "kind": "release",
+  "published": "2026-11-26",
+  "snippet": "What's Changed Features feat(sharing): let orgs and instances disable public trace and session sharing by @marcklingen in #20463 feat(ai-gateway): link unpriced usage alert to organization models by @hassiebp in #20977 feat(mcp): record client capabilities and extensions on MCP spans by @tobi12345 in #20982 feat(ai-gateway): add redact guardrail action by @wochinge in #20848 feat(web): create the…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.88.0"
+ },
  "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.19.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -13535,6 +13553,14 @@
   "status": "dropped:prerelease",
   "title": "0.174.0-alpha.7"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.8": {
+  "first_seen": "2026-11-27",
+  "kind": "release",
+  "published": "2026-11-26",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.174.0-alpha.8"
+ },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.19.4": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14168,6 +14194,15 @@
   "source": "gh-pydantic-pydantic-ai",
   "status": "passed",
   "title": "v2.75.0 (2026-11-25)"
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.76.0": {
+  "first_seen": "2026-11-27",
+  "kind": "release",
+  "published": "2026-11-26",
+  "snippet": "What's Changed ⚠️ Compatibility Notes Reveal tools mid-session in realtime sessions on models that take tool updates, via RealtimeModelProfile.supports_tool_updates and UpdateTools by @DouweM in #12440 RealtimeInput , the union RealtimeConnection.send accepts, gains UpdateTools , and DEFAULT_REALTIME_PROFILE gains supports_tool_updates: False . A session sends UpdateTools only to a connection…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v2.76.0 (2026-11-26)"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.1.2": {
   "first_seen": "2026-10-05",
@@ -17574,6 +17609,14 @@
   "source": "huggingface-blog",
   "status": "dropped:keyword",
   "title": "llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem"
+ },
+ "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": {
+  "first_seen": "2026-11-27",
+  "kind": "read",
+  "published": "2026-11-26",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon"
  },
  "https://huggingface.co/blog/ggml-org/model-management-in-llamacpp": {
   "first_seen": "2026-10-05",
@@ -22078,6 +22121,16 @@
   "status": "dropped:keyword",
   "title": "Visualize and understand GPU memory in PyTorch"
  },
+ "https://huggingface.co/blog/training-swarms": {
+  "first_seen": "2026-11-27",
+  "kind": "read",
+  "published": "2026-11-26",
+  "shown": "2026-11-27",
+  "snippet": "",
+  "source": "huggingface-blog",
+  "status": "passed",
+  "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems"
+ },
  "https://huggingface.co/blog/transformers-backend-sglang": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -23810,6 +23863,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-05-27",
+  "shown": "2026-11-27",
   "snippet": "See how OpenAI, Thrive, and Crete built a self-improving tax agent with Codex, automating filings, improving accuracy, and accelerating workflows.",
   "source": "openai-engineering",
   "status": "passed",
@@ -30341,6 +30395,7 @@
   "first_seen": "2026-11-19",
   "kind": "read",
   "published": "2026-11-18",
+  "shown": "2026-11-27",
   "snippet": "LangSmith now offers reporting built for coding agents, along with new capabilities that tie their spend to the pull requests they produce.",
   "source": "langchain-blog",
   "status": "passed",
@@ -31595,6 +31650,14 @@
   "status": "passed",
   "title": "Your KV Cache Can Spot Attacks on Your AI Agents - Ari Azarafrooz, Intrinsec AI"
  },
+ "https://www.youtube.com/watch?v=1S4hx3wgvBE": {
+  "first_seen": "2026-11-27",
+  "kind": "watch",
+  "published": "2026-11-26",
+  "source": "yt-ai-engineer",
+  "status": "dropped:keyword",
+  "title": "Stop Building Software Factories — Justin McCarthy, Diffusion"
+ },
  "https://www.youtube.com/watch?v=1_lX0m64-aI": {
   "first_seen": "2026-11-01",
   "kind": "watch",
@@ -32566,6 +32629,7 @@
   "first_seen": "2026-11-26",
   "kind": "watch",
   "published": "2026-11-25",
+  "shown": "2026-11-27",
   "snippet": "Seán Roche, Education Engineer at LangChain, walks through how he and Daniel Shea tested TypeSafe AI's Jev as a judge for agent evals, in this talk from the LangChain SF Meetup with TypeSafe AI. They stored five frozen traces from a Deep Agents weather agent in LangSmith and scored them 100 times with Jev and three LLM judges (GPT-5.6 Luna, GPT-5.6 Terra, and Claude Sonnet 4.6). On a continuous 0…",
   "source": "yt-langchain",
   "status": "passed",
@@ -34411,6 +34475,16 @@
   "status": "dropped:keyword",
   "title": "Closing Remarks - André Wanlin & Michael Spiegel, Program Committee Co-Chairs"
  },
+ "https://www.youtube.com/watch?v=QcRXgSNsgb4": {
+  "first_seen": "2026-11-27",
+  "kind": "watch",
+  "published": "2026-11-26",
+  "shown": "2026-11-27",
+  "snippet": "Agent Governance Lives in the OS - Alexander Sklar & Roberth Karman, Microsoft Governance is what we want from agent systems: to know, and prove, what an agent did, what it was allowed to do, and what it could not. Most of the conversation about how to get there happens at the wrong layer: protocol design, permission prompts, system prompts. Those help. They are not enforcement. What actually…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Agent Governance Lives in the OS - Alexander Sklar & Roberth Karman, Microsoft"
+ },
  "https://www.youtube.com/watch?v=QyXPRV_bU4A": {
   "first_seen": "2026-11-12",
   "kind": "watch",
@@ -35892,6 +35966,14 @@
   "what": "Video on scaling custom GitHub Copilot agents",
   "why": "Not suitable for an experienced engineer seeking buildable open‑source guidance"
  },
+ "https://www.youtube.com/watch?v=bFcob2p6u3A": {
+  "first_seen": "2026-11-27",
+  "kind": "watch",
+  "published": "2026-11-26",
+  "source": "yt-ai-engineer",
+  "status": "dropped:keyword",
+  "title": "Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI"
+ },
  "https://www.youtube.com/watch?v=bFhkQoZdZlc": {
   "first_seen": "2026-11-12",
   "kind": "watch",
@@ -36430,6 +36512,15 @@
   "status": "passed",
   "title": "Your Team's Agents Are All Shipping to the Same Code at Once - Patrick Debois, Tessl"
  },
+ "https://www.youtube.com/watch?v=ff5o3F_SKO0": {
+  "first_seen": "2026-11-27",
+  "kind": "watch",
+  "published": "2026-11-26",
+  "snippet": "For the last two years the default answer to \"my agent gets this wrong\" has been a better prompt, a bigger model or an LLM judge in the loop. Fine-tuning felt like something only labs did. We think that's changing, and the reason is ground truth. Here is how in under $500 using a single 8xH100 Node and open weights model *REDACTED* running LoRA-SFT we were able to run at 30x less the cost of…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Why would I ever Fine-Tune a Model? - Ariel Shulman, Nvidia"
+ },
  "https://www.youtube.com/watch?v=fwypmxVg96U": {
   "first_seen": "2026-11-10",
   "kind": "watch",
@@ -36480,6 +36571,15 @@
   "title": "Meet Naoki Oguchi - Speaker at KubeCon + CloudNativeCon North America",
   "what": "Naoki Oguchi’s talk on CoHDI and memory‑aware Kubernetes orchestration",
   "why": "The talk is a product announcement with no technical detail or actionable guidance."
+ },
+ "https://www.youtube.com/watch?v=gEiM4HBtPAU": {
+  "first_seen": "2026-11-27",
+  "kind": "watch",
+  "published": "2026-11-26",
+  "snippet": "Are We Ready? Security in a Headless World - Dexter Horthy, HumanLayer, Ian Livingstone, Keycard, Allie Howe, Keycard, Andrew Becherer, Socket & Scott Johnston, Fly.io As software becomes something agents call directly through APIs, MCP endpoints, and tools, the human-facing UI may become optional. But the UI did more for security than we gave it credit for: it constrained actions, showed humans…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Are We Ready? Dexter Horthy, Allie Howe, Andrew Becherer & Scott Johnston"
  },
  "https://www.youtube.com/watch?v=gLbewwQdoSk": {
   "first_seen": "2026-10-09",

@@ -319,6 +319,13 @@
    "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
    "https://www.youtube.com/watch?v=AekKS44xBhI",
    "https://www.youtube.com/watch?v=btuLWMpzwtI"
+  ],
+  "2026-11-27": [
+   "https://www.langchain.com/blog/langsmith-coding-agents-roi",
+   "https://openai.com/index/building-self-improving-tax-agents-with-codex",
+   "https://huggingface.co/blog/training-swarms",
+   "https://www.youtube.com/watch?v=QcRXgSNsgb4",
+   "https://www.youtube.com/watch?v=9mNnoPdT0q0"
   ]
  },
  "rollup": {
@@ -436,7 +443,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
