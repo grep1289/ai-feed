@@ -89,10 +89,10 @@
  },
  {
   "error": null,
-  "fetched": 918,
+  "fetched": 919,
   "id": "huggingface-blog",
   "name": "Hugging Face Blog",
-  "new": 2,
+  "new": 1,
   "ok": true
  },
  {
@@ -108,7 +108,7 @@
   "fetched": 15,
   "id": "yt-aaif",
   "name": "Agentic AI Foundation",
-  "new": 3,
+  "new": 0,
   "ok": true
  },
  {
@@ -180,7 +180,7 @@
   "fetched": 10,
   "id": "gh-modelcontextprotocol-registry",
   "name": "modelcontextprotocol/registry",
-  "new": 0,
+  "new": 5,
   "ok": true
  },
  {
@@ -284,7 +284,7 @@
   "fetched": 10,
   "id": "gh-strands-agents-sdk-python",
   "name": "strands-agents/sdk-python",
-  "new": 0,
+  "new": 5,
   "ok": true
  },
  {
@@ -364,7 +364,7 @@
   "fetched": 10,
   "id": "gh-langfuse-langfuse",
   "name": "langfuse/langfuse",
-  "new": 2,
+  "new": 0,
   "ok": true
  },
  {

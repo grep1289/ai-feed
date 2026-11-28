@@ -326,6 +326,13 @@
    "https://huggingface.co/blog/training-swarms",
    "https://www.youtube.com/watch?v=QcRXgSNsgb4",
    "https://www.youtube.com/watch?v=9mNnoPdT0q0"
+  ],
+  "2026-11-28": [
+   "https://www.langchain.com/blog/protect-sensitive-data-in-your-traces-new-controls-in-langsmith",
+   "https://www.anthropic.com/engineering/how-we-contain-claude",
+   "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization",
+   "https://www.youtube.com/watch?v=ff5o3F_SKO0",
+   "https://www.youtube.com/watch?v=PY5d-_fycso"
   ]
  },
  "rollup": {
@@ -443,7 +450,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

@@ -6273,6 +6273,7 @@
   "first_seen": "2026-11-26",
   "kind": "read",
   "published": "2026-11-25",
+  "shown": "2026-11-28",
   "snippet": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
   "source": "github-blog-ai",
   "status": "passed",
@@ -12074,6 +12075,33 @@
   "status": "passed",
   "title": "v1.8.16"
  },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.17": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "What's Changed Prepare staging workload identities for usage jobs by @rdimitrov in #1911 Preview candidate production settings from main by @rdimitrov in #1913 Promote registry v1.8.16 to production by @rdimitrov in #1912 Switch staging usage jobs to their GKE identities by @rdimitrov in #1914 Retire the shared staging usage credential by @rdimitrov in #1915 Prepare production workload identities…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.17"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.18": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "What's Changed Promote registry v1.8.17 to production by @rdimitrov in #1925 Enforce the publisher metadata size limit on server edits by @rdimitrov in #1926 Full Changelog : v1.8.17...v1.8.18",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.18"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.19": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "What's Changed Promote registry v1.8.18 to production by @rdimitrov in #1927 Bound distinct package ownership checks on publish and edit by @rdimitrov in #1928 Full Changelog : v1.8.18...v1.8.19",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.19"
+ },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.2": {
   "first_seen": "2026-10-24",
   "kind": "release",
@@ -12082,6 +12110,24 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.2"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.20": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "What's Changed Promote registry v1.8.19 to production by @rdimitrov in #1929 Validate generic OIDC extra claim types before matching by @rdimitrov in #1930 Full Changelog : v1.8.19...v1.8.20",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.20"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.21": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "What's Changed Promote registry v1.8.20 to production by @rdimitrov in #1931 Bound server record and nested string sizes on publish and edit by @rdimitrov in #1932 Apply publish size limits to /validate on both API versions by @rdimitrov in #1933 Full Changelog : v1.8.20...v1.8.21",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.21"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.3": {
   "first_seen": "2026-10-24",
@@ -13561,6 +13607,14 @@
   "status": "dropped:prerelease",
   "title": "0.174.0-alpha.8"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.174.0-alpha.9": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.174.0-alpha.9"
+ },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.19.4": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14204,6 +14258,15 @@
   "status": "passed",
   "title": "v2.76.0 (2026-11-26)"
  },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.77.0": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "What's Changed ⚠️ Compatibility Notes Add SQLite, Postgres and MongoDB backends for ConversationStore , and rename the Pax session store to SqliteSessionStore by @DouweM in #10473 SqliteConversationStore and ConversationConflict in pydantic_ai_harness.step_persistence.conversations , the Pax session-browser store, are renamed SqliteSessionStore and SessionConflict . The old names still import,…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v2.77.0 (2026-11-27)"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.1.2": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14303,6 +14366,15 @@
   "status": "passed",
   "title": "harness-cli/v0.5.0"
  },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.6.0": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "harness-cli/v0.6.0 Auto-drafted from commits in harness-cli/v0.5.0..harness-cli/v0.6.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bedrock): place cache points for GPT-5.6+ on Converse, falling back to implicit caching (Python) ( #6607 ) ( c10861c )…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-cli/v0.6.0"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.1.2": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14384,6 +14456,15 @@
   "status": "passed",
   "title": "harness-python/v0.5.0"
  },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.6.0": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "harness-python/v0.6.0 Auto-drafted from commits in harness-python/v0.5.0..harness-python/v0.6.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bedrock): place cache points for GPT-5.6+ on Converse, falling back to implicit caching (Python) ( #6607 ) ( c10861c )…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-python/v0.6.0"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript%2Fv0.1.1": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14464,6 +14545,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "harness-typescript/v0.5.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript%2Fv0.6.0": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "harness-typescript/v0.6.0 Auto-drafted from commits in harness-typescript/v0.5.0..harness-typescript/v0.6.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bedrock): place cache points for GPT-5.6+ on Converse, falling back to implicit caching (Python) ( #6607 ) ( c10861c…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-typescript/v0.6.0"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/mcp%2Fv0.3.0": {
   "first_seen": "2026-10-05",
@@ -14618,6 +14708,15 @@
   "status": "passed",
   "title": "python/v1.67.0"
  },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.68.0": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "python/v1.68.0 Auto-drafted from commits in python/v1.67.0..python/v1.68.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bedrock): place cache points for GPT-5.6+ on Converse, falling back to implicit caching (Python) ( #6607 ) ( c10861c ) feat(interventions): add a…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "python/v1.68.0"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.19.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14689,6 +14788,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "typescript/v1.26.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.27.0": {
+  "first_seen": "2026-11-28",
+  "kind": "release",
+  "published": "2026-11-27",
+  "snippet": "typescript/v1.27.0 Auto-drafted from commits in typescript/v1.26.0..typescript/v1.27.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bedrock): place cache points for GPT-5.6+ on Converse, falling back to implicit caching (Python) ( #6607 ) ( c10861c )…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "typescript/v1.27.0"
  },
  "https://hamel.dev/": {
   "first_seen": "2026-10-05",
@@ -22398,6 +22506,14 @@
   "status": "dropped:keyword",
   "title": "Scaling robotics datasets with video encoding"
  },
+ "https://huggingface.co/blog/video-trainium3": {
+  "first_seen": "2026-11-28",
+  "kind": "read",
+  "published": "2026-11-27",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5"
+ },
  "https://huggingface.co/blog/video_gen": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -26069,6 +26185,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-05-25",
+  "shown": "2026-11-28",
   "snippet": "As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here’s what we’ve learned building containment for claude.ai, Claude Code, and Cowork.\\n",
   "source": "anthropic-engineering",
   "status": "passed",
@@ -30910,6 +31027,7 @@
   "first_seen": "2026-11-18",
   "kind": "read",
   "published": "2026-11-17",
+  "shown": "2026-11-28",
   "snippet": "New controls are now in LangSmith to help teams manage access to sensitive trace data. Learn more.",
   "source": "langchain-blog",
   "status": "passed",
@@ -33673,6 +33791,15 @@
   "what": "A conference talk discussing shortcomings in agent evaluation practices that surface only in production environments.",
   "why": "Provides insights into common pitfalls to avoid when designing and measuring agent systems in real deployments."
  },
+ "https://www.youtube.com/watch?v=K5_ST-kMrvY": {
+  "first_seen": "2026-11-28",
+  "kind": "watch",
+  "published": "2026-11-27",
+  "snippet": "Most steps in an AI product are bounded decisions, not generation: classifying a query, routing to an expert, ranking suggestions, checking a citation. Chinmay Goyal, a software engineer on Glean Assistant, shows how Glean moved these steps to Jev, TypeSafe's decision model. The results include expert routing with about 8x lower latency, follow-up suggestions on time in 99.2% of cases with zero…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Stop Paying LLM Prices for Yes-or-No Answers — Chinmay Goyal, Glean"
+ },
  "https://www.youtube.com/watch?v=KAITWbHLSSE": {
   "first_seen": "2026-10-07",
   "kind": "watch",
@@ -34311,6 +34438,7 @@
   "first_seen": "2026-11-26",
   "kind": "watch",
   "published": "2026-11-25",
+  "shown": "2026-11-28",
   "snippet": "Jess Weng from LangChain Academy plays an escape room video game that teaches Deep Agents, LangChain's open-source agent harness, as you go. Polly, a deep agent, helps her find the password to a haunted manor where every room is a folder and every object is a file, and each clue turns on something the harness does, from grep keeping the context window clear to asking a human before opening a…",
   "source": "yt-langchain",
   "status": "passed",
@@ -36159,6 +36287,15 @@
   "status": "passed",
   "title": "Stop Shipping LLM Settings That Only Win on Paper - Rohan Pandey & Balaji Varadarajan, DigitalOcean"
  },
+ "https://www.youtube.com/watch?v=cYcYfM9Mvwo": {
+  "first_seen": "2026-11-28",
+  "kind": "watch",
+  "published": "2026-11-27",
+  "snippet": "Cloudflare bet early that AI models would get smaller and network latency would matter. Instead models grew to trillions of parameters, so Cloudflare pivoted to serving them. Then System 1 decision models arrived, and Cloudflare trained its own over a weekend and shipped four models in three weeks. Michelle Chen, group PM for Workers AI, tells that story and demos Clef and Cleric alongside an LLM…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Why Cloudflare Became a Neolab — Michelle Chen, Cloudflare"
+ },
  "https://www.youtube.com/watch?v=cf2IhzqeQH4": {
   "first_seen": "2026-10-07",
   "kind": "watch",
@@ -36516,6 +36653,7 @@
   "first_seen": "2026-11-27",
   "kind": "watch",
   "published": "2026-11-26",
+  "shown": "2026-11-28",
   "snippet": "For the last two years the default answer to \"my agent gets this wrong\" has been a better prompt, a bigger model or an LLM judge in the loop. Fine-tuning felt like something only labs did. We think that's changing, and the reason is ground truth. Here is how in under $500 using a single 8xH100 Node and open weights model *REDACTED* running LoRA-SFT we were able to run at 30x less the cost of…",
   "source": "yt-aaif",
   "status": "passed",
