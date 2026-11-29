@@ -10172,6 +10172,15 @@
   "status": "passed",
   "title": "deepagents==0.7.42"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.43": {
+  "first_seen": "2026-11-29",
+  "kind": "release",
+  "published": "2026-11-28",
+  "snippet": "Bug Fixes Fixed filesystem permission rules to match dotfiles. ( #8066 ) Preserved HTML comment syntax inside Markdown code in memory files. ( #8065 ) Full changelog Special thanks to everyone who reported the issues addressed in this release: Mateo Toniolo (@mateotoniolo) ( #8035 ) Internal maintainers: Mason Daugherty (@mdrxy) Released by: Mason Daugherty (@mdrxy) Git log since…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents==0.7.43"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-acp%3D%3D0.0.13": {
   "first_seen": "2026-10-13",
   "kind": "release",
@@ -10378,6 +10387,15 @@
   "source": "gh-langchain-ai-deepagents",
   "status": "passed",
   "title": "deepagents-code==0.2.15"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.16": {
+  "first_seen": "2026-11-29",
+  "kind": "release",
+  "published": "2026-11-28",
+  "snippet": "Features Show resolved ${VAR} values in MCP approval prompts ( #8062 ). Bug Fixes Harden fetch_url against SSRF bypasses by fixing URL parser inconsistencies, matching requests hostname encoding, and refusing connections to unpinned hosts ( #8056 , #8055 , #8063 ). Prevent project .env files from redirecting provider and LangSmith endpoints ( #8058 ). Bind MCP approvals to interpolated launch…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.16"
  },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.2": {
   "first_seen": "2026-10-27",
@@ -15809,6 +15827,7 @@
   "first_seen": "2026-11-26",
   "kind": "read",
   "published": "2026-11-25",
+  "shown": "2026-11-29",
   "snippet": "",
   "source": "huggingface-blog",
   "status": "passed",
@@ -27570,6 +27589,7 @@
   "first_seen": "2026-10-21",
   "kind": "read",
   "published": "2026-05-25",
+  "shown": "2026-11-29",
   "snippet": "As agents grow more capable, so does their potential blast radius. The engineering question is how to cap it. Here’s what we’ve learned building containment for claude.ai, Claude Code, and Cowork.",
   "source": "anthropic-engineering",
   "status": "passed",
@@ -31375,6 +31395,7 @@
   "first_seen": "2026-11-18",
   "kind": "read",
   "published": "2026-11-17",
+  "shown": "2026-11-29",
   "snippet": "Proactive agents work toward goals in the background and check in when they need you. What we've learned about memory and UX from building GTM Agent and Robin.",
   "source": "langchain-blog",
   "status": "passed",
@@ -32226,6 +32247,15 @@
   "status": "passed",
   "title": "Answering your questions about GPT-Live"
  },
+ "https://www.youtube.com/watch?v=5hhlNHRVxB4": {
+  "first_seen": "2026-11-29",
+  "kind": "watch",
+  "published": "2026-11-28",
+  "snippet": "Millions of people use Workday to check their pay, book time off and find their team, and most of those requests are too simple to wait on a full LLM turn. Scott Roberts, principal engineer at Workday, shows how Workday's Sana uses Jev as a System One model from the UI to the database: picking the right action card while you type, and running inside DuckDB as a SQL filter. Speaker info: -…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Autocomplete for Actions: System One from the UI to the DB — Scott Roberts, Workday"
+ },
  "https://www.youtube.com/watch?v=5kTFyEOgark": {
   "first_seen": "2026-10-07",
   "kind": "watch",
@@ -33037,6 +33067,15 @@
   "title": "Cooking with Codex: Ep. 1",
   "what": "Cooking with Codex episode showcases a cooking demo with OpenAI tools.",
   "why": "No actionable technical guidance for building agents."
+ },
+ "https://www.youtube.com/watch?v=DQwcuXgAIA0": {
+  "first_seen": "2026-11-29",
+  "kind": "watch",
+  "published": "2026-11-28",
+  "snippet": "ZoomInfo's agent reported that it scheduled an email. It never did, and the LLM judge checking its work approved it anyway. Brian Kennedy, an engineer on ZoomInfo's agentic platform, shows how an audit of 500 production steps found the judge was right only 65% of the time, often trusting the agent's story over the tool results. The fix: replace one big \"is this good?\" with seven small yes-or-no…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Your LLM Judge Is Hallucinating Too — Brian Kennedy, ZoomInfo"
  },
  "https://www.youtube.com/watch?v=DWzGgEvpX1I": {
   "first_seen": "2026-10-06",
@@ -34896,6 +34935,7 @@
   "first_seen": "2026-11-25",
   "kind": "watch",
   "published": "2026-11-24",
+  "shown": "2026-11-29",
   "snippet": "Allie Laabs, Founding Developer Advocate at TypeSafe AI, explains why the company calls its model Jev a System One model, after Daniel Kahneman's term for the quick, intuitive judgments a knowledgeable person makes in seconds. With a customer support routing example, she shows how putting a whole decision into one Jev question leads to prompt gymnastics. Her alternative is to ask Jev only the…",
   "source": "yt-langchain",
   "status": "passed",
@@ -36714,6 +36754,7 @@
   "first_seen": "2026-11-27",
   "kind": "watch",
   "published": "2026-11-26",
+  "shown": "2026-11-29",
   "snippet": "Are We Ready? Security in a Headless World - Dexter Horthy, HumanLayer, Ian Livingstone, Keycard, Allie Howe, Keycard, Andrew Becherer, Socket & Scott Johnston, Fly.io As software becomes something agents call directly through APIs, MCP endpoints, and tools, the human-facing UI may become optional. But the UI did more for security than we gave it credit for: it constrained actions, showed humans…",
   "source": "yt-aaif",
   "status": "passed",
