@@ -303,6 +303,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-05-21",
+  "shown": "2026-11-30",
   "snippet": "The release candidate for the next Model Context Protocol (MCP) specification is now available: a stateless protocol core, the Extensions framework, Tasks, MCP Apps, authorization hardening, and a formal deprecation policy.",
   "source": "mcp-blog",
   "status": "passed",
@@ -18446,6 +18447,7 @@
   "first_seen": "2026-11-26",
   "kind": "read",
   "published": "2026-11-25",
+  "shown": "2026-11-30",
   "snippet": "",
   "source": "huggingface-blog",
   "status": "passed",
@@ -31376,6 +31378,7 @@
   "first_seen": "2026-11-17",
   "kind": "read",
   "published": "2026-11-16",
+  "shown": "2026-11-30",
   "snippet": "We reorganized LangSmith around a single agent record. Build, run, improve, and govern every agent from one place, on any framework or runtime.",
   "source": "langchain-blog",
   "status": "passed",
@@ -32136,6 +32139,15 @@
   "what": "A product‑centric talk on debugging voice agents at Arize AI.",
   "why": "Not suitable for building or learning concrete techniques."
  },
+ "https://www.youtube.com/watch?v=438fSpJ-FjE": {
+  "first_seen": "2026-11-30",
+  "kind": "watch",
+  "published": "2026-11-29",
+  "snippet": "An agent can produce a valid tool call and still violate the rules of your domain. Frank Coyle shows how ontologies add logical constraints around probabilistic LLMs, using an agent loop to locate checks before and after tool execution. He connects shared definitions and reusable vocabularies to knowledge graphs, Claude Code hooks, and validation with Pydantic, SHACL and SPARQL. Speaker info: -…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley"
+ },
  "https://www.youtube.com/watch?v=44GBqQGc-v0": {
   "first_seen": "2026-11-09",
   "kind": "watch",
@@ -32440,6 +32452,15 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "The Hardest Part of Adopting Backstage Has Nothing... - Juan Pablo Garcia Ripa & Alejandro Quisbert"
+ },
+ "https://www.youtube.com/watch?v=6zJIyE-Wy_8": {
+  "first_seen": "2026-11-30",
+  "kind": "watch",
+  "published": "2026-11-29",
+  "snippet": "One more prompt can turn into another hour at the keyboard. Scott Tolinski shares his experience of AI coding stress alongside a developer survey with more than 4,000 responses. He examines the pull of variable rewards, pressure to ship more, decision fatigue from parallel agents, and changing coding skills, then discusses habits that help him protect attention and time away from screens. Speaker…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "The True Cost of AI Coding — Scott Tolinski, Syntax"
  },
  "https://www.youtube.com/watch?v=7Bv68f5szSU": {
   "first_seen": "2026-10-05",
@@ -33536,6 +33557,16 @@
   "title": "How To Build A Harness With Jev | A LangChain x TypeSafe Conversation",
   "what": "",
   "why": ""
+ },
+ "https://www.youtube.com/watch?v=HIVVDNNb_24": {
+  "first_seen": "2026-11-30",
+  "kind": "watch",
+  "published": "2026-11-29",
+  "shown": "2026-11-30",
+  "snippet": "Stop Agents From Leaking Your Secrets - AI Hooks To The Rescue - Dwayne McDaniel, GitGuardian Git gives us a way to automate just about anything. With Git hooks and off-the-shelf security tools, developers have been able to weave all sorts of checks into their Git rituals, 'shifting left' in order to eliminate security rework later. But Git was made for humans, and only the commit was meant to be…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Stop Agents From Leaking Your Secrets - AI Hooks To The Rescue - Dwayne McDaniel, GitGuardian"
  },
  "https://www.youtube.com/watch?v=HTzgC3FoYsI": {
   "first_seen": "2026-10-09",
@@ -36030,6 +36061,15 @@
   "what": "An on‑prem AI platform at Optiver that routes model inference, budgets, and enables same‑day deployment of new models",
   "why": "Engineers can learn how to architect a meta‑harness, inference gateway, and deployment pipeline for production AI"
  },
+ "https://www.youtube.com/watch?v=aHcf51UADUY": {
+  "first_seen": "2026-11-30",
+  "kind": "watch",
+  "published": "2026-11-29",
+  "snippet": "Join us at AGNTCon + MCPCon NA 2026, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Multi Agent System for 5,000+ Developers"
+ },
  "https://www.youtube.com/watch?v=aMqBsTRD2XA": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -37937,6 +37977,15 @@
   "status": "dropped:keyword",
   "title": "Stop Fine-Tuning to Fix Retrieval Problems — Anant Srivastava"
  },
+ "https://www.youtube.com/watch?v=qgA9xm4GuS4": {
+  "first_seen": "2026-11-30",
+  "kind": "watch",
+  "published": "2026-11-29",
+  "snippet": "Don't Merge That: An Agentic Approach to Catching Outages at 10,000 PRs a Week - Joris Bonnefoy, Datadog At Datadog, we ship more than 10,000 pull requests a week. At that scale, human reviewers can't catch every ticking time bomb — the missing timeout that causes a cascading failure, the silent behavioral change that breaks every caller at once, the cold cache that thundering-herds a dependency…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Don't Merge That: An Agentic Approach to Catching Outages at 10,000... - Joris Bonnefoy, Datadog"
+ },
  "https://www.youtube.com/watch?v=qgfUuvNfDXs": {
   "first_seen": "2026-10-29",
   "kind": "watch",
@@ -37968,6 +38017,7 @@
   "first_seen": "2026-11-25",
   "kind": "watch",
   "published": "2026-11-24",
+  "shown": "2026-11-30",
   "snippet": "Sydney Runkle, Product Manager on LangChain's open source team, walks through where decision models like TypeSafe AI's Jev fit in an agent harness, the layer around the core agent loop where much of the logic runs on extra LLM calls that slow the application down. In one LangChain A/B test, routed threads took much longer than unrouted ones because of the routing LLM call itself, which she only…",
   "source": "yt-langchain",
   "status": "passed",
@@ -38757,6 +38807,15 @@
   "source": "yt-ai-engineer",
   "status": "dropped:keyword",
   "title": "Why AI Won't Replace Stock Pickers - Jack Woodruff, Candlestick & Vinoo Ganesh, Kepler"
+ },
+ "https://www.youtube.com/watch?v=y9dJET0EOvI": {
+  "first_seen": "2026-11-30",
+  "kind": "watch",
+  "published": "2026-11-29",
+  "snippet": "Is Your Agent Any Good? Lessons From a Wide and a Deep Deployment - Ethan Lo & Jason Jiang, Adaptive Security One of our agents knows its false positive rate to the decimal. For the other few hundred, 🤷‍♂️ That's the gap between two teams at Adaptive Security, an AI cybersecurity startup. AI Enablement (Ethan) rolled out agents to 200+ people in every department. One of the most popular was built…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Is Your Agent Any Good? Lessons From a Wide and a... - Ethan Lo & Jason Jiang, Adaptive Security"
  },
  "https://www.youtube.com/watch?v=yC72iQx6rM0": {
   "first_seen": "2026-11-09",
