@@ -347,6 +347,13 @@
    "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
    "https://www.youtube.com/watch?v=HIVVDNNb_24",
    "https://www.youtube.com/watch?v=qquIt--ANqI"
+  ],
+  "2026-12-01": [
+   "https://www.langchain.com/blog/build-an-auditable-vc-research-agent-with-the-perplexity-agent-api-langgraph-and-langsmith",
+   "https://huggingface.co/blog/allenai/dr-tulu2",
+   "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell",
+   "https://www.youtube.com/watch?v=egFi8ZWG3Sc",
+   "https://www.youtube.com/watch?v=aHcf51UADUY"
   ]
  },
  "rollup": {
@@ -452,7 +459,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
