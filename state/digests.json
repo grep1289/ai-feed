@@ -354,6 +354,13 @@
    "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell",
    "https://www.youtube.com/watch?v=egFi8ZWG3Sc",
    "https://www.youtube.com/watch?v=aHcf51UADUY"
+  ],
+  "2026-12-03": [
+   "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces",
+   "https://openai.com/index/building-codex-windows-sandbox",
+   "https://huggingface.co/blog/allenai/molmoweb2",
+   "https://www.youtube.com/watch?v=lpfenT47boI",
+   "https://www.youtube.com/watch?v=qgA9xm4GuS4"
   ]
  },
  "rollup": {
@@ -459,7 +466,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

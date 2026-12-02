@@ -136,6 +136,89 @@
   "what": "Article about Open Responses updates for AI developers",
   "why": "No actionable technical content for engineers"
  },
+ "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-25",
+  "snippet": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog .",
+  "source": "github-blog-ai",
+  "status": "passed",
+  "title": "How to choose the next safe step in application modernization"
+ },
+ "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-30",
+  "snippet": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+  "source": "github-blog-ai",
+  "status": "passed",
+  "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+ },
+ "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-17",
+  "snippet": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud. The post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog .",
+  "source": "github-blog-ai",
+  "status": "passed",
+  "title": "Building the Agent Host Protocol for sessions that continue across devices"
+ },
+ "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-25",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "Art of play in the age of AI"
+ },
+ "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-13",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "GitHub availability report: October 2026"
+ },
+ "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-24",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "These are the gifts developers will actually want"
+ },
+ "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-17",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "Maintainers don’t need more AI bug reports. They need fixes."
+ },
+ "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-19",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "The best things in open source are built together"
+ },
+ "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "How do you build securely when AI is writing more of the code?"
+ },
+ "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-11-30",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "Private vulnerability reporting is reshaping open source security on GitHub"
+ },
  "https://blog.modelcontextprotocol.io/posts/2025-07-29-prompts-for-automation": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -3232,6 +3315,14 @@
   "status": "dropped:category",
   "title": "Claude Managed Agents: get to production 10x faster"
  },
+ "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Claude Managed Agents for Amazon Bedrock is now available in public preview"
+ },
  "https://claude.com/resources/articles/claude-managed-agents-memory": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -4392,6 +4483,14 @@
   "status": "dropped:category",
   "title": "New in Claude Managed Agents: dreaming, outcomes, and multiagent orchestration"
  },
+ "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "New ways to build with Claude on AWS"
+ },
  "https://claude.com/resources/articles/observability-for-developers-building-connectors": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -4527,6 +4626,14 @@
   "source": "claude-blog",
   "status": "dropped:category",
   "title": "Run Claude Code sessions on your own compute"
+ },
+ "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Run Claude on premises via AWS AI Factories"
  },
  "https://claude.com/resources/articles/running-an-ai-native-engineering-org": {
   "first_seen": "2026-10-07",
@@ -5268,6 +5375,14 @@
   "status": "dropped:keyword",
   "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips"
  },
+ "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "google-developers-ai",
+  "status": "dropped:keyword",
+  "title": "Benchmarking MoE Training on Ironwood, Part 2: Pursuing peak performance"
+ },
  "https://developers.googleblog.com/bringing-visual-graph-debugging-to-custom-edge-compilers-with-model-explorer": {
   "first_seen": "2026-10-21",
   "kind": "read",
@@ -5504,6 +5619,14 @@
   "source": "google-developers-ai",
   "status": "passed",
   "title": "How Agent Anomaly Detection scores on benchmarks we didn't write"
+ },
+ "https://developers.googleblog.com/how-payermax-lifted-checkout-conversion-by-63-and-payment-success-rate-by-38-with-the-dynamic-google-pay-button": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "google-developers-ai",
+  "status": "dropped:keyword",
+  "title": "How PayerMax lifted checkout conversion by 6.3% and Payment Success Rate by 3.8% with the dynamic Google Pay button"
  },
  "https://developers.googleblog.com/integrating-torchtpu-into-torchtitan-and-optimizing-models-for-tpu": {
   "first_seen": "2026-10-21",
@@ -7419,6 +7542,15 @@
   "status": "passed",
   "title": "v0.3.293"
  },
+ "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.294": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-01",
+  "snippet": "0.3.294 (2026-12-01) Features sentinel: a sentinel inside Inspect records when each check ran and how long it took ( #6859 ) ( 327f1bb ) sentinel: a sentinel sidecar's times, unjudged stages and totals are in the eval log ( #6881 ) ( f1de9ca ) Bug Fixes inspect ctl config --max-connections reaches models that start generating after the retune ( #6874 ) ( 2827765 ) multi-epoch eval no longer…",
+  "source": "gh-ukgovernmentbeis-inspect_ai",
+  "status": "passed",
+  "title": "v0.3.294"
+ },
  "https://github.com/a2aproject/A2A/releases/tag/v0.2.1": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -8534,6 +8666,15 @@
   "status": "passed",
   "title": "Update claude-api skill: managed-agents-onboard from a quickstart nam…"
  },
+ "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-01",
+  "snippet": "Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, and new guides (#2327) * Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, and new guides Bring the skill up to date with the current public docs: Claude Fable 5.2 and Claude Mythos 5.2, API version 2026-10-21, model retirements, and Managed Agents as the default for new agents. Add guides for message threads,…",
+  "source": "gh-anthropics-skills",
+  "status": "passed",
+  "title": "Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, an…"
+ },
  "https://github.com/anthropics/skills/commit/89dcaa3a283f79ed84fd8fe53e2208b9442a6427": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -9100,6 +9241,15 @@
   "source": "gh-crewaiinc-crewai",
   "status": "passed",
   "title": "1.15.47"
+ },
+ "https://github.com/crewAIInc/crewAI/releases/tag/1.15.48": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "snippet": "What's Changed Features Keep tool calls and results across conversational turns ( #10026 ) Pause a conversation turn for approval before listed tools run ( #10030 ) Let load_skill read a skill's reference files ( #10029 ) Sign each MCP HTTP request with an httpx.Auth ( #10028 ) Bug Fixes Fix build tool schemas whose property names start with an underscore ( #10138 ) Resolve traversal issue by…",
+  "source": "gh-crewaiinc-crewai",
+  "status": "passed",
+  "title": "1.15.48"
  },
  "https://github.com/github/github-mcp-server/releases/tag/latest-release": {
   "first_seen": "2026-10-05",
@@ -11033,6 +11183,15 @@
   "status": "passed",
   "title": "langgraph-cli==0.4.44"
  },
+ "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-01",
+  "snippet": "Changes since cli==0.4.44 release(cli): 0.4.45 ( #9974 ) feat(cli): accept unchanged create-only flags when updating an Agent Server ( #9943 )",
+  "source": "gh-langchain-ai-langgraph",
+  "status": "passed",
+  "title": "langgraph-cli==0.4.45"
+ },
  "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.1.1": {
   "first_seen": "2026-10-15",
   "kind": "release",
@@ -11698,6 +11857,15 @@
   "source": "gh-langfuse-langfuse",
   "status": "passed",
   "title": "v4.91.0"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.92.0": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "snippet": "What's Changed Features feat(ui-customization): add LANGFUSE_UI_HIDE_BOOK_A_CALL to hide Book a call links by @nimarb in #21248 feat(billing): show plan activation after returning from CHB checkout by @Steffen911 in #21196 feat(evals): start decision models on trace messages with a single messages key by @marliessophie in #21271 feat: Add SCIM groups by @jordibosch20 in #19134 feat(web): send…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.92.0"
  },
  "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.19.0": {
   "first_seen": "2026-10-05",
@@ -13813,6 +13981,86 @@
   "status": "dropped:prerelease",
   "title": "0.174.0-alpha.9"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.10": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.175.0-alpha.10"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.11": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "rust-v0.175.0-alpha.11"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.12": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "rust-v0.175.0-alpha.12"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.3": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.175.0-alpha.3"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.4": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.175.0-alpha.4"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.5": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.175.0-alpha.5"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.6": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.175.0-alpha.6"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.7": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.175.0-alpha.7"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.8": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.175.0-alpha.8"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.9": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.175.0-alpha.9"
+ },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.19.4": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -13963,6 +14211,15 @@
   "status": "passed",
   "title": "v0.26.1"
  },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-01",
+  "snippet": "Special thanks Thanks to Luca Franco for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. Original report · Python fix 0.26.2 (2026-12-01) Bug Fixes clean the session window when a compaction wrapper's store applies the limit ( 81d25ba ) deps: bump actions/create-github-app-token from 3.3.0 to 3.4.0 ( #6301 ) ( 229d04d ) deps: bump…",
+  "source": "gh-openai-openai-agents-python",
+  "status": "passed",
+  "title": "v0.26.2"
+ },
  "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1": {
   "first_seen": "2026-11-21",
   "kind": "release",
@@ -13978,6 +14235,14 @@
   "source": "gh-openai-openai-agents-python",
   "status": "dropped:prerelease",
   "title": "Agents SDK v1.0.0-alpha.2"
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "source": "gh-openai-openai-agents-python",
+  "status": "dropped:prerelease",
+  "title": "OpenAI Agents SDK v1.0.0-alpha.3"
  },
  "https://github.com/promptfoo/promptfoo/releases/tag/0.121.17": {
   "first_seen": "2026-10-05",
@@ -14104,6 +14369,15 @@
   "source": "gh-promptfoo-promptfoo",
   "status": "passed",
   "title": "0.126.0"
+ },
+ "https://github.com/promptfoo/promptfoo/releases/tag/0.127.0": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "snippet": "0.127.0 (2026-12-02) ⚠ BREAKING CHANGES deps: update proxy-agent and reject FTP-hosted PAC ( #12614 ) deps: Promptfoo requires Node.js ^22.22.2, ^24.15.0 or >=26. Features providers: add portable Bedrock Converse schemas ( #11825 ) ( a931683 ) providers: add portable Gemini config schemas ( #11824 ) ( 07a2023 ) providers: expose LiteLLM config schemas ( #12613 ) ( 018fc35 ) providers: expose…",
+  "source": "gh-promptfoo-promptfoo",
+  "status": "passed",
+  "title": "0.127.0"
  },
  "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.0": {
   "first_seen": "2026-10-05",
@@ -14473,6 +14747,15 @@
   "source": "gh-pydantic-pydantic-ai",
   "status": "passed",
   "title": "v2.77.0 (2026-11-27)"
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.78.0": {
+  "first_seen": "2026-12-03",
+  "kind": "release",
+  "published": "2026-12-02",
+  "snippet": "What's Changed ⚠️ Compatibility Notes Attach a workspace a capability function supplies before for_run , so for_run can read ctx.workspace by @DouweM in #10528 A for_run now sees a workspace a capability function supplies, where it used to see an unattached placeholder. When nothing else supplies the workspace, the run now calls its capability functions before the other capabilities' for_run…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v2.78.0 (2026-12-02)"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.1.2": {
   "first_seen": "2026-10-05",
@@ -15674,6 +15957,14 @@
   "status": "passed",
   "title": "A New Framework for Evaluating Voice Agents (EVA)"
  },
+ "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You"
+ },
  "https://huggingface.co/blog/ServiceNow-AI/sygra-data-gen-framework": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -15992,6 +16283,16 @@
   "source": "huggingface-blog",
   "status": "dropped:keyword",
   "title": "LitPivot: Developing research ideas through dynamic contextualization within the literature landscape"
+ },
+ "https://huggingface.co/blog/allenai/molmoweb2": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "shown": "2026-12-03",
+  "snippet": "",
+  "source": "huggingface-blog",
+  "status": "passed",
+  "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning"
  },
  "https://huggingface.co/blog/allenai/novelty-bench": {
   "first_seen": "2026-10-28",
@@ -22881,6 +23182,14 @@
   "status": "dropped:keyword",
   "title": "Vision Language Models (Better, faster, stronger)"
  },
+ "https://huggingface.co/blog/voice-code-bench": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Voice Code Bench joins the Open ASR Leaderboard"
+ },
  "https://huggingface.co/blog/voice-consent-gate": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -23551,6 +23860,14 @@
   "source": "kubernetes-blog",
   "status": "dropped:keyword",
   "title": "Kubernetes v1.38 Sneak Peek"
+ },
+ "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-01",
+  "source": "kubernetes-blog",
+  "status": "dropped:keyword",
+  "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention"
  },
  "https://martinfowler.com/articles/2026-dont-like-llms.html": {
   "first_seen": "2026-10-05",
@@ -24243,6 +24560,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-05-13",
+  "shown": "2026-12-03",
   "snippet": "Learn how OpenAI built a safe, effective sandbox to enable Codex on Windows with controlled file access and network limits.",
   "source": "openai-engineering",
   "status": "passed",
@@ -26038,6 +26356,15 @@
   "source": "openai-research",
   "status": "passed",
   "title": "Text and code embeddings by contrastive pre-training"
+ },
+ "https://openai.com/index/the-demand-for-frontier-intelligence": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "snippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+  "source": "openai-research",
+  "status": "passed",
+  "title": "The demand for frontier intelligence"
  },
  "https://openai.com/index/the-instruction-hierarchy": {
   "first_seen": "2026-10-05",
@@ -28676,6 +29003,15 @@
   "status": "passed",
   "title": "Vibe physics: The AI grad student"
  },
+ "https://www.anthropic.com/research/wellbeing-ai-use": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "snippet": "We studied how about 2,000 Claude users’ wellbeing relates to their AI use. How they approached AI tended to be more closely linked to wellbeing than how much they used Claude.",
+  "source": "anthropic-research",
+  "status": "passed",
+  "title": "Wellbeing and AI use: A study of 2,000 Claude users"
+ },
  "https://www.anthropic.com/research/what-work-can-robots-do": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -29442,6 +29778,14 @@
   "source": "cncf-blog",
   "status": "passed",
   "title": "Building secure AI agent infrastructure with OpenShell"
+ },
+ "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead"
  },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
@@ -30221,6 +30565,16 @@
   "title": "EU Macroeconomic Analysis with Deep Agents and You.com",
   "what": "A LangChain Deep Agents demo that analyzes EU macroeconomic data and generates a cited briefing.",
   "why": "It shows how to build an agent that queries multiple sources, processes data, and produces structured reports, offering patterns for similar analytics projects."
+ },
+ "https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces": {
+  "first_seen": "2026-12-03",
+  "kind": "read",
+  "published": "2026-12-02",
+  "shown": "2026-12-03",
+  "snippet": "We fine-tuned GLM 5.3 Flash on Chat LangChain's production traces. It nearly matches GPT-6.1 Sol on our benchmark at 83% lower cost, and now runs in production.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "Fine-tuning an open model on our docs agent's traces"
  },
  "https://www.langchain.com/blog/fix-your-coding-agent-bill": {
   "first_seen": "2026-11-19",
@@ -31981,6 +32335,14 @@
   "status": "passed",
   "title": "Scaling Multi-Modal Models and Computer-Use Agents on Kubernetes - Kai-Hsun Chen & Hao Jiang, Hark"
  },
+ "https://www.youtube.com/watch?v=06uqzpfPgfo": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Contributing to CNCF Project Reviews:... - Dylan Page, SF Compute & Brandt Keller, Defense Unicorns"
+ },
  "https://www.youtube.com/watch?v=0EnLxIbAvYk": {
   "first_seen": "2026-11-12",
   "kind": "watch",
@@ -31998,6 +32360,15 @@
   "source": "yt-ai-engineer",
   "status": "passed",
   "title": "Engineer Your Coding Agents Like Any Other System — Zach Lloyd, Warp"
+ },
+ "https://www.youtube.com/watch?v=0S0Z8i9UoTQ": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "snippet": "Connect with the cloud native community and explore CNCF events: https://kubecon.io Agentic SDLC for Open Source Projects: What Maintainers Need to Know - Karena Angell, Red Hat & Joseph Sandoval, Adobe AI coding agents are changing how software gets built — but what does that mean for open source maintainers? This talk shares practical lessons from integrating agentic AI into real CNCF project…",
+  "source": "yt-cncf",
+  "status": "passed",
+  "title": "Agentic SDLC for Open Source Projects: What... - Karena Angell, Red Hat & Joseph Sandoval, Adobe"
  },
  "https://www.youtube.com/watch?v=0cBJ4X1LS1A": {
   "first_seen": "2026-11-13",
@@ -32155,6 +32526,14 @@
   "title": "Introducing LangSmith Trajectories: A readable view of every agent session",
   "what": "Launch announcement of LangSmith Trajectories feature",
   "why": "This is a product feature introduction with no actionable technical content for immediate implementation."
+ },
+ "https://www.youtube.com/watch?v=1hsW-qrNZSE": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Public Sector User Group Meetup: Cloud Native in the Public Sector - William Crum & Daniel Moch"
  },
  "https://www.youtube.com/watch?v=1kP4dQtUT50": {
   "first_seen": "2026-11-18",
@@ -32468,6 +32847,14 @@
   "status": "passed",
   "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley"
  },
+ "https://www.youtube.com/watch?v=43vz-pio2iU": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Keynote: Opening Remarks - Martin Hickey, Sean McGinnis, Natali Vlatko & Daniel Krook"
+ },
  "https://www.youtube.com/watch?v=44GBqQGc-v0": {
   "first_seen": "2026-11-09",
   "kind": "watch",
@@ -32483,6 +32870,14 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "Make a day of it | with ChatGPT"
+ },
+ "https://www.youtube.com/watch?v=4OPdwFhCNtY": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Ask the Experts: Technical... Karena A., Brandt K., Alex C., Chad B., Faseela K. & Kevin W."
  },
  "https://www.youtube.com/watch?v=4UtrRVtUN_g": {
   "first_seen": "2026-10-29",
@@ -32561,6 +32956,14 @@
   "title": "Who Is Making This Request? Agent Auth 101 - Kamil Potrec, Keycard",
   "what": "A video explaining agent authentication mechanisms and best practices",
   "why": "It teaches the reader how to design and implement per-agent identity, delegation, short‑lived scoped credentials, and federation for secure agent operation"
+ },
+ "https://www.youtube.com/watch?v=5N-ih13lIic": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Keynote: Closing Remarks & Awards"
  },
  "https://www.youtube.com/watch?v=5On2-C-uORY": {
   "first_seen": "2026-10-22",
@@ -32807,6 +33210,14 @@
   "source": "yt-cncf",
   "status": "passed",
   "title": "Architecting the Agentic Data Plane: Scaling MCP - Nikita Verma & Harshita Varma"
+ },
+ "https://www.youtube.com/watch?v=7WPiAxxHuFc": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Validating Kubernetes Workloads: Checklists and Best Practices - Panel"
  },
  "https://www.youtube.com/watch?v=7WUzHIF32vA": {
   "first_seen": "2026-11-01",
@@ -33396,6 +33807,14 @@
   "status": "dropped:keyword",
   "title": "ChatGPT Images: Three Ways to Get Started"
  },
+ "https://www.youtube.com/watch?v=CtVTV2Mwh70": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Git, APIs, and Kubernetes: Where Should Platform Configuration Live - Panel"
+ },
  "https://www.youtube.com/watch?v=CvmZtAPmAW4": {
   "first_seen": "2026-11-01",
   "kind": "watch",
@@ -33857,6 +34276,15 @@
   "status": "passed",
   "title": "Debugging with Studio | Introduction to LangSmith (3/12)"
  },
+ "https://www.youtube.com/watch?v=Gm0Hs5quNTE": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "snippet": "Connect with the cloud native community and explore CNCF events: https://kubecon.io Agentic AI: Let’s Build a Reference Architecture, Live? or at Least Try! - Ricardo Rocha, CERN Deploying agentic AI systems in production is moving at breakneck speed, leaving platform teams to piece together patterns for orchestration, tool sandboxing, state, and security on the fly. In this collaborative Birds…",
+  "source": "yt-cncf",
+  "status": "passed",
+  "title": "Agentic AI: Let’s Build a Reference Architecture, Live? or at Least Try! - Ricardo Rocha, CERN"
+ },
  "https://www.youtube.com/watch?v=GojQtxCT3dg": {
   "first_seen": "2026-11-21",
   "kind": "watch",
@@ -34193,6 +34621,15 @@
   "status": "passed",
   "title": "Welcome!"
  },
+ "https://www.youtube.com/watch?v=JlOGuapN_5k": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-01",
+  "snippet": "In this episode of Cooking with Codex, Astra helps build a grilled cheese simulator that lets you stretch the melted cheese, while the real sandwich cooks on the stove. Also covered: creating GIFs with ChatGPT Images 2.6, classifying text and images with the Decisions API, and what’s new in GPT-6.2 Astra and Sol. Thijs Simonian joins to show how he uses Astra and a few cameras to guide a robot…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "Cooking with Codex: Ep. 2"
+ },
  "https://www.youtube.com/watch?v=Ju-JyxDgV7g": {
   "first_seen": "2026-10-11",
   "kind": "watch",
@@ -34355,6 +34792,15 @@
   "what": "ChatGPT Enterprise adoption at Zendesk showcased in a product‑launch style video.",
   "why": "The video is a promotional overview with no technical depth, so it offers nothing actionable for an engineering lead."
  },
+ "https://www.youtube.com/watch?v=L7hEflQAQeg": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "snippet": "Not every step in an automation needs a general purpose LLM. Chibi Vikram and Kevin Bernstein show how UiPath combines deterministic workflows, fast Jev decisions and deeper agent reasoning in Maestro Flow. A live fraud investigation leads into experiments with tournament reranking and email classification, illustrating how evaluation driven search can uncover useful architectures and concentrate…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Your Automation Is Overthinking It — Chibi Vikram & Kevin Bernstein, UiPath"
+ },
  "https://www.youtube.com/watch?v=LDMzI0jGDb0": {
   "first_seen": "2026-11-12",
   "kind": "watch",
@@ -34453,6 +34899,15 @@
   "status": "dropped:keyword",
   "title": "Build Plugins for ChatGPT"
  },
+ "https://www.youtube.com/watch?v=LmvFi7__9fc": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-01",
+  "snippet": "Codex can now use a browser and desktop in Codex Cloud to build and test features or reproduce bugs. Try the app yourself via a private preview link or connect over SSH. Start in the Default environment without a repo, or create an environment with a GitHub or GitLab repo.",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "Codex Cloud Updates"
+ },
  "https://www.youtube.com/watch?v=LnQce-eHm8k": {
   "first_seen": "2026-11-01",
   "kind": "watch",
@@ -34480,6 +34935,14 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "From legal bottleneck to business partner | Legora’s Emma Kadri Bergström"
+ },
+ "https://www.youtube.com/watch?v=M8ArkAyivkc": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Platform Engineering User Group BoF - Chris Plank, NatWest Banking Group & Colin Griffin, Krumware"
  },
  "https://www.youtube.com/watch?v=M9BMTC8o9-w": {
   "first_seen": "2026-10-05",
@@ -34606,6 +35069,14 @@
   "what": "",
   "why": ""
  },
+ "https://www.youtube.com/watch?v=NQNG9MwKNWI": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Public Sector User Group BoF: Roadmap, White Papers, Our Group - William Crum & Daniel Moch"
+ },
  "https://www.youtube.com/watch?v=NQRJgER_mVA": {
   "first_seen": "2026-10-29",
   "kind": "watch",
@@ -34632,6 +35103,15 @@
   "source": "yt-langchain",
   "status": "passed",
   "title": "How Airbnb builds Trust for Guests and Hosts using AI Agents with LangGraph"
+ },
+ "https://www.youtube.com/watch?v=NXDwvNO4_HI": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "snippet": "When Chad Nelson pitches an idea, he likes to show people a working prototype. Lately, this Creative Specialist at OpenAI has been building these prototypes with Codex. In this conversation with Romain Huet, Head of DX at OpenAI, Chad shares how he uses Codex to build engaging experiences, and how playing with it often gives him an idea he hadn’t considered.",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "Unleash your creativity with Codex"
  },
  "https://www.youtube.com/watch?v=NaOkR3VSfR4": {
   "first_seen": "2026-10-09",
@@ -34827,6 +35307,14 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "Create and Share a Dashboard in ChatGPT"
+ },
+ "https://www.youtube.com/watch?v=OUB3dTl7QPI": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "Exploring Telemetry Quality - Jacob Aronoff, Tero"
  },
  "https://www.youtube.com/watch?v=O_zcc6Xl12g": {
   "first_seen": "2026-11-16",
@@ -35133,6 +35621,14 @@
   "status": "passed",
   "title": "Tales from the Alertmanager - Guido Trotter & Siavash Safi"
  },
+ "https://www.youtube.com/watch?v=R4j0Q-sxT8A": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "The CNCF Platform Engineering User Group & Platform Factors - Colin Griffin & Avinash Sabat"
+ },
  "https://www.youtube.com/watch?v=RC1AzBS3MLQ": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -35385,6 +35881,15 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "Meet Qasim Sarfraz - Speaker at KubeCon + CloudNativeCon North America"
+ },
+ "https://www.youtube.com/watch?v=TI9MiZJnFSg": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-01",
+  "snippet": "Building a useful sales agent means capturing the judgment of experienced sellers, not just automating outreach. Mihail Eric explains how Monaco combines company data, agent workspaces, evolving memory and expert guided evaluations in its GTM platform. He walks through reengagement and lookalike prospecting agents, then describes how shared tools, internal product use and embedding sales experts…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Building World-Class GTM into an Agent — Mihail Eric, Monaco"
  },
  "https://www.youtube.com/watch?v=TRe1u7dHYiA": {
   "first_seen": "2026-10-05",
@@ -35986,6 +36491,14 @@
   "what": "",
   "why": ""
  },
+ "https://www.youtube.com/watch?v=Xt6HDJornW0": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Meet your dot in ChatGPT | Michael"
+ },
  "https://www.youtube.com/watch?v=Xw9utONfhIY": {
   "first_seen": "2026-11-09",
   "kind": "watch",
@@ -36315,6 +36828,15 @@
   "status": "dropped:title_rule",
   "title": "AGNTCon + MCPCon Japan 2026 Highlights | Tokyo’s First Production Agentic AI Summit"
  },
+ "https://www.youtube.com/watch?v=Zo4hSRXD1Ww": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "snippet": "Kent C. Dodds shows how he manages a 1.5 million line codebase with coding agents. He walks through the workflow behind Kody, using a map of reusable primitives, architectural decision records and a short AGENTS.md to guide implementation. Pull request contracts and deterministic shipping checks keep intent and verification explicit. Friction logs, feature flags, tested backups and production…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Closing the Agentic Loop — Kent C. Dodds"
+ },
  "https://www.youtube.com/watch?v=_5ZDkWP8K0c": {
   "first_seen": "2026-11-18",
   "kind": "watch",
@@ -36376,6 +36898,14 @@
   "title": "Build the Right Thing: Product Engineering (Part 1) — Kent C. Dodds, EpicProduct.engineer",
   "what": "Product engineering workshop by Kent C. Dodds",
   "why": "No actionable content on building or operating AI agents or open-source tools"
+ },
+ "https://www.youtube.com/watch?v=_iVwo2USgSc": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-cncf",
+  "status": "dropped:keyword",
+  "title": "KubeRay 101 - Kai-Hsun Chen, Hark; Richard Liaw & Mengjin Yan & Jui-An Huang, Anyscale"
  },
  "https://www.youtube.com/watch?v=_nmlHbSB8kM": {
   "first_seen": "2026-10-08",
@@ -36612,6 +37142,15 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "Closing Remarks"
+ },
+ "https://www.youtube.com/watch?v=bGJ5NSg1Z5A": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "snippet": "Connect with the cloud native community and explore CNCF events: https://kubecon.io Dockerfiles Made Software Reproducible. What Makes an Agent Reproducible? - Per Krogslund, Docker Inc Ten years ago, the OCI gave the industry one image format, so an image built on one machine runs on any other. Agents break that promise. An agent installs packages, calls APIs, and uses credentials to finish a…",
+  "source": "yt-cncf",
+  "status": "passed",
+  "title": "Dockerfiles Made Software Reproducible. What Makes an Agent Reproducible? - Per Krogslund"
  },
  "https://www.youtube.com/watch?v=bGiFYYrmnAg": {
   "first_seen": "2026-11-25",
@@ -37261,6 +37800,15 @@
   "what": "A talk by IBM Research’s Andy Anderson on how autonomous agents merged thousands of pull requests in the KubeStellar Console project.",
   "why": "Engineers can learn practical lessons on scaling agent-driven PR automation, including success patterns, pitfalls, and operational considerations for their own Kubernetes-based open‑source projects."
  },
+ "https://www.youtube.com/watch?v=gNIYsfPpNNA": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "snippet": "Jeff Barg, Head of AI at Clay, explains how Clay builds agents that research accounts and qualify leads. Through the Responses API, Clay uses GPT-6 Sol as its primary model for multistep go-to-market workflows, GPT-6 Astra for harder tasks, and GPT-6 Luna for cost-sensitive work. In this Behind the Build interview from OpenAI DevDay, Jeff also shares how sales teams build and run workflows in…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "How Clay helps sales teams win with Codex and ChatGPT"
+ },
  "https://www.youtube.com/watch?v=gUQN7juxvVI": {
   "first_seen": "2026-11-12",
   "kind": "watch",
@@ -37594,6 +38142,14 @@
   "title": "Fighting Code Slop: The State of Software Factories - Dexter Horthy",
   "what": "A YouTube presentation about managing AI‑written code in production.",
   "why": "The talk offers no actionable guidance or technical detail for building agentic pipelines."
+ },
+ "https://www.youtube.com/watch?v=iy0dhn8XQgA": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Meet your dot in ChatGPT | Keith"
  },
  "https://www.youtube.com/watch?v=j0XKskFHHKo": {
   "first_seen": "2026-10-22",
@@ -37950,6 +38506,7 @@
   "first_seen": "2026-12-01",
   "kind": "watch",
   "published": "2026-12-01",
+  "shown": "2026-12-03",
   "snippet": "A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool…",
   "source": "yt-langchain",
   "status": "passed",
@@ -38238,6 +38795,14 @@
   "what": "A Railway engineer explains how his team built an internal coding‑agent app to replace multiple SaaS tools for marketing, email, and social media workflows.",
   "why": "Readers can learn practical patterns for building agent‑driven internal tools, including background persistence and responsive UI, that they can adapt in their own projects."
  },
+ "https://www.youtube.com/watch?v=p-44TsNnK6A": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Dots are now available to Plus users worldwide."
+ },
  "https://www.youtube.com/watch?v=p5KxBTUncoE": {
   "first_seen": "2026-10-10",
   "kind": "watch",
@@ -38355,6 +38920,14 @@
   "status": "dropped:keyword",
   "title": "Introducing ChatGPT for Sales"
  },
+ "https://www.youtube.com/watch?v=psqFjxfPap0": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Meet your dot in ChatGPT | Will"
+ },
  "https://www.youtube.com/watch?v=pyvRID_CZZU": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -38418,6 +38991,14 @@
   "what": "",
   "why": ""
  },
+ "https://www.youtube.com/watch?v=qPBaUNYN1JI": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Meet your dot in ChatGPT | James"
+ },
  "https://www.youtube.com/watch?v=qPo4vWNfxTs": {
   "first_seen": "2026-12-01",
   "kind": "watch",
@@ -38458,6 +39039,7 @@
   "first_seen": "2026-11-30",
   "kind": "watch",
   "published": "2026-11-29",
+  "shown": "2026-12-03",
   "snippet": "Don't Merge That: An Agentic Approach to Catching Outages at 10,000 PRs a Week - Joris Bonnefoy, Datadog At Datadog, we ship more than 10,000 pull requests a week. At that scale, human reviewers can't catch every ticking time bomb — the missing timeout that causes a cascading failure, the silent behavioral change that breaks every caller at once, the cold cache that thundering-herds a dependency…",
   "source": "yt-aaif",
   "status": "passed",
@@ -39404,6 +39986,14 @@
   "title": "Amp puts AI agents to work beyond code with OpenAI models",
   "what": "Amp presents an AI‑powered assistant for building and managing software projects.",
   "why": "The video focuses on product features and demos without actionable technical detail, so it offers no useful guidance for engineers looking to build agents."
+ },
+ "https://www.youtube.com/watch?v=zjEKT_R5UaU": {
+  "first_seen": "2026-12-03",
+  "kind": "watch",
+  "published": "2026-12-02",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Meet your dot in ChatGPT | Sarah"
  },
  "https://www.youtube.com/watch?v=zoohZ1BiHs0": {
   "first_seen": "2026-10-05",
