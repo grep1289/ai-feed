@@ -361,6 +361,13 @@
    "https://huggingface.co/blog/allenai/molmoweb2",
    "https://www.youtube.com/watch?v=lpfenT47boI",
    "https://www.youtube.com/watch?v=qgA9xm4GuS4"
+  ],
+  "2026-12-04": [
+   "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine",
+   "https://openai.com/index/mrc-supercomputer-networking",
+   "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide",
+   "https://www.youtube.com/watch?v=IsLxUZpwlSA",
+   "https://www.youtube.com/watch?v=jQdwBmKmsqo"
   ]
  },
  "rollup": {
@@ -466,7 +473,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
