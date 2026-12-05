@@ -368,6 +368,13 @@
    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide",
    "https://www.youtube.com/watch?v=IsLxUZpwlSA",
    "https://www.youtube.com/watch?v=jQdwBmKmsqo"
+  ],
+  "2026-12-05": [
+   "https://www.langchain.com/blog/financial-ai-that-investigates-macro-trends-eu-economic-analysis-with-you-com-and-langchain",
+   "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection",
+   "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "https://www.youtube.com/watch?v=vajWLt7JWyc",
+   "https://www.youtube.com/watch?v=wz9xCv_UHts"
   ]
  },
  "rollup": {
@@ -473,7 +480,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

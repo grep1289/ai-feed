@@ -25,7 +25,7 @@
  },
  {
   "error": null,
-  "fetched": 338,
+  "fetched": 339,
   "id": "claude-blog",
   "name": "Claude Blog",
   "new": 1,
@@ -36,7 +36,7 @@
   "fetched": 10,
   "id": "google-developers-ai",
   "name": "Google Developers Blog (AI)",
-  "new": 2,
+  "new": 0,
   "ok": true
  },
  {
@@ -60,7 +60,7 @@
   "fetched": 99,
   "id": "langchain-blog",
   "name": "LangChain Blog",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -89,10 +89,10 @@
  },
  {
   "error": null,
-  "fetched": 926,
+  "fetched": 928,
   "id": "huggingface-blog",
   "name": "Hugging Face Blog",
-  "new": 3,
+  "new": 2,
   "ok": true
  },
  {
@@ -108,7 +108,7 @@
   "fetched": 15,
   "id": "yt-aaif",
   "name": "Agentic AI Foundation",
-  "new": 2,
+  "new": 0,
   "ok": true
  },
  {
@@ -116,7 +116,7 @@
   "fetched": 15,
   "id": "yt-cncf",
   "name": "CNCF",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -132,7 +132,7 @@
   "fetched": 15,
   "id": "yt-langchain",
   "name": "LangChain",
-  "new": 2,
+  "new": 0,
   "ok": true
  },
  {
@@ -140,7 +140,7 @@
   "fetched": 15,
   "id": "yt-openai",
   "name": "OpenAI",
-  "new": 4,
+  "new": 15,
   "ok": true
  },
  {
@@ -148,7 +148,7 @@
   "fetched": 15,
   "id": "yt-ai-engineer",
   "name": "AI Engineer",
-  "new": 4,
+  "new": 3,
   "ok": true
  },
  {
@@ -212,7 +212,7 @@
   "fetched": 10,
   "id": "gh-aaif-goose-goose",
   "name": "aaif-goose/goose",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -220,7 +220,7 @@
   "fetched": 10,
   "id": "gh-anthropics-claude-agent-sdk-python",
   "name": "anthropics/claude-agent-sdk-python",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -228,7 +228,7 @@
   "fetched": 20,
   "id": "gh-anthropics-skills",
   "name": "anthropics/skills",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -236,7 +236,7 @@
   "fetched": 10,
   "id": "gh-openai-openai-agents-python",
   "name": "openai/openai-agents-python",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -268,7 +268,7 @@
   "fetched": 10,
   "id": "gh-google-adk-python",
   "name": "google/adk-python",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -284,7 +284,7 @@
   "fetched": 10,
   "id": "gh-strands-agents-sdk-python",
   "name": "strands-agents/sdk-python",
-  "new": 4,
+  "new": 1,
   "ok": true
  },
  {
@@ -292,7 +292,7 @@
   "fetched": 10,
   "id": "gh-pydantic-pydantic-ai",
   "name": "pydantic/pydantic-ai",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -316,7 +316,7 @@
   "fetched": 10,
   "id": "gh-kubernetes-sigs-agent-sandbox",
   "name": "kubernetes-sigs/agent-sandbox",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -388,12 +388,12 @@
   "fetched": 10,
   "id": "gh-ukgovernmentbeis-inspect_ai",
   "name": "UKGovernmentBEIS/inspect_ai",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
   "error": null,
-  "fetched": 205,
+  "fetched": 206,
   "id": "anthropic-research",
   "name": "Anthropic Research",
   "new": 1,
