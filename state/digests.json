@@ -375,6 +375,13 @@
    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
    "https://www.youtube.com/watch?v=vajWLt7JWyc",
    "https://www.youtube.com/watch?v=wz9xCv_UHts"
+  ],
+  "2026-12-06": [
+   "https://www.langchain.com/blog/how-do-i-speed-up-my-agent",
+   "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+   "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno",
+   "https://www.youtube.com/watch?v=BZt_s9OpsB0",
+   "https://www.youtube.com/watch?v=y9dJET0EOvI"
   ]
  },
  "rollup": {
@@ -480,7 +487,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

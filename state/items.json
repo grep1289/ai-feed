@@ -149,6 +149,7 @@
   "first_seen": "2026-12-03",
   "kind": "read",
   "published": "2026-11-30",
+  "shown": "2026-12-06",
   "snippet": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
   "source": "github-blog-ai",
   "status": "passed",
@@ -10519,6 +10520,15 @@
   "status": "passed",
   "title": "deepagents==0.7.44"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.45": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-06",
+  "snippet": "Features Added selective delegation harness profiles for GPT-6.1 Sol and Kimi K3.1 Pro ( #8165 ). Added support for loading a skill source containing a single skill ( #8188 ). Bug Fixes Capped the output reservation when max_tokens fills the entire input budget ( #8176 ). Fixed recovery from rejected media in any tool result ( #8115 ). Preserved offloaded blob references in content blocks' extras…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents==0.7.45"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-acp%3D%3D0.0.13": {
   "first_seen": "2026-10-13",
   "kind": "release",
@@ -14315,6 +14325,78 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.176.0-alpha.16"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-05",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.17"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-05",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.18"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-05",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.19"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-05",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.20"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-05",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.21"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-06",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.22"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-06",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.23"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-06",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.24"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25": {
+  "first_seen": "2026-12-06",
+  "kind": "release",
+  "published": "2026-12-06",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.25"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7": {
   "first_seen": "2026-12-05",
@@ -24699,6 +24781,15 @@
   "status": "passed",
   "title": "Fragments: November 20"
  },
+ "https://martinfowler.com/fragments/2026-12-05.html": {
+  "first_seen": "2026-12-06",
+  "kind": "read",
+  "published": "2026-12-05",
+  "snippet": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump…",
+  "source": "martinfowler",
+  "status": "passed",
+  "title": "Fragments: December 5"
+ },
  "https://martinfowler.com/rachels-ramblings/citizens-agents-experts.html": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -30166,6 +30257,7 @@
   "first_seen": "2026-12-01",
   "kind": "read",
   "published": "2026-11-30",
+  "shown": "2026-12-06",
   "snippet": "Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...",
   "source": "cncf-blog",
   "status": "passed",
@@ -31092,6 +31184,7 @@
   "minutes": 10,
   "published": "2026-08-26",
   "score": 13,
+  "shown": "2026-12-06",
   "snippet": "Learn proven strategies to speed up your AI agent: reduce latency, optimize LLM calls, enable parallelism, and improve UX. Expert tips from LangChain.",
   "source": "langchain-blog",
   "status": "passed",
@@ -34169,6 +34262,7 @@
   "first_seen": "2026-12-01",
   "kind": "watch",
   "published": "2026-11-30",
+  "shown": "2026-12-06",
   "snippet": "Lesson 1 of Building and Deploying Managed Agents, a free LangChain Academy course. Libraries like Deep Agents get you from an idea to a working agent quickly, and the harder questions start when that agent has to run in production for real users. This overview splits a production agent into three parts and shows which two of them Managed Deep Agents handles for you. You write the business logic,…",
   "source": "yt-langchain",
   "status": "passed",
@@ -35085,6 +35179,15 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "Code, Containers, and Clusters: The Next Chapter of... Kathryn Baldauf & Vince Prignano, Apple (ASL)"
+ },
+ "https://www.youtube.com/watch?v=JNcLmpm7Gds": {
+  "first_seen": "2026-12-06",
+  "kind": "watch",
+  "published": "2026-12-05",
+  "snippet": "When agents can build almost anything, deciding what deserves to exist becomes the hard part. Ishaan Dey shares lessons from designing and shipping Google Antigravity: scale with improving model intelligence, revisit assumptions that stronger models make obsolete, and give users room to create their own tools. Through examples from agent swarms, plugins and the agent manager interface, he argues…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Judgement Is the Last Job — Ishaan Dey, Google DeepMind"
  },
  "https://www.youtube.com/watch?v=JNexz3Tbiu8": {
   "first_seen": "2026-11-23",
@@ -36074,6 +36177,15 @@
   "source": "yt-cncf",
   "status": "passed",
   "title": "Your Agent Shouldn't Log in as You: Identity for MCP in Backstage - Shivay Lamba & Hrittik Roy"
+ },
+ "https://www.youtube.com/watch?v=QMtY2ZVLyUY": {
+  "first_seen": "2026-12-06",
+  "kind": "watch",
+  "published": "2026-12-05",
+  "snippet": "Long tasks expose failures that a short agent demo can hide. Yacine Mahdid maps eight agent patterns across context management, memory, code tools, sandboxes and orchestration, then connects the research to industrial quoting, manufacturing data and video editing. He examines where agents lose track, how verification and feedback shape the harness, and why collecting useful production traces…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Agent Shapes: From Long-Horizon to Open-Ended — Yacine Mahdid, @deeplearningexplained"
  },
  "https://www.youtube.com/watch?v=QRm7VNMnurA": {
   "first_seen": "2026-11-12",
@@ -40584,6 +40696,7 @@
   "first_seen": "2026-11-30",
   "kind": "watch",
   "published": "2026-11-29",
+  "shown": "2026-12-06",
   "snippet": "Is Your Agent Any Good? Lessons From a Wide and a Deep Deployment - Ethan Lo & Jason Jiang, Adaptive Security One of our agents knows its false positive rate to the decimal. For the other few hundred, 🤷‍♂️ That's the gap between two teams at Adaptive Security, an AI cybersecurity startup. AI Enablement (Ethan) rolled out agents to 200+ people in every department. One of the most popular was built…",
   "source": "yt-aaif",
   "status": "passed",
