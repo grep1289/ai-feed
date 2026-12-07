@@ -6482,6 +6482,7 @@
   "first_seen": "2026-12-01",
   "kind": "read",
   "published": "2026-11-30",
+  "shown": "2026-12-07",
   "snippet": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
   "source": "github-blog-ai",
   "status": "passed",
@@ -10529,6 +10530,15 @@
   "status": "passed",
   "title": "deepagents==0.7.45"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.46": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-07",
+  "snippet": "Bug Fixes Fixed main-stack middleware exclusion handling for subagents and ensured shared middleware exclusions are validated only once. ( #8190 , #8213 ) Removed redundant read_file pagination guidance. ( #8082 ) Dependencies (3 changes) langchain-anthropic : >=1.8.0,<2.0.0 → >=1.9.0,<2.0.0 langchain-core : >=1.9.0,<2.0.0 → >=1.9.1,<2.0.0 langsmith : >=0.16.7 → >=0.16.8 Full changelog Thanks to…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents==0.7.46"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-acp%3D%3D0.0.13": {
   "first_seen": "2026-10-13",
   "kind": "release",
@@ -10744,6 +10754,15 @@
   "source": "gh-langchain-ai-deepagents",
   "status": "passed",
   "title": "deepagents-code==0.2.16"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.17": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-07",
+  "snippet": "Bug Fixes Prevent project .env files from selecting the LangSmith profile file ( #8084 ). Fix update detection for unversioned plugins ( #8199 ). Performance Improvements Speed up startup by no longer waiting for MCP discovery and discovering each server only once ( #8075 ). Dependencies (7 changes) deepagents : ==0.7.43 → ==0.7.46 langchain-anthropic : >=1.7.13,<2.0.0 → >=1.9.0,<2.0.0…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.17"
  },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.2": {
   "first_seen": "2026-10-27",
@@ -12566,6 +12585,24 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.21"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.22": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-06",
+  "snippet": "What's Changed Promote registry v1.8.21 to production by @rdimitrov in #1934 Unify submission validation and versioned route registration by @rdimitrov in #1935 perf(auth/github-oidc): cache GitHub's JWKS between token exchanges by @JosephDoUrden in #1924 fix(validators): reject \".\" and \"..\" as package identifier or version by @JosephDoUrden in #1936 Add GitHub sign-in for registry admins by…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.22"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.23": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-06",
+  "snippet": "What's Changed Promote registry v1.8.22 to production by @rdimitrov in #1952 Flag active listings with unavailable PyPI release files by @rdimitrov in #1953 Require a package, remote endpoint, or website on registry submissions by @rdimitrov in #1954 Full Changelog : v1.8.22...v1.8.23",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.23"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.3": {
   "first_seen": "2026-10-24",
@@ -14397,6 +14434,70 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.176.0-alpha.25"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-06",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.26"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-06",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.27"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.28"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.29"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.30"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.31"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.32"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33": {
+  "first_seen": "2026-12-07",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "rust-v0.176.0-alpha.33"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7": {
   "first_seen": "2026-12-05",
@@ -16523,6 +16624,7 @@
   "first_seen": "2026-12-04",
   "kind": "read",
   "published": "2026-11-28",
+  "shown": "2026-12-07",
   "snippet": "",
   "source": "huggingface-blog",
   "status": "passed",
@@ -32532,6 +32634,16 @@
   "what": "An article explaining how to integrate Timescale Vector with LangChain for faster similarity search and time‑based RAG.",
   "why": "Engineers can apply the patterns and code snippets to build more efficient vector‑search agents on PostgreSQL in their own projects."
  },
+ "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents": {
+  "first_seen": "2026-12-07",
+  "kind": "read",
+  "published": "2026-12-06",
+  "shown": "2026-12-07",
+  "snippet": "Harrison Chase on why ticketing systems work so well for agents, depending on whether humans or agents create the tickets and who does them.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "The unreasonable effectiveness of ticketing systems for agents"
+ },
  "https://www.langchain.com/blog/using-langsmith-to-support-fine-tuning-of-open-source-llms": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -37232,6 +37344,7 @@
   "first_seen": "2026-10-05",
   "kind": "watch",
   "published": "2026-06-09",
+  "shown": "2026-12-07",
   "snippet": "Claude Fable 5 is our most capable model yet, now generally available. It’s a Mythos-class model with safeguards that let us share it broadly without compromising on safety. It can stay with complex tasks and hard problems for days, handling ambitious work across coding, research, analysis, finance, law, and beyond. Learn more: https://www.anthropic.com/news/claude-fable-5-mythos-5",
   "source": "yt-anthropic",
   "status": "passed",
@@ -37621,6 +37734,15 @@
   "title": "Stop Overpaying for Intelligence | DevDay 2026",
   "what": "Video presentation on cost‑saving techniques for AI usage.",
   "why": "The item does not provide actionable, open‑source content for engineers to implement immediately."
+ },
+ "https://www.youtube.com/watch?v=_uyN-ie7L9g": {
+  "first_seen": "2026-12-07",
+  "kind": "watch",
+  "published": "2026-12-06",
+  "snippet": "Trust becomes a design problem when agents act beyond what people can inspect. CJ Avilla develops a framework for trustworthy AI systems built around the model, boundaries, observation and response. Using Claude Managed Agents examples, he explains how credentials, network limits, session reviews and human signed policy ceilings can constrain autonomy, then shows how evidence can expand or shrink…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Machine Trust — CJ Avilla, Anthropic"
  },
  "https://www.youtube.com/watch?v=a5Yie-Bgx7A": {
   "first_seen": "2026-10-05",
@@ -38297,6 +38419,7 @@
   "first_seen": "2026-11-24",
   "kind": "watch",
   "published": "2026-11-23",
+  "shown": "2026-12-07",
   "snippet": "Content Studio is the design agent LangChain runs in Slack, and it's now open source. It has made over 3,000 assets for us, including work for some of our biggest launches. Every graphic it makes is an HTML page and every video is an animation timeline, so the work stays editable and on-brand. We walk through how it's built, then deploy it to a Slack workspace in three steps. Once it's live, we…",
   "source": "yt-langchain",
   "status": "passed",
@@ -40217,6 +40340,15 @@
   "title": "The Autonomous Computer: Infrastructure for Computer Use Agents — Ang Li, Simular",
   "what": "Video demonstration of a computer agent scheduling a speaker and replaying steps",
   "why": "Insufficient technical detail for actionable learning"
+ },
+ "https://www.youtube.com/watch?v=u-Gy1PQ4dYw": {
+  "first_seen": "2026-12-07",
+  "kind": "watch",
+  "published": "2026-12-06",
+  "snippet": "Improving a coding agent starts with finding the right bottleneck. Philip Kiely explains how Baseten approaches inference engineering across the whole system, starting with model routing that balances task success and cost. He connects prefix caching and subagent session affinity to context compaction, then shows why agent driven kernel optimization needs workload profiling, correctness checks…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten"
  },
  "https://www.youtube.com/watch?v=u-o0sW9nwmk": {
   "first_seen": "2026-10-08",
