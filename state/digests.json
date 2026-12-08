@@ -389,6 +389,13 @@
    "https://huggingface.co/blog/agent-evals-on-the-hub",
    "https://www.youtube.com/watch?v=emId9_O2sU8",
    "https://www.youtube.com/watch?v=Y9Wz2PV404E"
+  ],
+  "2026-12-08": [
+   "https://www.langchain.com/blog/introducing-airbyte-sources-within-langchain",
+   "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+   "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation",
+   "https://www.youtube.com/watch?v=ft1asCiFVGM",
+   "https://www.youtube.com/watch?v=UZsgAXhuc6Y"
   ]
  },
  "rollup": {
@@ -500,7 +507,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

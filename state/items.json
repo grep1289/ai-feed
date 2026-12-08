@@ -136,6 +136,16 @@
   "what": "Article about Open Responses updates for AI developers",
   "why": "No actionable technical content for engineers"
  },
+ "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": {
+  "first_seen": "2026-12-08",
+  "kind": "read",
+  "published": "2026-12-07",
+  "shown": "2026-12-08",
+  "snippet": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+  "source": "github-blog-ai",
+  "status": "passed",
+  "title": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+ },
  "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization": {
   "first_seen": "2026-12-03",
   "kind": "read",
@@ -3980,6 +3990,14 @@
   "status": "dropped:category",
   "title": "How Anthropic's business development team uses Claude to run inbound and outbound at scale"
  },
+ "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents": {
+  "first_seen": "2026-12-08",
+  "kind": "read",
+  "published": "2026-12-07",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "How Anthropic's engineers turn ideas into AI agents"
+ },
  "https://claude.com/resources/articles/how-anthropics-finance-team-uses-claude-to-shape-the-narrative-behind-the-numbers": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -5563,6 +5581,16 @@
   "what": "A practical guide and reference architecture for continuous evaluation of multi-turn AI agents with Google’s Gemini Enterprise Agent Platform and OpenInference.",
   "why": "Engineers can adopt the architecture to build robust evaluation pipelines for their own agents within a month."
  },
+ "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation": {
+  "first_seen": "2026-12-08",
+  "kind": "read",
+  "published": "2026-12-07",
+  "shown": "2026-12-08",
+  "snippet": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
+  "source": "google-developers-ai",
+  "status": "passed",
+  "title": "Longitudinal simulations for evaluating AI health agents"
+ },
  "https://developers.googleblog.com/fast-reliable-a2ui": {
   "first_seen": "2026-10-28",
   "kind": "read",
@@ -6705,6 +6733,15 @@
   "status": "passed",
   "title": "@arizeai/phoenix-cli@1.24.1"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.26.0": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-08",
+  "snippet": "Minor Changes 7f907c2 : Add px dataset upload <file> to create a dataset from a CSV, JSONL, JSON, or Arrow file, or to add examples to one with --append . The format is detected from the file extension and can be overridden with --file-format . A file with no rows is refused instead of creating an empty dataset, an append that matches only existing examples says so, and progress output shows the…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-cli@1.26.0"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%407.15.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -6824,6 +6861,15 @@
   "status": "passed",
   "title": "@arizeai/phoenix-client@8.0.3"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.1.0": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-08",
+  "snippet": "Minor Changes d4c40ea : runExperiment , evaluateExperiment and resumeEvaluation accept a phoenix-evals criteria classification evaluator and record one evaluation per criterion, named after the criterion. A criterion that could not be classified is recorded with no score or label, its reason as the explanation and failure_kind in the metadata. resumeEvaluation re-runs the evaluator when any of…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-client@8.1.0"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-config%400.5.1": {
   "first_seen": "2026-10-22",
   "kind": "release",
@@ -6877,6 +6923,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "@arizeai/phoenix-evals@2.8.1"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.9.0": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-08",
+  "snippet": "Minor Changes d4c40ea : Classify multiple criteria in one request. createClassificationEvaluator now also accepts a list of criteria as choices , each with a name , an instruction , labels mapped to optional descriptions, an optional scoreMap and an optional optimizationDirection . It returns a CriteriaClassificationEvaluator whose evaluate resolves to one CriterionResult per criterion. Labels…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-evals@2.9.0"
  },
  "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-mcp%404.3.14": {
   "first_seen": "2026-10-05",
@@ -7328,6 +7383,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "arize-phoenix: v22.1.0"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v22.2.0": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-08",
+  "snippet": "22.2.0 (2026-12-08) Features cli: add --error / --no-error filters to px trace list ( #18378 ) ( 1c9f6f0 ) cli: add px dataset upload command ( #18377 ) ( 7f907c2 ) cli: add px prompt create ( #17757 ) ( bac887a ) evals: language detection ( #15023 ) ( c55e498 ) evals: Sentiment Evaluator ( #17034 ) ( 0ff4e70 ) mcp: serve Phoenix skills with the MCP Skills extension (SEP-2640) ( #18335 ) (…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix: v22.2.0"
  },
  "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.266": {
   "first_seen": "2026-10-05",
@@ -9002,6 +9066,15 @@
   "status": "passed",
   "title": "v0.1.3"
  },
+ "https://github.com/containers/kubernetes-mcp-server/releases/tag/v0.2.0": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "snippet": "What's Changed feat(config): enable target compatibility tool filters by default by @RyoKusnadi in #1650 build(deps): bump github.com/prometheus/prometheus from 0.315.1 to 0.316.0 by @dependabot [bot] in #1686 build(deps): bump github.com/go-jose/go-jose/v4 from 4.1.8 to 4.1.9 by @dependabot [bot] in #1685 build(deps-dev): bump vite from 8.3.5 to 8.3.6 in /test/browser/basic-host in the vite…",
+  "source": "gh-containers-kubernetes-mcp-server",
+  "status": "passed",
+  "title": "v0.2.0"
+ },
  "https://github.com/crewAIInc/crewAI/releases/tag/1.15.14": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -10115,6 +10188,14 @@
   "status": "passed",
   "title": "v1.0.1"
  },
+ "https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-alpha1": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-kagent-dev-kagent",
+  "status": "dropped:prerelease",
+  "title": "v1.1.0-alpha1"
+ },
  "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v0.5.3": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -10764,6 +10845,15 @@
   "status": "passed",
   "title": "deepagents-code==0.2.17"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.18": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "snippet": "Features Show live installation progress during startup auto-updates ( #8232 ). Bug Fixes Display provider refusals instead of ending turns with an empty response ( #8072 ). Avoid importing provider SDKs during MCP tool search checks. Upgrade genai-prices to 0.3 ( #8248 ). Dependencies (4 changes) filelock : >=3.29.7,<4.3 → >=4.3.0,<4.4 genai-prices : >=0.2.5,<0.3.0 → >=0.3.0,<0.4.0…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.18"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.2": {
   "first_seen": "2026-10-27",
   "kind": "release",
@@ -11320,6 +11410,15 @@
   "source": "gh-langchain-ai-langgraph",
   "status": "passed",
   "title": "langgraph-cli==0.4.45"
+ },
+ "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "snippet": "Changes since cli==0.4.45 release(cli): 0.5.0 ( #10027 ) chore(deps): bump the minor-and-patch group across 1 directory with 9 updates ( #9988 ) chore(deps): bump filelock from 4.3.0 to 4.3.3 in /libs/cli ( #10042 ) chore(deps): bump minimatch from 11.0.8 to 11.0.10 in /libs/cli/js-monorepo-example ( #10041 ) chore(deps): bump filelock from 4.2.9 to 4.3.0 in /libs/cli ( #10028 ) fix(cli): avoid…",
+  "source": "gh-langchain-ai-langgraph",
+  "status": "passed",
+  "title": "langgraph-cli==0.5.0"
  },
  "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.1.1": {
   "first_seen": "2026-10-15",
@@ -14499,6 +14598,70 @@
   "status": "dropped:prerelease",
   "title": "rust-v0.176.0-alpha.33"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.34"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.35"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.36"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.37"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-08",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.38"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-08",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.39"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-08",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.176.0-alpha.40"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-08",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "rust-v0.176.0-alpha.41"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.7": {
   "first_seen": "2026-12-05",
   "kind": "release",
@@ -14713,6 +14876,14 @@
   "source": "gh-openai-openai-agents-python",
   "status": "dropped:prerelease",
   "title": "OpenAI Agents SDK v1.0.0-alpha.4"
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5": {
+  "first_seen": "2026-12-08",
+  "kind": "release",
+  "published": "2026-12-07",
+  "source": "gh-openai-openai-agents-python",
+  "status": "dropped:prerelease",
+  "title": "OpenAI Agents SDK v1.0.0-alpha.5"
  },
  "https://github.com/promptfoo/promptfoo/releases/tag/0.121.17": {
   "first_seen": "2026-10-05",
@@ -19125,6 +19296,15 @@
   "status": "passed",
   "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost"
  },
+ "https://huggingface.co/blog/harness-adapters-for-all": {
+  "first_seen": "2026-12-08",
+  "kind": "read",
+  "published": "2026-12-07",
+  "snippet": "",
+  "source": "huggingface-blog",
+  "status": "passed",
+  "title": "Harness Adapters for All, Now!"
+ },
  "https://huggingface.co/blog/hello-hf-kernels": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -22693,6 +22873,14 @@
   "source": "huggingface-blog",
   "status": "dropped:keyword",
   "title": "Introducing the SQL Console on Datasets"
+ },
+ "https://huggingface.co/blog/ssh-post-quantum": {
+  "first_seen": "2026-12-08",
+  "kind": "read",
+  "published": "2026-12-08",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Post-quantum SSH on the Hub"
  },
  "https://huggingface.co/blog/stable-diffusion-finetuning-intel": {
   "first_seen": "2026-10-05",
@@ -29406,6 +29594,15 @@
   "status": "passed",
   "title": "AI agents find $4.6M in blockchain smart contract exploits"
  },
+ "https://www.anthropic.com/research/social-science-rct": {
+  "first_seen": "2026-12-08",
+  "kind": "read",
+  "published": "2026-12-07",
+  "snippet": "We randomly gave 400 social scientists access to Claude Code. After six months, they had started 14% more empirical projects than a control group, but hadn’t submitted or posted more papers.",
+  "source": "anthropic-research",
+  "status": "passed",
+  "title": "Can coding agents accelerate social science?"
+ },
  "https://www.anthropic.com/research/softmax-linear-units": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -30406,6 +30603,15 @@
   "source": "cncf-blog",
   "status": "dropped:keyword",
   "title": "CRI-O ended support for container-level restore"
+ },
+ "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness": {
+  "first_seen": "2026-12-08",
+  "kind": "read",
+  "published": "2026-12-07",
+  "snippet": "AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...",
+  "source": "cncf-blog",
+  "status": "passed",
+  "title": "Choosing a vendor-neutral AI coding harness"
  },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
@@ -31540,6 +31746,7 @@
   "minutes": 5,
   "published": "2026-08-26",
   "score": 13,
+  "shown": "2026-12-08",
   "snippet": "Connect 300+ data sources to LangChain with Airbyte document loaders. Load from Stripe, Salesforce, Hubspot & more directly in Python.",
   "source": "langchain-blog",
   "status": "passed",
@@ -34296,6 +34503,15 @@
   "status": "dropped:keyword",
   "title": "Coinbase on OpenAI Private Intelligence"
  },
+ "https://www.youtube.com/watch?v=AnUH-wLTizU": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "An agent can solve a task correctly and still spend far more tokens than it needs. Philipp Schmid of Google DeepMind compares four harnesses across roughly 350 coding, knowledge work and terminal tasks, then shows how stronger models combine work through Bash. He explains why accuracy alone misses the cost of orchestration, and why every new model is a reason to retest the tools and instructions…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind"
+ },
  "https://www.youtube.com/watch?v=AnsXWH2_EBU": {
   "first_seen": "2026-10-29",
   "kind": "watch",
@@ -34338,6 +34554,15 @@
   "title": "From Context to Memory: Your Agents Need a Real Memory Layer — Anders Swanson, Oracle",
   "what": "A talk on treating agent memory as a systems problem and walking through a pattern for real memory layers in agents",
   "why": "It shows how to design and implement a memory layer that stores learned context, avoiding repeated rereading of files"
+ },
+ "https://www.youtube.com/watch?v=BLXKd0IUqM8": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "A migration can compile, pass tests and still leave two incompatible ways of doing everything. Justin Poehnelt shows how he used static analysis rules, shrinking ignore lists and temporary skills to finish an Effect migration. His benchmarks compare rules, skills and linters, revealing how different constraints change agent shortcuts, public interfaces, testing behavior and cost. The goal is a…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry"
  },
  "https://www.youtube.com/watch?v=BOTAeAU5ExQ": {
   "first_seen": "2026-10-22",
@@ -36890,6 +37115,16 @@
   "what": "SonarQube Hunter Agent live demo on YouTube",
   "why": "No actionable content for building or learning about agents"
  },
+ "https://www.youtube.com/watch?v=UZsgAXhuc6Y": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "shown": "2026-12-08",
+  "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Bridging Agentic Reasoning and Deterministic Execution - Marcio Klepacz, ComparaCAR"
+ },
  "https://www.youtube.com/watch?v=U_XD5NxO8KY": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -38361,6 +38596,15 @@
   "what": "Live conference session featuring industry talks on agentic AI and the Model Context Protocol",
   "why": "It provides no actionable guidance or technical details for immediate implementation"
  },
+ "https://www.youtube.com/watch?v=eCgau90RSq0": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "Usman Javaid, Group Chief AI Officer at Orange, one of the world's leading telecommunications operators, talks with Harrison Chase, Co-Founder and CEO of LangChain, about how Orange, which he says has more than 400 AI use cases in production, is approaching agents with an AI-first mindset, aiming to reinvent business processes end to end rather than build agents on top of legacy processes. He…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Orange's Agent Stack: Trusted Foundations, Evals, and Governance | Interrupt London"
+ },
  "https://www.youtube.com/watch?v=eOGuaxHR2sI": {
   "first_seen": "2026-11-18",
   "kind": "watch",
@@ -38369,6 +38613,15 @@
   "source": "yt-langchain",
   "status": "passed",
   "title": "What is Tracing? | Introduction to LangSmith (2/12)"
+ },
+ "https://www.youtube.com/watch?v=eSPm7I2bm1M": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Evolution, not Revolution: How MCP is Reshaping OAuth - Aaron Parecki, Okta"
  },
  "https://www.youtube.com/watch?v=eXA2tjRZIbY": {
   "first_seen": "2026-10-07",
@@ -38534,6 +38787,15 @@
   "status": "passed",
   "title": "Your Team's Agents Are All Shipping to the Same Code at Once - Patrick Debois, Tessl"
  },
+ "https://www.youtube.com/watch?v=fbse-wWIjGQ": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Keynote: Abstractions Are Dead, Long Live Abstractions - Shadaj Laddad, AWS"
+ },
  "https://www.youtube.com/watch?v=ff5o3F_SKO0": {
   "first_seen": "2026-11-27",
   "kind": "watch",
@@ -38543,6 +38805,16 @@
   "source": "yt-aaif",
   "status": "passed",
   "title": "Why would I ever Fine-Tune a Model? - Ariel Shulman, Nvidia"
+ },
+ "https://www.youtube.com/watch?v=ft1asCiFVGM": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-08",
+  "shown": "2026-12-08",
+  "snippet": "Divya Santhanam, an education engineer at LangChain, takes ten agent eval questions from developers and answers each one in under a minute. Start here if you're building your first eval suite or deciding whether a check belongs in code or with an LLM judge. Everything she covers works in LangSmith, whatever framework your agent is built on. Chapters: 0:00 Intro 0:10 Where to start with agent…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Can You Really Trust an LLM Judge? Agent Eval Questions, Answered"
  },
  "https://www.youtube.com/watch?v=fwypmxVg96U": {
   "first_seen": "2026-11-10",
@@ -38900,6 +39172,15 @@
   "source": "yt-ai-engineer",
   "status": "passed",
   "title": "Pick Problems That Survive When AI Solves Coding - Ara Khan, Cline"
+ },
+ "https://www.youtube.com/watch?v=iMHmJ11AUNA": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "Patch is a coding agent built with Managed Deep Agents. When someone tags it in a Slack thread and describes a feature, it opens a GitHub pull request with the code change and a description. In this demo it adds a share button to a homemade Tetris game and then turns the background purple, and a person reviews and merges each PR before the game redeploys. The second half opens the agent's…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "How to Build a Coding Agent with LangSmith Managed Agents"
  },
  "https://www.youtube.com/watch?v=iVCDIOf7vXw": {
   "first_seen": "2026-10-05",
@@ -39681,6 +39962,15 @@
   "what": "A Railway engineer explains how his team built an internal coding‑agent app to replace multiple SaaS tools for marketing, email, and social media workflows.",
   "why": "Readers can learn practical patterns for building agent‑driven internal tools, including background persistence and responsive UI, that they can adapt in their own projects."
  },
+ "https://www.youtube.com/watch?v=ovEpyYxKJPg": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Who Watches the On-Call Agent? - Neelakshi Soni, Meta"
+ },
  "https://www.youtube.com/watch?v=p-44TsNnK6A": {
   "first_seen": "2026-12-03",
   "kind": "watch",
@@ -40015,6 +40305,15 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "Figma Gave GPT-6 Astra a Moonshot. Here's what happened."
+ },
+ "https://www.youtube.com/watch?v=rS0mS78XcGY": {
+  "first_seen": "2026-12-08",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "FurtherAI uses GPT-6 and the OpenAI Agents SDK to build AI agents for insurance. They can take a customer’s address-change call all the way through to an updated policy, working inside the software insurers already use. Co-founders Aman Gour and Sashank Gondala brought deep technical expertise to insurance. To learn where they could help, they drove around the Bay Area with a box of donuts. They…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "How FurtherAI builds AI agents for insurance with GPT-6"
  },
  "https://www.youtube.com/watch?v=rTojoVotlD8": {
   "first_seen": "2026-10-05",
