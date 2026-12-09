@@ -396,6 +396,13 @@
    "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation",
    "https://www.youtube.com/watch?v=ft1asCiFVGM",
    "https://www.youtube.com/watch?v=UZsgAXhuc6Y"
+  ],
+  "2026-12-09": [
+   "https://www.langchain.com/blog/citizen-evaluator-developer",
+   "https://openai.com/index/delivering-low-latency-voice-ai-at-scale",
+   "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery",
+   "https://www.youtube.com/watch?v=eCgau90RSq0",
+   "https://www.youtube.com/watch?v=eSPm7I2bm1M"
   ]
  },
  "rollup": {
@@ -507,7 +514,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
