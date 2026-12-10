@@ -403,6 +403,13 @@
    "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery",
    "https://www.youtube.com/watch?v=eCgau90RSq0",
    "https://www.youtube.com/watch?v=eSPm7I2bm1M"
+  ],
+  "2026-12-10": [
+   "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v4.0.0",
+   "https://www.langchain.com/blog/langsmith-managed-agents",
+   "https://openai.com/index/open-source-codex-orchestration-symphony",
+   "https://www.youtube.com/watch?v=0m7SvSIeZYs",
+   "https://www.youtube.com/watch?v=-sltx43yKww"
   ]
  },
  "rollup": {
@@ -514,7 +521,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
