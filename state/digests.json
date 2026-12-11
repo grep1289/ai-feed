@@ -410,6 +410,13 @@
    "https://openai.com/index/open-source-codex-orchestration-symphony",
    "https://www.youtube.com/watch?v=0m7SvSIeZYs",
    "https://www.youtube.com/watch?v=-sltx43yKww"
+  ],
+  "2026-12-11": [
+   "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v4.0.0",
+   "https://www.langchain.com/blog/building-persistent-agents",
+   "https://www.anthropic.com/engineering/april-23-postmortem",
+   "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+   "https://www.youtube.com/watch?v=3wXJbjV6YAE"
   ]
  },
  "rollup": {
@@ -521,7 +528,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
