@@ -3926,6 +3926,14 @@
   "status": "dropped:category",
   "title": "Giving companies more control over their AI agents, with NVIDIA"
  },
+ "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition": {
+  "first_seen": "2026-12-12",
+  "kind": "read",
+  "published": "2026-12-11",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Giving defenders the advantage in the AI transition"
+ },
  "https://claude.com/resources/articles/harnessing-claudes-intelligence": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -6262,6 +6270,16 @@
   "status": "passed",
   "title": "Testing Agent Skills Systematically with Evals"
  },
+ "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding": {
+  "first_seen": "2026-12-12",
+  "kind": "read",
+  "published": "2026-12-11",
+  "shown": "2026-12-12",
+  "snippet": "How we used Audio Understanding to evaluate pronunciation, regional accents, and dialect consistency while refining custom voices for multilingual agents.",
+  "source": "openai-developer",
+  "status": "passed",
+  "title": "Evaluating and tuning GPT-Live conversations with Audio Understanding"
+ },
  "https://developers.openai.com/blog/how-i-stay-in-the-flow-with-ultrafast": {
   "first_seen": "2026-11-21",
   "kind": "read",
@@ -7237,6 +7255,16 @@
   "status": "passed",
   "title": "arize-phoenix-client: v4.0.0"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.0.0": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "promote": true,
+  "published": "2026-12-11",
+  "snippet": "5.0.0 (2026-12-11) ⚠ BREAKING CHANGES online project evals ( #13989 ) Features online project evals ( #13989 ) ( 20e9aec ) server: add prompt clone REST endpoint ( #18442 ) ( ad9ea5e ) Bug Fixes client: reject nonpositive AsyncExecutor concurrency ( 5619196 ), closes #18655 client: stop experiment status output from crashing on Windows ( #18412 ) ( 9bca080 ) Documentation remove roadmap links…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix-client: v5.0.0"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v3.10.0": {
   "first_seen": "2026-11-10",
   "kind": "release",
@@ -7301,6 +7329,17 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "arize-phoenix-evals: v4.0.0"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.0.0": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "promote": true,
+  "published": "2026-12-12",
+  "shown": "2026-12-12",
+  "snippet": "5.0.0 (2026-12-12) ⚠ BREAKING CHANGES online project evals ( #13989 ) Features online project evals ( #13989 ) ( 20e9aec ) Documentation evals: explain multi-criteria classification ( #18570 ) ( d7572e7 ) remove roadmap links from READMEs ( #18685 ) ( ab46816 )",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix-evals: v5.0.0"
  },
  "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.2": {
   "first_seen": "2026-10-05",
@@ -7588,6 +7627,16 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "arize-phoenix: v22.3.0"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.0.0": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "promote": true,
+  "published": "2026-12-11",
+  "snippet": "23.0.0 (2026-12-11) ⚠ BREAKING CHANGES online project evals ( #13989 ) Features online project evals ( #13989 ) ( 20e9aec ) server: add prompt clone REST endpoint ( #18442 ) ( ad9ea5e ) Bug Fixes deps: update arize-phoenix-client to 4.0.0 ( #18623 ) ( 32c2b83 ) deps: update arize-phoenix-evals to 4.0.0 ( #18618 ) ( dd1abdf ) playground: sync built-in model prices and model lists ( #18646 ) (…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix: v23.0.0"
  },
  "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.266": {
   "first_seen": "2026-10-05",
@@ -9666,6 +9715,15 @@
   "status": "passed",
   "title": "1.15.51"
  },
+ "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "snippet": "What's Changed Features Add native async execution to JevDecisionTool Wire notebooks into rag data type discovery Graduate conversational agents and agent projects from experimental Add decision predicate guardrail Add deterministic comparison of persisted flow states Add crewai flow states to list a flow's persisted states Add Jev Score questions Add confidence-aware route selector for Jev…",
+  "source": "gh-crewaiinc-crewai",
+  "status": "passed",
+  "title": "1.15.52"
+ },
  "https://github.com/github/github-mcp-server/releases/tag/latest-release": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -10455,6 +10513,15 @@
   "status": "passed",
   "title": "v1.0.1"
  },
+ "https://github.com/kagent-dev/kagent/releases/tag/v1.0.2": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "snippet": "What's Changed Other Changes [backport] fix(ui): bump nginx to 1.31.9 for HTTP/2 CVEs by @Charlesthebird in #3732 [backport] fix(python): serve OpenAI, CrewAI, and LangGraph BYO agents over gRPC by @supreme-gg-gg in #3795 [backport] [3509] - Treat the UI as an optional client of the 1.x platform by @fiunchinho in #3845 [backport] fix(python): keep request headers out of stored session state by…",
+  "source": "gh-kagent-dev-kagent",
+  "status": "passed",
+  "title": "v1.0.2"
+ },
  "https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-alpha1": {
   "first_seen": "2026-12-08",
   "kind": "release",
@@ -10462,6 +10529,14 @@
   "source": "gh-kagent-dev-kagent",
   "status": "dropped:prerelease",
   "title": "v1.1.0-alpha1"
+ },
+ "https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-beta1": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "source": "gh-kagent-dev-kagent",
+  "status": "dropped:prerelease",
+  "title": "v1.1.0-beta1"
  },
  "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v0.5.3": {
   "first_seen": "2026-10-05",
@@ -10941,6 +11016,15 @@
   "status": "passed",
   "title": "deepagents-acp==0.1.0"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-acp%3D%3D0.1.1": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "snippet": "Bug Fixes Exclude orjson by raising the minimum SDK version ( #8363 ). Dependencies (1 change) deepagents : any version → >=0.7.49 Full changelog Internal maintainers: ccurme (@ccurme) Released by: ccurme (@ccurme) Git log since deepagents-acp==0.1.0 This commit history includes changes to this package. The most recent commit is at the top; older commits follow below. 1125892…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-acp==0.1.1"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.1.76": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -11184,6 +11268,33 @@
   "status": "passed",
   "title": "deepagents-code==0.2.20"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.21": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "snippet": "Features Preserve the prompt cache when extensions add tools mid-session ( #7900 ). Bug Fixes Reset the loopback OAuth callback server between authentication attempts ( #8360 ). Preserve skill-source guidance across SDK updates ( #7828 ). Use the built-in agent server runtime instead of langgraph-runtime-inmem ( #8356 ). Dependencies (4 changes) langchain-aws : >=1.10.2,<2.0.0 → >=1.10.3,<2.0.0 (…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.21"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.22": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Features Added GPT-6.3 Astra to the model picker ( #8376 ). Bug Fixes Fixed context-manager support in the lazy console proxy ( #8377 ). Full changelog Internal maintainers: Mason Daugherty (@mdrxy) Released by: Mason Daugherty (@mdrxy) Git log since deepagents-code==0.2.21 This commit history includes changes to this package. The most recent commit is at the top; older commits follow below.…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.22"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.23": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Features Preserve per-model costs when resuming a session ( #8387 ). Bug Fixes Clear stale partial-cost warnings once the request is priced ( #8383 ). Stop legacy hook loader warnings for Hooks v2 files ( #8386 ). Keep skipped marketplace entries out of warning logs ( #8388 ). Performance Improvements Reduce time to first paint ( #8384 ). Full changelog Internal maintainers: Mason Daugherty…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.23"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.3": {
   "first_seen": "2026-11-03",
   "kind": "release",
@@ -11283,6 +11394,24 @@
   "status": "passed",
   "title": "deepagents-talon==0.1.2"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-talon%3D%3D0.1.3": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "⚠ BREAKING CHANGES Remove the import-fleet command. Local subagents now load only from the assistant's own agents/ directory, not from a shared parent agents/ folder. ( #8052 ) Remove the /reset-all-history chat command. Erase a chat's history with deepagents-talon history reset <channel> <chat> --confirm <channel>:<chat> while Talon is stopped. ( #8306 ) Rename the context audit command from…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-talon==0.1.3"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/langchain-daytona%3D%3D0.0.10": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Bug Fixes Raised minimum dependency versions to exclude orjson ( #8346 ). Dependencies (2 changes) daytona : >=0.197.0 → >=0.197.0,<1 deepagents : >=0.7.0,<0.8.0 → >=0.7.49,<0.8.0 Full changelog Thanks to our community contributors: Mislav Ivanda (@mislavivanda) Special thanks to everyone who reported the issues addressed in this release: Mislav Ivanda (@mislavivanda) ( #7759 ) Internal…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "langchain-daytona==0.0.10"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/langchain-daytona%3D%3D0.0.9": {
   "first_seen": "2026-10-24",
   "kind": "release",
@@ -11309,6 +11438,15 @@
   "source": "gh-langchain-ai-deepagents",
   "status": "passed",
   "title": "langchain-modal==0.0.8"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/langchain-modal%3D%3D0.0.9": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Bug Fixes Raised minimum dependency versions to exclude orjson. ( #8346 ) Dependencies (1 change) deepagents : >=0.7.37,<0.8.0 → >=0.7.49,<0.8.0 Full changelog Internal maintainers: ccurme (@ccurme) , Mason Daugherty (@mdrxy) , Sera (@sera-wi) Released by: Mason Daugherty (@mdrxy) Git log since langchain-modal==0.0.8 This commit history includes changes to this package. The most recent commit is…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "langchain-modal==0.0.9"
  },
  "https://github.com/langchain-ai/deepagents/releases/tag/langchain-quickjs%3D%3D0.3.10": {
   "first_seen": "2026-10-27",
@@ -11372,6 +11510,33 @@
   "source": "gh-langchain-ai-deepagents",
   "status": "passed",
   "title": "langchain-quickjs==0.4.1"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/langchain-quickjs%3D%3D0.4.2": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Bug Fixes Raised minimum dependency versions to exclude orjson ( #8346 ). Dependencies (3 changes) deepagents : >=0.7.46,<0.8.0 → >=0.7.49,<0.8.0 langchain : >=1.5.3,<2.0.0 → >=1.6.0,<2.0.0 langchain-core : >=1.9.2,<2.0.0 → >=1.9.4,<2.0.0 Full changelog Released by: Mason Daugherty (@mdrxy) Git log since langchain-quickjs==0.4.1 This commit history includes changes to this package. The most…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "langchain-quickjs==0.4.2"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/langchain-runloop%3D%3D0.0.8": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Bug Fixes Raised minimum dependency versions to exclude orjson ( #8346 ). Dependencies (1 change) deepagents : >=0.7.0,<0.8.0 → >=0.7.49,<0.8.0 Full changelog Internal maintainers: ccurme (@ccurme) , Hunter Lovell (@hntrl) , Mason Daugherty (@mdrxy) , Sera (@sera-wi) , Thushanth Bengre (@thushanth-bengre-langchain) Released by: Mason Daugherty (@mdrxy) Git log since langchain-runloop==0.0.7 This…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "langchain-runloop==0.0.8"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/langchain-vercel-sandbox%3D%3D0.0.3": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Bug Fixes Raised minimum dependency versions to exclude orjson ( #8346 ). Dependencies (2 changes) deepagents : >=0.7.0,<0.8.0 → >=0.7.49,<0.8.0 vercel : >=0.5.9,<0.6 → >=0.5.9 Full changelog Internal maintainers: ccurme (@ccurme) , Hunter Lovell (@hntrl) , Mason Daugherty (@mdrxy) , Sera (@sera-wi) , Thushanth Bengre (@thushanth-bengre-langchain) Released by: Mason Daugherty (@mdrxy) Git log…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "langchain-vercel-sandbox==0.0.3"
  },
  "https://github.com/langchain-ai/langgraph/releases/tag/1.2.11": {
   "first_seen": "2026-10-05",
@@ -11534,6 +11699,15 @@
   "source": "gh-langchain-ai-langgraph",
   "status": "passed",
   "title": "langgraph==1.3.2"
+ },
+ "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Changes since 1.3.2 release(langgraph): 1.3.3 ( #10141 ) feat(langgraph): deprecate v3 event streaming ( #10137 ) fix(langgraph): let two runs on one TranscriptChannel thread both finish ( #10109 ) fix(langgraph): stop an async run once one of its saves has failed ( #10139 ) test(langgraph): cover going back in time on a TranscriptChannel thread ( #10115 ) fix(cli): require langgraph-api 0.20.1…",
+  "source": "gh-langchain-ai-langgraph",
+  "status": "passed",
+  "title": "langgraph==1.3.3"
  },
  "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.2.0": {
   "first_seen": "2026-10-05",
@@ -11893,6 +12067,15 @@
   "source": "gh-langchain-ai-langgraph",
   "status": "passed",
   "title": "langgraph-sdk==0.4.16"
+ },
+ "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Changes since sdk==0.4.16 release(langgraph): 1.3.3 ( #10141 ) release(sdk-py): 0.4.17 ( #10140 ) feat(sdk-py): deprecate client.threads.stream() ( #10138 ) chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks ( #10116 )",
+  "source": "gh-langchain-ai-langgraph",
+  "status": "passed",
+  "title": "langgraph-sdk==0.4.17"
  },
  "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.3": {
   "first_seen": "2026-10-05",
@@ -12541,6 +12724,15 @@
   "source": "gh-langfuse-langfuse",
   "status": "passed",
   "title": "v4.97.0"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.98.0": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "snippet": "What's Changed feat(plan-locks): name the plan that lifts a limit, with one way forward by @AbdallahAHO in #21864 feat(web): offer one next step after the first trace by @AbdallahAHO in #21833 feat(web): make Traces the only tracing setup by @AbdallahAHO in #21835 chore: require maintainer review for database migrations by @hassiebp in #21861 feat(web): say what is missing on empty Sessions and…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.98.0"
  },
  "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.19.0": {
   "first_seen": "2026-10-05",
@@ -15346,6 +15538,24 @@
   "status": "passed",
   "title": "0.177.1"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.177.2": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "snippet": "Release 0.177.2",
+  "source": "gh-openai-codex",
+  "status": "passed",
+  "title": "rust-v0.177.2"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.177.3": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "snippet": "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ( #67276 ) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. ( #67276 ) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3",
+  "source": "gh-openai-codex",
+  "status": "passed",
+  "title": "0.177.3"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1": {
   "first_seen": "2026-12-10",
   "kind": "release",
@@ -16133,6 +16343,15 @@
   "source": "gh-pydantic-pydantic-ai",
   "status": "passed",
   "title": "v2.80.0 (2026-12-08)"
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.81.0": {
+  "first_seen": "2026-12-12",
+  "kind": "release",
+  "published": "2026-12-11",
+  "snippet": "What's Changed 🚀 Features Report tool exceptions to the model in Pax's stock agent with ReportToolErrors , and let harness ReportToolErrors pass WorkspaceUnavailableError through by @DouweM in #15012 Pax: publish the full idle check so a supervisor can restart a session safely by @mpfaffenberger in #16775 Let ConversationSearch take a SearchableHistorySource that searches its own index by…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v2.81.0 (2026-12-11)"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.1.2": {
   "first_seen": "2026-10-05",
@@ -32249,6 +32468,16 @@
   "status": "passed",
   "title": "Debugging Deep Agents with LangSmith"
  },
+ "https://www.langchain.com/blog/december-2026-langchain-newsletter": {
+  "first_seen": "2026-12-12",
+  "kind": "read",
+  "published": "2026-12-12",
+  "shown": "2026-12-12",
+  "snippet": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases"
+ },
  "https://www.langchain.com/blog/deep-agents-deploy-an-open-alternative-to-claude-managed-agents": {
   "first_seen": "2026-10-14",
   "kind": "read",
@@ -33292,6 +33521,14 @@
   "status": "passed",
   "title": "LangSmith Engine Improves Agent Issue Detection by 2x"
  },
+ "https://www.langchain.com/blog/november-2026-langchain-newsletter": {
+  "first_seen": "2026-12-12",
+  "kind": "read",
+  "published": "2026-12-12",
+  "source": "langchain-blog",
+  "status": "dropped:title_rule",
+  "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents"
+ },
  "https://www.langchain.com/blog/nvidia-enterprise": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -34068,6 +34305,15 @@
   "status": "passed",
   "title": "Faster fraud response for safer shopping | Revolut’s David Abitbol"
  },
+ "https://www.youtube.com/watch?v=-ZQHi-OiED0": {
+  "first_seen": "2026-12-12",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "snippet": "A coding agent can produce more work than its operator has the energy to review. Lucas Meijer shares practical ways to reduce that burden: cleanup prompts, reviews backed by reproducible findings, planning that puts decisions first and demonstrations prepared for human evaluation. He shows his Agents in the Cloud workflow, remote iOS testing and narrated bug reports, with an emphasis on solving…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer"
+ },
  "https://www.youtube.com/watch?v=-mWWsvv19jE": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -34142,6 +34388,7 @@
   "first_seen": "2026-12-10",
   "kind": "watch",
   "published": "2026-12-09",
+  "shown": "2026-12-12",
   "snippet": "The Crew is a set of four agents that live in a team's Slack, built with LangSmith Managed Agents. Scout, the marketing agent, posts a weekly competitor roundup, and Pip, the product agent, tidies the backlog and suggests priorities for the sprint. Both run on a weekly schedule and also answer when someone calls them. On Friday, Lunchbox runs a quick lunch poll and already remembers that Sean is…",
   "source": "yt-langchain",
   "status": "passed",
@@ -34198,6 +34445,14 @@
   "source": "yt-cncf",
   "status": "passed",
   "title": "Agentic SDLC for Open Source Projects: What... - Karena Angell, Red Hat & Joseph Sandoval, Adobe"
+ },
+ "https://www.youtube.com/watch?v=0WppbTW8nb4": {
+  "first_seen": "2026-12-12",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "GPT-6.3 Astra can perceive motion and sound directly."
  },
  "https://www.youtube.com/watch?v=0cBJ4X1LS1A": {
   "first_seen": "2026-11-13",
@@ -35819,6 +36074,15 @@
   "status": "passed",
   "title": "When AIs act emotional"
  },
+ "https://www.youtube.com/watch?v=DGDYHz6j2-8": {
+  "first_seen": "2026-12-12",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "snippet": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "Audio and Video Understanding in GPT-6.3 Astra"
+ },
  "https://www.youtube.com/watch?v=DLV3XRdJAog": {
   "first_seen": "2026-11-25",
   "kind": "watch",
@@ -35897,6 +36161,14 @@
   "source": "yt-langchain",
   "status": "passed",
   "title": "LangSmith for Coding Agents: Track Spend by Outcome"
+ },
+ "https://www.youtube.com/watch?v=DqJv5m-Tr6s": {
+  "first_seen": "2026-12-12",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Introducing GPT-6.3 Astra"
  },
  "https://www.youtube.com/watch?v=DqME_zHb67Q": {
   "first_seen": "2026-11-13",
@@ -37433,6 +37705,15 @@
   "title": "AI models can now help run physical science experiments",
   "what": "Anthropic’s Model Hardware Standard (MHS) video outlining a new standard for AI agents to control physical lab equipment",
   "why": "Provides a high‑level overview of a potential open standard, but lacks actionable code or design patterns for immediate use"
+ },
+ "https://www.youtube.com/watch?v=PEkRWqhBbl4": {
+  "first_seen": "2026-12-12",
+  "kind": "watch",
+  "published": "2026-12-12",
+  "snippet": "An always running coding agent still needs a way to earn trust. Luke Alvoeiro explains how Factory moved from Missions to Workstreams: persistent goals with agent teams, shared memory and scalable sandbox environments. He traces the path from incoming signals to specifications, pull requests and validation, then shows how human checkpoints can be relaxed as the work proves reliable. The emphasis…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory"
  },
  "https://www.youtube.com/watch?v=PUBc2G0Tj5E": {
   "first_seen": "2026-10-06",
@@ -39829,6 +40110,7 @@
   "first_seen": "2026-12-11",
   "kind": "watch",
   "published": "2026-12-11",
+  "shown": "2026-12-12",
   "snippet": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/what-could-ai-help-us-discover",
   "source": "yt-anthropic",
   "status": "passed",
@@ -40217,6 +40499,15 @@
   "status": "dropped:keyword",
   "title": "Finances in ChatGPT: A Beginner’s Guide"
  },
+ "https://www.youtube.com/watch?v=i-dwTuumiPA": {
+  "first_seen": "2026-12-12",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "snippet": "GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an animation or building a site where people will see it. GPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "GPT-6.3 Astra made this entire video"
+ },
  "https://www.youtube.com/watch?v=i1NwiuI722w": {
   "first_seen": "2026-10-22",
   "kind": "watch",
@@ -40535,6 +40826,14 @@
   "title": "The Human Is an Async API — Melanie Warrick, Temporal",
   "what": "A video on building non-blocking, durable human-in-the-loop agents using Temporal and LangGraph",
   "why": "It shows how to design agent harnesses that tolerate human delays and persist state, which you can apply in your own agent pipelines"
+ },
+ "https://www.youtube.com/watch?v=jgPRijtENYI": {
+  "first_seen": "2026-12-12",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "GPT-6.3 Astra at work"
  },
  "https://www.youtube.com/watch?v=jluFLznjXSo": {
   "first_seen": "2026-12-05",
@@ -41956,6 +42255,14 @@
   "source": "yt-openai",
   "status": "passed",
   "title": "What Codex Unlocks for Holiday Extras"
+ },
+ "https://www.youtube.com/watch?v=w8gtRpm40QA": {
+  "first_seen": "2026-12-12",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp"
  },
  "https://www.youtube.com/watch?v=wCWmpQoa6qo": {
   "first_seen": "2026-10-05",

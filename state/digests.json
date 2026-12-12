@@ -417,6 +417,13 @@
    "https://www.anthropic.com/engineering/april-23-postmortem",
    "https://www.youtube.com/watch?v=RgXOg5SzkWM",
    "https://www.youtube.com/watch?v=3wXJbjV6YAE"
+  ],
+  "2026-12-12": [
+   "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.0.0",
+   "https://www.langchain.com/blog/december-2026-langchain-newsletter",
+   "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
+   "https://www.youtube.com/watch?v=eog15BLdmh4",
+   "https://www.youtube.com/watch?v=-wBg-FJt6VM"
   ]
  },
  "rollup": {
@@ -528,7 +535,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
