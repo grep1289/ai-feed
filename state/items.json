@@ -7260,6 +7260,7 @@
   "kind": "release",
   "promote": true,
   "published": "2026-12-11",
+  "shown": "2026-12-13",
   "snippet": "5.0.0 (2026-12-11) ⚠ BREAKING CHANGES online project evals ( #13989 ) Features online project evals ( #13989 ) ( 20e9aec ) server: add prompt clone REST endpoint ( #18442 ) ( ad9ea5e ) Bug Fixes client: reject nonpositive AsyncExecutor concurrency ( 5619196 ), closes #18655 client: stop experiment status output from crashing on Windows ( #18412 ) ( 9bca080 ) Documentation remove roadmap links…",
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
@@ -11295,6 +11296,15 @@
   "status": "passed",
   "title": "deepagents-code==0.2.23"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.24": {
+  "first_seen": "2026-12-13",
+  "kind": "release",
+  "published": "2026-12-13",
+  "snippet": "Features Added server-scoped MCP selectors to the PTC allowlist. ( #8317 ) Bug Fixes Keep Claude threads usable when an MCP server fails to load. ( #8368 ) Wait for a cancelled turn to finish before restarting the server. ( #8425 ) Prevent transcript height hints from growing during long sessions. ( #8406 ) Show manual update guidance on Windows. ( #8071 ) Render threads list rows as plain text.…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.24"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.3": {
   "first_seen": "2026-11-03",
   "kind": "release",
@@ -13368,6 +13378,15 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.26"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.27": {
+  "first_seen": "2026-12-13",
+  "kind": "release",
+  "published": "2026-12-13",
+  "snippet": "The registry now returns structured publishing errors and field-level validation feedback. The publisher checks token expiry, handles missing package versions with bounded retries, and supports --skip-existing for identical active versions. Duplicate submissions still fail by default. What's Changed Promote registry v1.8.26 to production by @rdimitrov in #1976 Check publisher token expiry and…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.27"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.3": {
   "first_seen": "2026-10-24",
@@ -15556,6 +15575,15 @@
   "status": "passed",
   "title": "0.177.3"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.177.4": {
+  "first_seen": "2026-12-13",
+  "kind": "release",
+  "published": "2026-12-12",
+  "snippet": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+  "source": "gh-openai-codex",
+  "status": "passed",
+  "title": "0.177.4"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1": {
   "first_seen": "2026-12-10",
   "kind": "release",
@@ -15579,6 +15607,22 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.178.0-alpha.3"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4": {
+  "first_seen": "2026-12-13",
+  "kind": "release",
+  "published": "2026-12-12",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.178.0-alpha.4"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5": {
+  "first_seen": "2026-12-13",
+  "kind": "release",
+  "published": "2026-12-12",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.178.0-alpha.5"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1": {
   "first_seen": "2026-12-11",
@@ -15938,6 +15982,15 @@
   "source": "gh-promptfoo-promptfoo",
   "status": "passed",
   "title": "0.127.0"
+ },
+ "https://github.com/promptfoo/promptfoo/releases/tag/0.128.0": {
+  "first_seen": "2026-12-13",
+  "kind": "release",
+  "published": "2026-12-13",
+  "snippet": "0.128.0 (2026-12-13) ⚠ BREAKING CHANGES deps: make OpenCode and Docker npm opt-in and harden builds ( #13102 ) Features cli: support ModelAudit 0.3.0 and SARIF baselines ( #13194 ) ( 545ef0e ) examples: add FLUX 3.1 image and video evals ( #13134 ) ( efe1ca7 ) examples: evaluate Qwen Audio 3.1 speech models ( #13138 ) ( 2c90c72 ) plugins: ship the AI agent plugin with the npm package ( #13107 ) (…",
+  "source": "gh-promptfoo-promptfoo",
+  "status": "passed",
+  "title": "0.128.0"
  },
  "https://github.com/promptfoo/promptfoo/releases/tag/code-scan-action-0.2.0": {
   "first_seen": "2026-10-05",
@@ -29084,6 +29137,7 @@
   "first_seen": "2026-10-21",
   "kind": "read",
   "published": "2026-04-23",
+  "shown": "2026-12-13",
   "snippet": "We traced recent reports of Claude Code quality issues to three separate changes. Here's what happened and what we're changing.",
   "source": "anthropic-engineering",
   "status": "passed",
@@ -33908,6 +33962,16 @@
   "what": "A blog post discussing challenges of scaling agents in healthcare and life sciences.",
   "why": "It offers high-level observations but no actionable techniques or code for the reader to apply."
  },
+ "https://www.langchain.com/blog/second-frontier-of-intelligence": {
+  "first_seen": "2026-12-13",
+  "kind": "read",
+  "published": "2026-12-12",
+  "shown": "2026-12-13",
+  "snippet": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "What It Actually Takes to Build on the Second Frontier of Intelligence"
+ },
  "https://www.langchain.com/blog/self-correcting-memory-openwiki": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -35605,6 +35669,15 @@
   "title": "Meet Aman Singh - Speaker at KubeCon + CloudNativeCon North America",
   "what": "A video demo of an AI agent that mimics a new user to follow docs, verify outcomes, and report drift in a sandbox environment.",
   "why": "The viewer can learn how to build a similar agent for platform engineering tasks and see practical design patterns and tooling to automate compliance checks."
+ },
+ "https://www.youtube.com/watch?v=8qaJcrhTraA": {
+  "first_seen": "2026-12-13",
+  "kind": "watch",
+  "published": "2026-12-13",
+  "snippet": "Keeping a coding harness does not mean surrendering control of inference. Francisco Javier Arceo shows how vLLM Agentic API connects familiar tools to open models while handling conversation state, tool execution, retrieval and compaction on the server. He traces requests through both sides of the agent loop, demonstrates a coding fix and explores how disaggregated serving and shared…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten"
  },
  "https://www.youtube.com/watch?v=8quUT1Yn4eg": {
   "first_seen": "2026-10-05",
@@ -38522,6 +38595,15 @@
   "what": "A short video explaining context engineering techniques in LangChain’s Deep Agents.",
   "why": "Not useful for an engineering lead seeking actionable, open-source code or patterns."
  },
+ "https://www.youtube.com/watch?v=UexsaUJzmjg": {
+  "first_seen": "2026-12-13",
+  "kind": "watch",
+  "published": "2026-12-12",
+  "snippet": "Running agents across a company means coordinating work across apps, permissions and people. Karan Vaidya shares how Composio uses agent swarms for security and site reliability, following a pattern of triggers, focused agents and human review. He explains scoped access and prompt injection defenses, then answers questions about coordinating agents, incorporating feedback into memory and skills,…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio"
+ },
  "https://www.youtube.com/watch?v=Umt31vntQPE": {
   "first_seen": "2026-11-21",
   "kind": "watch",
@@ -40198,6 +40280,7 @@
   "first_seen": "2026-12-08",
   "kind": "watch",
   "published": "2026-12-07",
+  "shown": "2026-12-13",
   "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
   "source": "yt-aaif",
   "status": "passed",
@@ -40593,6 +40676,7 @@
   "first_seen": "2026-12-08",
   "kind": "watch",
   "published": "2026-12-07",
+  "shown": "2026-12-13",
   "snippet": "Patch is a coding agent built with Managed Deep Agents. When someone tags it in a Slack thread and describes a feature, it opens a GitHub pull request with the code change and a description. In this demo it adds a share button to a homemade Tetris game and then turns the background purple, and a person reviews and merges each PR before the game redeploys. The second half opens the agent's…",
   "source": "yt-langchain",
   "status": "passed",

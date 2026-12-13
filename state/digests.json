@@ -424,6 +424,13 @@
    "https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understanding",
    "https://www.youtube.com/watch?v=eog15BLdmh4",
    "https://www.youtube.com/watch?v=-wBg-FJt6VM"
+  ],
+  "2026-12-13": [
+   "https://www.langchain.com/blog/second-frontier-of-intelligence",
+   "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.0.0",
+   "https://www.anthropic.com/research/april-23-postmortem",
+   "https://www.youtube.com/watch?v=fbse-wWIjGQ",
+   "https://www.youtube.com/watch?v=iMHmJ11AUNA"
   ]
  },
  "rollup": {
@@ -535,7 +542,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
