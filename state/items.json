@@ -3814,6 +3814,14 @@
   "status": "dropped:category",
   "title": "Put Claude to work on your computer"
  },
+ "https://claude.com/resources/articles/dont-let-infrastructure-slow-down-your-agent-build": {
+  "first_seen": "2026-12-14",
+  "kind": "read",
+  "published": "2026-12-14",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Don't let infrastructure slow down your agent build"
+ },
  "https://claude.com/resources/articles/driving-ai-transformation-with-claude": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -7634,6 +7642,7 @@
   "kind": "release",
   "promote": true,
   "published": "2026-12-11",
+  "shown": "2026-12-14",
   "snippet": "23.0.0 (2026-12-11) ⚠ BREAKING CHANGES online project evals ( #13989 ) Features online project evals ( #13989 ) ( 20e9aec ) server: add prompt clone REST endpoint ( #18442 ) ( ad9ea5e ) Bug Fixes deps: update arize-phoenix-client to 4.0.0 ( #18623 ) ( 32c2b83 ) deps: update arize-phoenix-evals to 4.0.0 ( #18618 ) ( dd1abdf ) playground: sync built-in model prices and model lists ( #18646 ) (…",
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
@@ -11305,6 +11314,15 @@
   "status": "passed",
   "title": "deepagents-code==0.2.24"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.25": {
+  "first_seen": "2026-12-14",
+  "kind": "release",
+  "published": "2026-12-14",
+  "snippet": "Bug Fixes Show recommended models in the ACP model picker ( #8451 ). Refresh Auto classifier recommendations ( #8456 ). Full changelog Internal maintainers: Dariel Dato-on (@darieldatoon) , Mason Daugherty (@mdrxy) Released by: Mason Daugherty (@mdrxy) Git log since deepagents-code==0.2.24 This commit history includes changes to this package. The most recent commit is at the top; older commits…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.25"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.3": {
   "first_seen": "2026-11-03",
   "kind": "release",
@@ -13388,6 +13406,24 @@
   "status": "passed",
   "title": "v1.8.27"
  },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.28": {
+  "first_seen": "2026-12-14",
+  "kind": "release",
+  "published": "2026-12-13",
+  "snippet": "This release identifies publisher versions in publish requests, improves guidance for CI reruns and classifies OCI and MCPB validation errors. It also adds validation recovery counts to Grafana and a registry pod drain period for coordinated deployments. What's Changed Promote registry v1.8.27 to production by @rdimitrov in #1983 Identify publisher releases and document safe CI reruns by…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.28"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.29": {
+  "first_seen": "2026-12-14",
+  "kind": "release",
+  "published": "2026-12-13",
+  "snippet": "What's Changed Promote registry v1.8.28 to production by @rdimitrov in #1987 Check server.json npm releases before registry login in CI by @rdimitrov in #1990 Wait for exact npm releases before login and honor longer publish retry windows by @rdimitrov in #1989 Import signed sweep reports and preview automated moderation decisions by @rdimitrov in #1991 Full Changelog : v1.8.28...v1.8.29",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.29"
+ },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.3": {
   "first_seen": "2026-10-24",
   "kind": "release",
@@ -13396,6 +13432,24 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.3"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.30": {
+  "first_seen": "2026-12-14",
+  "kind": "release",
+  "published": "2026-12-13",
+  "snippet": "What's Changed Provision per-stack sweep signing keys and enable staging previews by @rdimitrov in #1992 Promote registry v1.8.29 to production by @rdimitrov in #1993 Isolate the sweep signing key from registry credentials by @rdimitrov in #1995 Serve an experimental AI Catalog of active remote MCP servers by @rdimitrov in #1997 Full Changelog : v1.8.29...v1.8.30",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.30"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.31": {
+  "first_seen": "2026-12-14",
+  "kind": "release",
+  "published": "2026-12-14",
+  "snippet": "What's Changed Enable production sweep previews for seven days of observation by @rdimitrov in #1994 Promote registry v1.8.30 and enable the AI Catalog in production by @rdimitrov in #1998 Fix PostgreSQL test template races across parallel packages by @rdimitrov in #1999 Share one scheduled AI Catalog snapshot across registry replicas by @rdimitrov in #2000 Full Changelog : v1.8.30...v1.8.31",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.31"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.4": {
   "first_seen": "2026-10-24",
@@ -31817,6 +31871,16 @@
   "status": "passed",
   "title": "How to trace multi-stage AI agent workflows with OpenTelemetry"
  },
+ "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company": {
+  "first_seen": "2026-12-14",
+  "kind": "read",
+  "published": "2026-12-14",
+  "shown": "2026-12-14",
+  "snippet": "Six of twelve. Zero of twelve. Zero. Six small open-weights models from four makers read the same quarterly reports with the same instructions planted inside them. Two acted on the hidden instruction in half their attempts...",
+  "source": "cncf-blog",
+  "status": "passed",
+  "title": "Prompt injection evals: Six models, one boundary, nothing left the company"
+ },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -33890,6 +33954,7 @@
   "minutes": 10,
   "published": "2026-08-26",
   "score": 13,
+  "shown": "2026-12-14",
   "snippet": "Build better AI apps with flexible retrieval methods in LangChain. Use any retriever—from semantic to hybrid—to create personalized ChatGPT for your data.",
   "source": "langchain-blog",
   "status": "passed",
@@ -35567,6 +35632,16 @@
   "status": "dropped:keyword",
   "title": "Build decision workflows with Decisions API"
  },
+ "https://www.youtube.com/watch?v=8IwsoNrZW1U": {
+  "first_seen": "2026-12-14",
+  "kind": "watch",
+  "published": "2026-12-14",
+  "shown": "2026-12-14",
+  "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Keynote: The Agentic Web - Sarah Drasner, Google"
+ },
  "https://www.youtube.com/watch?v=8aVbXXvJUY4": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -36553,6 +36628,16 @@
   "source": "yt-ai-engineer",
   "status": "passed",
   "title": "AFK Engineering (Part 3): Gemini Audio & Live API — Thor Schaeff, Google DeepMind"
+ },
+ "https://www.youtube.com/watch?v=G5HSZdJKzCQ": {
+  "first_seen": "2026-12-14",
+  "kind": "watch",
+  "published": "2026-12-14",
+  "shown": "2026-12-14",
+  "snippet": "Too much of an engineer’s day can disappear into relaying messages and chasing reviews. Charlie Meyer shows how he uses Devin in Slack to maintain context, triage work and coordinate with teammates. Giovanni D’Antonio then examines the research underneath that experience: faster models, training on proprietary data, defensive security and the difficulty of reliable evaluation. The session…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition"
  },
  "https://www.youtube.com/watch?v=GBOZIRK1ujw": {
   "first_seen": "2026-10-22",
@@ -38416,6 +38501,15 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "Longhorn: The 2026 Wrap-up Edition - Divya Mohan, SUSE"
+ },
+ "https://www.youtube.com/watch?v=TqWEJhxcWzk": {
+  "first_seen": "2026-12-14",
+  "kind": "watch",
+  "published": "2026-12-13",
+  "snippet": "An automated pull request review is only useful if its findings can lead to a tested fix. Elise Gonzales and Bradford Chang build that loop with Omnigent, combining coding agents, GitHub Actions and configurable review policies. They demonstrate how to change a review’s focus, compare findings across harnesses and trigger bounded repairs, while explaining where human approval, tool policies and…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks"
  },
  "https://www.youtube.com/watch?v=TvsF67C2F54": {
   "first_seen": "2026-11-25",
@@ -40818,6 +40912,15 @@
   "title": "Latency Is a Budget. Humanlike Is the Goal. — Jesse Hall, LiveKit",
   "what": "A LiveKit engineer explains how to build human‑like voice agents by measuring and optimizing pipeline latency.",
   "why": "Engineers can apply LiveKit’s latency‑budget framework to improve user experience in their own voice‑AI systems."
+ },
+ "https://www.youtube.com/watch?v=j5fVujCZtu8": {
+  "first_seen": "2026-12-14",
+  "kind": "watch",
+  "published": "2026-12-14",
+  "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Keynote: Sutando: My AI Stand - Chi Wang, Google Deepmind"
  },
  "https://www.youtube.com/watch?v=jCYMvuQErmY": {
   "first_seen": "2026-11-21",
