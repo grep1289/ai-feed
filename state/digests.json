@@ -438,6 +438,13 @@
    "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company",
    "https://www.youtube.com/watch?v=8IwsoNrZW1U",
    "https://www.youtube.com/watch?v=G5HSZdJKzCQ"
+  ],
+  "2026-12-16": [
+   "https://www.langchain.com/blog/introducing-polly-your-ai-agent-engineer",
+   "https://developers.openai.com/blog/building-afterlight-with-astra",
+   "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
+   "https://www.youtube.com/watch?v=ViBiAM9XSzo",
+   "https://www.youtube.com/watch?v=j5fVujCZtu8"
   ]
  },
  "rollup": {
@@ -561,7 +568,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
