@@ -5987,6 +5987,14 @@
   "what": "A Google blog post detailing how their Agents CLI Extension System supports building, running, and deploying agents across frameworks like LangChain and LangGraph.",
   "why": "Engineers can adopt the CLI to scaffold, evaluate, and deploy agents with minimal friction, regardless of their preferred framework."
  },
+ "https://developers.googleblog.com/publish-more-apps-google-ai-studio": {
+  "first_seen": "2026-12-16",
+  "kind": "read",
+  "published": "2026-12-15",
+  "source": "google-developers-ai",
+  "status": "dropped:keyword",
+  "title": "Google AI Studio: Publish more, see your data, track usage"
+ },
  "https://developers.googleblog.com/reproducing-olmo-3-7b-pre-training-in-maxtext-case-study-of-large-scale-training-on-tpus": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -15962,6 +15970,14 @@
   "status": "dropped:prerelease",
   "title": "0.179.0-alpha.4"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5": {
+  "first_seen": "2026-12-16",
+  "kind": "release",
+  "published": "2026-12-16",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.179.0-alpha.5"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1": {
   "first_seen": "2026-12-16",
   "kind": "release",
@@ -15969,6 +15985,14 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "rust-v0.180.0-alpha.1"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2": {
+  "first_seen": "2026-12-16",
+  "kind": "release",
+  "published": "2026-12-16",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.2"
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.19.4": {
   "first_seen": "2026-10-05",
@@ -16977,6 +17001,15 @@
   "status": "passed",
   "title": "harness-python/v0.7.0"
  },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.8.0": {
+  "first_seen": "2026-12-16",
+  "kind": "release",
+  "published": "2026-12-15",
+  "snippet": "harness-python/v0.8.0 Auto-drafted from commits in harness-python/v0.7.0..harness-python/v0.8.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(rust): bound MCP connect with a startup_timeout budget ( #7205 ) ( 28fad81 ) feat(a2a): convert image, video and document blocks…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-python/v0.8.0"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-rust%2Fv0.1.0": {
   "first_seen": "2026-12-01",
   "kind": "release",
@@ -17084,6 +17117,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "harness-typescript/v0.7.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript%2Fv0.8.0": {
+  "first_seen": "2026-12-16",
+  "kind": "release",
+  "published": "2026-12-15",
+  "snippet": "harness-typescript/v0.8.0 Auto-drafted from commits in harness-typescript/v0.7.0..harness-typescript/v0.8.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(rust): bound MCP connect with a startup_timeout budget ( #7205 ) ( 28fad81 ) feat(a2a): convert image, video and…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-typescript/v0.8.0"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/mcp%2Fv0.3.0": {
   "first_seen": "2026-10-05",
@@ -17256,6 +17298,15 @@
   "status": "passed",
   "title": "python/v1.69.0"
  },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.70.0": {
+  "first_seen": "2026-12-16",
+  "kind": "release",
+  "published": "2026-12-15",
+  "snippet": "python/v1.70.0 Auto-drafted from commits in python/v1.69.0..python/v1.70.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(rust): bound MCP connect with a startup_timeout budget ( #7205 ) ( 28fad81 ) feat(a2a): convert image, video and document blocks to file parts (TS→Py…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "python/v1.70.0"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/rust%2Fv0.1.0": {
   "first_seen": "2026-12-01",
   "kind": "release",
@@ -17354,6 +17405,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "typescript/v1.28.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.29.0": {
+  "first_seen": "2026-12-16",
+  "kind": "release",
+  "published": "2026-12-15",
+  "snippet": "typescript/v1.29.0 Auto-drafted from commits in typescript/v1.28.0..typescript/v1.29.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(rust): bound MCP connect with a startup_timeout budget ( #7205 ) ( 28fad81 ) feat(a2a): convert image, video and document blocks to file…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "typescript/v1.29.0"
  },
  "https://hamel.dev/": {
   "first_seen": "2026-10-05",
@@ -34496,6 +34556,15 @@
   "what": "A blog post discussing challenges of scaling agents in healthcare and life sciences.",
   "why": "It offers high-level observations but no actionable techniques or code for the reader to apply."
  },
+ "https://www.langchain.com/blog/scientific-discovery-deep-agents-langsmith-open-weight-models": {
+  "first_seen": "2026-12-16",
+  "kind": "read",
+  "published": "2026-12-15",
+  "snippet": "Deep Agents running Kimi K3 and GLM-5.3 designed protein binders for five disease targets, often matching frontier closed models on the small targets.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "Protein binder design with Deep Agents and open-weight models"
+ },
  "https://www.langchain.com/blog/second-frontier-of-intelligence": {
   "first_seen": "2026-12-13",
   "kind": "read",
@@ -36260,6 +36329,14 @@
   "what": "Sonar Vortex plugin demo for initializing coding agents",
   "why": "Not a technical deep dive, mainly a product showcase"
  },
+ "https://www.youtube.com/watch?v=8wvDmeVVdVY": {
+  "first_seen": "2026-12-16",
+  "kind": "watch",
+  "published": "2026-12-16",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek"
+ },
  "https://www.youtube.com/watch?v=8y9S9nh60zQ": {
   "first_seen": "2026-12-10",
   "kind": "watch",
@@ -36418,6 +36495,15 @@
   "source": "yt-ai-engineer",
   "status": "passed",
   "title": "Stop Chatting With Spreadsheets — Francesco Galletta & Felippe Felisola Caso, Monzo"
+ },
+ "https://www.youtube.com/watch?v=AcJdHN6pkE8": {
+  "first_seen": "2026-12-16",
+  "kind": "watch",
+  "published": "2026-12-16",
+  "snippet": "What if speaking different languages was no longer a barrier to conversation? Discover how Deutsche Telekom uses OpenAI models and Codex to bring real-time translation directly into phone calls, helping people connect and be understood without the need for a separate app. Part of Intelligence at Work, a series exploring how businesses are putting AI to work. Read the full story:…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "How Deutsche Telekom is transforming telecommunications with OpenAI"
  },
  "https://www.youtube.com/watch?v=AekKS44xBhI": {
   "first_seen": "2026-11-26",
@@ -37521,6 +37607,15 @@
   "status": "dropped:keyword",
   "title": "Ask Questions About Your Data in ChatGPT"
  },
+ "https://www.youtube.com/watch?v=JGBJpRMZ7iQ": {
+  "first_seen": "2026-12-16",
+  "kind": "watch",
+  "published": "2026-12-16",
+  "snippet": "Codex is helping Deutsche Telekom accelerate product development and get new ideas into customers’ hands sooner. Khaoula Ben Chabaane, Product Manager at Deutsche Telekom, explains how she uses Codex to build working prototypes in hours rather than days, test the limits of AI models and identify potential issues before bringing new experiences to customers. Read the full story:…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane"
+ },
  "https://www.youtube.com/watch?v=JHJoZ_E2e88": {
   "first_seen": "2026-11-12",
   "kind": "watch",
@@ -37933,6 +38028,14 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "From legal bottleneck to business partner | Legora’s Emma Kadri Bergström"
+ },
+ "https://www.youtube.com/watch?v=M3dDhUOHmF4": {
+  "first_seen": "2026-12-16",
+  "kind": "watch",
+  "published": "2026-12-16",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth"
  },
  "https://www.youtube.com/watch?v=M8ArkAyivkc": {
   "first_seen": "2026-12-03",
@@ -40650,6 +40753,14 @@
   "source": "yt-anthropic",
   "status": "passed",
   "title": "Introducing Claude Opus 4.6"
+ },
+ "https://www.youtube.com/watch?v=dh-zHx-YEYU": {
+  "first_seen": "2026-12-16",
+  "kind": "watch",
+  "published": "2026-12-16",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim"
  },
  "https://www.youtube.com/watch?v=dhlpFrzDyoU": {
   "first_seen": "2026-12-11",
