@@ -445,6 +445,13 @@
    "https://openai.com/index/speeding-up-agentic-workflows-with-websockets",
    "https://www.youtube.com/watch?v=ViBiAM9XSzo",
    "https://www.youtube.com/watch?v=j5fVujCZtu8"
+  ],
+  "2026-12-17": [
+   "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+   "https://blog.modelcontextprotocol.io/posts/2026-04-08-maintainer-update",
+   "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+   "https://www.youtube.com/watch?v=65RiSOu0ZX0",
+   "https://www.youtube.com/watch?v=ovEpyYxKJPg"
   ]
  },
  "rollup": {
@@ -568,7 +575,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
