@@ -192,6 +192,14 @@
   "status": "passed",
   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
  },
+ "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
+ },
  "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices": {
   "first_seen": "2026-12-03",
   "kind": "read",
@@ -566,6 +574,16 @@
   "source": "mcp-blog",
   "status": "passed",
   "title": "Beta SDKs for the 2026-07-28 MCP Spec Release Candidate Are Here"
+ },
+ "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "shown": "2026-12-18",
+  "snippet": "The Swift SDK for MCP is now a Tier 1 SDK , as defined in our SDK tiering system. That puts Swift in good company, alongside the TypeScript, Python, C#, Go, Rust, and Ruby SDKs. For anyone building MCP servers or clients in Swift, Tier 1 means full support. The SDK covers every feature of the spec that isn’t experimental and has a 100% pass rate in our conformance tests. This also means that…",
+  "source": "mcp-blog",
+  "status": "passed",
+  "title": "The Official Swift SDK for MCP Reaches Tier 1"
  },
  "https://blog.modelcontextprotocol.io/posts/welcome-to-mcp-blog": {
   "first_seen": "2026-10-05",
@@ -4306,6 +4324,22 @@
   "status": "dropped:category",
   "title": "How people are using Claude Cowork"
  },
+ "https://claude.com/resources/articles/how-t-mobile-uses-claude": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "How T-Mobile uses Claude to reimagine the customer experience"
+ },
+ "https://claude.com/resources/articles/how-teams-evaluate-new-models": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "How to evaluate new models: four best practices from six teams"
+ },
  "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts": {
   "first_seen": "2026-12-17",
   "kind": "read",
@@ -4698,6 +4732,14 @@
   "status": "dropped:category",
   "title": "Observability for developers building connectors"
  },
+ "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers"
+ },
  "https://claude.com/resources/articles/onboarding-claude-code-like-a-new-developer-lessons-from-17-years-of-development": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -4954,6 +4996,14 @@
   "status": "dropped:category",
   "title": "T. Rowe Price brings more of Claude to its investment process"
  },
+ "https://claude.com/resources/articles/talk-instead-of-type": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Talk instead of type with Claude in more apps and languages"
+ },
  "https://claude.com/resources/articles/team-plan-and-ios": {
   "first_seen": "2026-10-07",
   "kind": "read",
@@ -5009,6 +5059,14 @@
   "source": "claude-blog",
   "status": "dropped:category",
   "title": "The full Claude Desktop experience on AWS, Google Cloud, and Microsoft Foundry"
+ },
+ "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "The path to an AI-native SDLC: where and how to start"
  },
  "https://claude.com/resources/articles/think-through-hard-problems-in-voice-mode": {
   "first_seen": "2026-10-07",
@@ -6063,6 +6121,14 @@
   "source": "google-developers-ai",
   "status": "dropped:title_rule",
   "title": "Reproducing Olmo 3 7B Pre-training in MaxText: case study of large scale training on TPUs"
+ },
+ "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "google-developers-ai",
+  "status": "dropped:keyword",
+  "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators"
  },
  "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents": {
   "first_seen": "2026-12-09",
@@ -7412,6 +7478,15 @@
   "status": "passed",
   "title": "arize-phoenix-client: v5.0.0"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v5.1.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "5.1.0 (2026-12-17) Features api: define webhook event schemas in OpenAPI ( #18778 ) ( 7b780dd ) api: expose opt-in project costs on existing REST routes ( #18441 ) ( 3074529 ) Bug Fixes client: insert mustache prompt variable values verbatim ( #17748 ) ( c62c9b0 ) evals,client: restrict f-string template fields to data ( #18910 ) ( dfc1593 )",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix-client: v5.1.0"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v3.10.0": {
   "first_seen": "2026-11-10",
   "kind": "release",
@@ -7496,6 +7571,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "arize-phoenix-evals: v5.1.0"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.1.1": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "5.1.1 (2026-12-17) Bug Fixes evals,client: restrict f-string template fields to data ( #18910 ) ( dfc1593 ) server,evals: stop mustache partials from reading files ( #18911 ) ( 4d7e2b1 )",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix-evals: v5.1.1"
  },
  "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.2": {
   "first_seen": "2026-10-05",
@@ -8476,6 +8560,15 @@
   "status": "passed",
   "title": "v1.63.0"
  },
+ "https://github.com/aaif-goose/goose/releases/tag/v1.64.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "✨ Features Pass the tool result and the error to PostToolUse hooks #13624 One provider list backed by the models.dev catalog #14122 🐛 Bug Fixes Deepseek: send thinking disabled when thinking is off #14258 OpenAI: keep encrypted reasoning include after request params #14014 CLI: handle self-update on Windows ARM64 #13949 Google: sign only the first parallel function call #14013 Code-mode: clarify…",
+  "source": "gh-aaif-goose-goose",
+  "status": "passed",
+  "title": "v1.64.0"
+ },
  "https://github.com/agentgateway/agentgateway/releases/tag/v1.4.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -9169,6 +9262,15 @@
   "source": "gh-anthropics-claude-agent-sdk-python",
   "status": "passed",
   "title": "v0.2.198"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.199/ pip install claude-agent-sdk==0.2.199",
+  "source": "gh-anthropics-claude-agent-sdk-python",
+  "status": "passed",
+  "title": "v0.2.199"
  },
  "https://github.com/anthropics/skills/commit/0a64e398ec6bb34a494f0c347e8ccae53a862f8e": {
   "first_seen": "2026-10-05",
@@ -10094,6 +10196,24 @@
   "status": "passed",
   "title": "GitHub MCP Server 2.3.0"
  },
+ "https://github.com/github/github-mcp-server/releases/tag/v2.4.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Release v2.4.0",
+  "source": "gh-github-github-mcp-server",
+  "status": "passed",
+  "title": "v2.4.0"
+ },
+ "https://github.com/github/github-mcp-server/releases/tag/v2.4.1": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Changelog What's Changed Add list_code_quality_findings tool to code_quality toolset by @carogalvin in #3564 Fix PR triage labeling and skip previously assessed PRs by @JoannaaKL in #3996 Group minor and patch Dependabot updates per ecosystem by @JoannaaKL in #3997 Add pull request auto-merge tool by @timrogers in #3986 docs: add Antigravity CLI MCP setup instructions by @beyondsundial in #3961…",
+  "source": "gh-github-github-mcp-server",
+  "status": "passed",
+  "title": "GitHub MCP Server 2.4.1"
+ },
  "https://github.com/google/adk-python/releases/tag/v1.39.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -10111,6 +10231,15 @@
   "source": "gh-google-adk-python",
   "status": "passed",
   "title": "v1.39.1"
+ },
+ "https://github.com/google/adk-python/releases/tag/v1.40.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-18",
+  "snippet": "1.40.0 (2026-12-18) Security Hardening agents: block yaml / ruamel deserialization entry points, internal ADK toggles, core dependency execution gadgets, and private built-in tool names in YAML agent configs ( #8745 ) cli: validate app_name and Dockerfile ENV/literal values against newlines and render Dockerfile RUN / CMD instructions in exec form ( #8745 ) deps: require authlib>=1.9.1,<2 and…",
+  "source": "gh-google-adk-python",
+  "status": "passed",
+  "title": "v1.40.0"
  },
  "https://github.com/google/adk-python/releases/tag/v2.10.0": {
   "first_seen": "2026-10-05",
@@ -10210,6 +10339,15 @@
   "source": "gh-google-adk-python",
   "status": "passed",
   "title": "v2.17.0"
+ },
+ "https://github.com/google/adk-python/releases/tag/v2.17.1": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "2.17.1 (2026-12-17) Highlights This release improves model observability and compatibility by propagating session IDs to LiteLLM proxies and expanding support for unversioned Gemini model names. Models : Track session context downstream by automatically forwarding ADK session IDs to LiteLLM proxies. ( 012496b ) Models : Use unversioned Gemini model names directly without encountering model…",
+  "source": "gh-google-adk-python",
+  "status": "passed",
+  "title": "v2.17.1"
  },
  "https://github.com/google/adk-python/releases/tag/v2.7.0": {
   "first_seen": "2026-10-05",
@@ -10766,6 +10904,14 @@
   "status": "dropped:prerelease",
   "title": "v1.1.0-beta2"
  },
+ "https://github.com/kagent-dev/kagent/releases/tag/v1.1.0-rc1": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "source": "gh-kagent-dev-kagent",
+  "status": "dropped:prerelease",
+  "title": "v1.1.0-rc1"
+ },
  "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v0.5.3": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -10865,6 +11011,15 @@
   "source": "gh-kubernetes-sigs-agent-sandbox",
   "status": "passed",
   "title": "v1.0.14"
+ },
+ "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.15": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "🚀 Announcing Agent Sandbox v1.0.15! Agent Sandbox v1.0.15 adds configurable PVC retention policies ( Delete or Retain ) for Sandbox and SandboxTemplate , namespace-scoped controller deployments via --namespace and Helm controller.watchNamespace , -o wide printer columns across all CRDs, GKE Pod Snapshots extensions for the Go and TypeScript SDKs, improved error handling in sandboxd , SandboxClaim…",
+  "source": "gh-kubernetes-sigs-agent-sandbox",
+  "status": "passed",
+  "title": "v1.0.15"
  },
  "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v1.0.2": {
   "first_seen": "2026-10-05",
@@ -11586,6 +11741,15 @@
   "status": "passed",
   "title": "deepagents-code==0.2.26"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.27": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Bug Fixes Fix thread agent lookup to search past checkpoints that lack agent information. ( #8569 ) Update the default Auto classifier when switching providers, and default the OpenAI Auto classifier to gpt-6-luna . ( #8489 , #8492 ) Reduce jitter and eliminate flicker when switching or resuming threads, and keep the loading spinner visible until the thread is rendered. ( #8561 , #8568 , #8567 )…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.27"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.3": {
   "first_seen": "2026-11-03",
   "kind": "release",
@@ -11810,6 +11974,15 @@
   "source": "gh-langchain-ai-deepagents",
   "status": "passed",
   "title": "langchain-quickjs==0.4.2"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/langchain-quickjs%3D%3D0.4.3": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Bug Fixes Clarified eval errors to explain when code has been cut off ( #8359 ). Dependencies (4 changes) deepagents : >=0.7.49,<0.8.0 → >=0.7.53,<0.8.0 langchain : >=1.6.0,<2.0.0 → >=1.7.0,<2.0.0 langchain-core : >=1.9.4,<2.0.0 → >=1.9.5,<2.0.0 langgraph : >=1.3.2,<2.0.0 → >=1.3.4,<2.0.0 Full changelog Internal maintainers: Baihao Wang (@byhow) Released by: Baihao Wang (@byhow) Git log since…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "langchain-quickjs==0.4.3"
  },
  "https://github.com/langchain-ai/deepagents/releases/tag/langchain-runloop%3D%3D0.0.8": {
   "first_seen": "2026-12-12",
@@ -12538,6 +12711,24 @@
   "source": "gh-langfuse-langfuse",
   "status": "passed",
   "title": "v3.227.1"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.100.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "What's Changed Features feat(billing): switch a migrated org to ClickHouse billing at its start by @Steffen911 in #21947 feat(dashboards): colour number tiles by configured thresholds by @nkabardin in #19829 feat(topics): Allow users to create custom facets by @LysanderKie in #21923 feat(topics): catch calm dissatisfaction in Sentiment v2 and drop Mixed by @LysanderKie in #22163 feat(mcp): record…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.100.0"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.101.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "What's Changed fix(clickhouse): apply FINAL only to the table it is written on by @tomas-karnagel in #22351 fix(shared): keep top-level text beside tool calls in normalized IO by @LysanderKie in #20639 feat(ci): label Slack failures, link merged PRs, and filter manual deploy alerts by @LysanderKie in #22081 test(playground): stop the include-output menu story racing the fade-in by @LysanderKie in…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.101.0"
  },
  "https://github.com/langfuse/langfuse/releases/tag/v4.45.0": {
   "first_seen": "2026-10-05",
@@ -13804,6 +13995,24 @@
   "status": "passed",
   "title": "v1.8.34"
  },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.35": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "What's Changed Promote registry v1.8.34 in moderation preview mode by @rdimitrov in #2010 Keep hosted registry malware and moderation alerts in production by @rdimitrov in #2011 Verify approved hosted MCP endpoints before proposing package removal by @rdimitrov in #2017 Full Changelog : v1.8.34...v1.8.35",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.35"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.36": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "What's Changed Promote registry v1.8.35 in moderation preview mode by @rdimitrov in #2018 Preview package availability and integrity across six ecosystems and add a coverage dashboard by @rdimitrov in #2019 Full Changelog : v1.8.35...v1.8.36",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.36"
+ },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.4": {
   "first_seen": "2026-10-24",
   "kind": "release",
@@ -13885,6 +14094,15 @@
   "status": "passed",
   "title": "@modelcontextprotocol/client@2.5.0"
  },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fclient%402.6.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Minor Changes #3209 abf757e Thanks @KKonstantinov ! - Add the Events extension (SEP-3415), reachable through new ext/events subpaths; package root exports are unchanged. The whole Events API is experimental and may change in a minor release. @modelcontextprotocol/server/ext/events : EventsExtension , whose registerEvent(name, definition) takes a check function or emitOnly: true (with replay:…",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "@modelcontextprotocol/client@2.6.0"
+ },
  "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcodemod%402.3.1": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -13911,6 +14129,15 @@
   "source": "gh-modelcontextprotocol-typescript-sdk",
   "status": "passed",
   "title": "@modelcontextprotocol/codemod@2.5.0"
+ },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcodemod%402.6.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "No content.",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "@modelcontextprotocol/codemod@2.6.0"
  },
  "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcore%402.3.1": {
   "first_seen": "2026-10-05",
@@ -13939,6 +14166,24 @@
   "status": "passed",
   "title": "@modelcontextprotocol/core@2.5.0"
  },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fcore%402.6.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Minor Changes #3209 abf757e Thanks @KKonstantinov ! - Add the Events extension (SEP-3415), reachable through new ext/events subpaths; package root exports are unchanged. The whole Events API is experimental and may change in a minor release. @modelcontextprotocol/server/ext/events : EventsExtension , whose registerEvent(name, definition) takes a check function or emitOnly: true (with replay:…",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "@modelcontextprotocol/core@2.6.0"
+ },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fexpress%402.0.3": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Patch Changes #3355 e22ae49 Thanks @felixweinberger ! - The Express helper and OAuth handlers used body-parser's default, which decompresses request bodies. SDK clients do not compress request bodies, and the other adapters do not decompress them. Set inflate: false for consistency. A request that these parsers handle and that has a Content-Encoding other than identity now gets 415. In…",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "@modelcontextprotocol/express@2.0.3"
+ },
  "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fnode%402.1.2": {
   "first_seen": "2026-10-24",
   "kind": "release",
@@ -13947,6 +14192,15 @@
   "source": "gh-modelcontextprotocol-typescript-sdk",
   "status": "passed",
   "title": "@modelcontextprotocol/node@2.1.2"
+ },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fnode%402.1.3": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Patch Changes #3325 2442eee Thanks @maxisbey ! - toNodeHandler no longer treats a client that disconnects before its request body has been read as a server failure. It does not call onerror , and sets status 499 instead of 500 . #3209 abf757e Thanks @KKonstantinov ! - toWebRequest , and so toNodeHandler , hands an events/stream request (by its Mcp-Method header) on with its body as a stream, so…",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "@modelcontextprotocol/node@2.1.3"
  },
  "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver%402.3.1": {
   "first_seen": "2026-10-05",
@@ -13974,6 +14228,15 @@
   "source": "gh-modelcontextprotocol-typescript-sdk",
   "status": "passed",
   "title": "@modelcontextprotocol/server@2.5.0"
+ },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver%402.6.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Minor Changes #3209 abf757e Thanks @KKonstantinov ! - Add the Events extension (SEP-3415), reachable through new ext/events subpaths; package root exports are unchanged. The whole Events API is experimental and may change in a minor release. @modelcontextprotocol/server/ext/events : EventsExtension , whose registerEvent(name, definition) takes a check function or emitOnly: true (with replay:…",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "@modelcontextprotocol/server@2.6.0"
  },
  "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver-legacy%402.3.0": {
   "first_seen": "2026-10-05",
@@ -14011,6 +14274,15 @@
   "status": "passed",
   "title": "@modelcontextprotocol/server-legacy@2.5.0"
  },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol%2Fserver-legacy%402.6.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Patch Changes #3355 e22ae49 Thanks @felixweinberger ! - The Express helper and OAuth handlers used body-parser's default, which decompresses request bodies. SDK clients do not compress request bodies, and the other adapters do not decompress them. Set inflate: false for consistency. A request that these parsers handle and that has a Content-Encoding other than identity now gets 415. In…",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "@modelcontextprotocol/server-legacy@2.6.0"
+ },
  "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14037,6 +14309,15 @@
   "source": "gh-modelcontextprotocol-typescript-sdk",
   "status": "passed",
   "title": "1.32.2"
+ },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.3": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "Upgrade notes Compressed request bodies get 415 on createMcpExpressApp 's JSON routes and in the OAuth handlers. To accept them, mount your own parser on an outer app, after the Host check. ( #3356 ) EventStore stream IDs have changed, and a session's GET stream is no longer _GET_stream . A store must replay only the requested stream and return its ID unchanged. If you copied the example store,…",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "1.32.3"
  },
  "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.3.0": {
   "first_seen": "2026-10-05",
@@ -14073,6 +14354,15 @@
   "source": "gh-modelcontextprotocol-typescript-sdk",
   "status": "passed",
   "title": "2.5.0"
+ },
+ "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "New (experimental) Events (SEP-3415): subscribe to server events by polling, push or webhook. ( #3209 ) Tasks: tools can return a task that the client polls. ( #2782 ) Skills: serve them with extensions: [skills] . attach() is deprecated. ( #3066 ) See the server , client and node changelogs for fixes and behaviour changes. Thanks to @KKonstantinov , @mattzcarey , @maxisbey , @feniix , @earfman ,…",
+  "source": "gh-modelcontextprotocol-typescript-sdk",
+  "status": "passed",
+  "title": "2.6.0"
  },
  "https://github.com/open-telemetry/semantic-conventions/releases/tag/v1.36.0": {
   "first_seen": "2026-10-05",
@@ -16080,6 +16370,15 @@
   "status": "dropped:prerelease",
   "title": "0.178.0-alpha.7"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.179.0": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "snippet": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. ( #68006 ) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. ( #67780 , #67667 ) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. ( #68016 , #68029 ) Open files and reveal them in…",
+  "source": "gh-openai-codex",
+  "status": "passed",
+  "title": "0.179.0"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1": {
   "first_seen": "2026-12-11",
   "kind": "release",
@@ -16128,6 +16427,14 @@
   "status": "dropped:prerelease",
   "title": "0.179.0-alpha.5.1"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.179.0-alpha.5.2"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1": {
   "first_seen": "2026-12-16",
   "kind": "release",
@@ -16143,6 +16450,30 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.180.0-alpha.2"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-17",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.3"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-18",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.4"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5": {
+  "first_seen": "2026-12-18",
+  "kind": "release",
+  "published": "2026-12-18",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.5"
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.19.4": {
   "first_seen": "2026-10-05",
@@ -17610,6 +17941,15 @@
   "status": "passed",
   "title": "Building an Audience Through Technical Writing: Strategies and Mistakes"
  },
+ "https://hamel.dev/blog/posts/benchmarks": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "snippet": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: Click image to enlarge. The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with…",
+  "source": "hamel",
+  "status": "passed",
+  "title": "Lies, Damned Lies, and AI Benchmarks"
+ },
  "https://hamel.dev/blog/posts/claude-auto-evals": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -18602,6 +18942,14 @@
   "source": "huggingface-blog",
   "status": "dropped:keyword",
   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+ },
+ "https://huggingface.co/blog/allenai/molmo3-vllm": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3"
  },
  "https://huggingface.co/blog/allenai/molmoweb2": {
   "first_seen": "2026-12-03",
@@ -21317,6 +21665,14 @@
   "status": "dropped:keyword",
   "title": "Granite Switch 4.1.1 — Update models like you update software"
  },
+ "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch"
+ },
  "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite": {
   "first_seen": "2026-11-13",
   "kind": "read",
@@ -22452,6 +22808,15 @@
   "status": "dropped:keyword",
   "title": "Why we’re switching to Hugging Face Inference Endpoints, and maybe you should too"
  },
+ "https://huggingface.co/blog/mapping-evaluation-ecosystem": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "snippet": "",
+  "source": "huggingface-blog",
+  "status": "passed",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness"
+ },
  "https://huggingface.co/blog/mask2former": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -23105,6 +23470,14 @@
   "source": "huggingface-blog",
   "status": "dropped:keyword",
   "title": "Nemotron-Personas-Japan: ソブリン AI のための合成データセット"
+ },
+ "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-18",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
  },
  "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary": {
   "first_seen": "2026-10-29",
@@ -24490,6 +24863,14 @@
   "source": "huggingface-blog",
   "status": "dropped:keyword",
   "title": "SmolLM3: smol, multilingual, long-context reasoner"
+ },
+ "https://huggingface.co/blog/smolswarm": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "SmolSwarm: learning to collaborate through self-distillation"
  },
  "https://huggingface.co/blog/smolvla": {
   "first_seen": "2026-10-05",
@@ -26387,6 +26768,14 @@
   "status": "dropped:keyword",
   "title": "Kubernetes v1.38: The Lotus of the Heart"
  },
+ "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "kubernetes-blog",
+  "status": "dropped:keyword",
+  "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta"
+ },
  "https://martinfowler.com/articles/2026-dont-like-llms.html": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -26564,6 +26953,15 @@
   "source": "martinfowler",
   "status": "passed",
   "title": "Do you even need a presentation?"
+ },
+ "https://martinfowler.com/articles/never-send-slides/owning-the-story.html": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "snippet": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop. Sumeet…",
+  "source": "martinfowler",
+  "status": "passed",
+  "title": "Owning the story and outsourcing visuals to AI"
  },
  "https://martinfowler.com/articles/never-send-slides/slide-principles.html": {
   "first_seen": "2026-10-05",
@@ -29182,6 +29580,15 @@
   "status": "dropped:category",
   "title": "Claude Sonnet 5.5"
  },
+ "https://www.anthropic.com/conjectures": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "snippet": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+  "source": "anthropic-research",
+  "status": "passed",
+  "title": "Introducing Claude Conjectures"
+ },
  "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -29377,6 +29784,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-04-08",
+  "shown": "2026-12-18",
   "snippet": "Harnesses encode assumptions that go stale as models improve. Managed Agents—our hosted service for long-horizon agent work—is built around interfaces that stay stable as harnesses change.",
   "source": "anthropic-engineering",
   "status": "passed",
@@ -32555,6 +32963,14 @@
   "status": "dropped:keyword",
   "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem"
  },
+ "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-17",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer"
+ },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -32911,6 +33327,16 @@
   "source": "langchain-blog",
   "status": "passed",
   "title": "Building a 100x Cheaper Trace Judge with Fireworks"
+ },
+ "https://www.langchain.com/blog/building-a-cli-for-coding-agents": {
+  "first_seen": "2026-12-18",
+  "kind": "read",
+  "published": "2026-12-18",
+  "shown": "2026-12-18",
+  "snippet": "Coding agents now send most of the LangSmith CLI's traffic. We rebuilt it around what an agent needs, and on debugging tasks it now uses 30–78% fewer tokens than the raw API.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "Building a CLI for coding agents"
  },
  "https://www.langchain.com/blog/building-a-company-due-diligence-agent-with-deep-agents-langsmith-and-parallel": {
   "first_seen": "2026-10-05",
@@ -35044,6 +35470,25 @@
   "what": "Integration of Xata’s PostgreSQL‑based vector and memory store with LangChain, enabling hybrid search and persistent chat history in LLM apps",
   "why": "Readers can add a robust, open‑source vector store to their LangChain pipelines and build production‑ready agent memory in a month"
  },
+ "https://www.youtube.com/shorts/1AbJDzpefWo": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-17",
+  "shown": "2026-12-18",
+  "snippet": "When vets said there was nothing left they could do for his rescue pup Rosie, an Australian data engineer teamed up with scientists, fed her tumor's DNA into ChatGPT and AlphaFold, and designed a custom mRNA vaccine. Weeks later, her tumors shrunk dramatically.",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Engineer Built the First Canine Cancer Vaccine!"
+ },
+ "https://www.youtube.com/shorts/2IMs1v3t7tc": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-16",
+  "snippet": "",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Uber’s engineers take 1 month to fix 1 issue"
+ },
  "https://www.youtube.com/shorts/2lNUGkCg_qc": {
   "first_seen": "2026-10-27",
   "kind": "watch",
@@ -35065,6 +35510,24 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "Weeks to Hours: SentinelOne on Cybersecurity Research with OpenAI"
+ },
+ "https://www.youtube.com/shorts/3JV_8rx8d2A": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-13",
+  "snippet": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/ #agenticaifoundation",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Uber's Fix for Hallucinating AI Agents: Don't Let the LLM Plan"
+ },
+ "https://www.youtube.com/shorts/484DoByJwS8": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-15",
+  "snippet": "",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Uber’s AI Fixed it Mid-Ride (Part2)"
  },
  "https://www.youtube.com/shorts/5VvYsjinHAQ": {
   "first_seen": "2026-10-22",
@@ -35095,6 +35558,15 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "Thomson Reuters on Building Trust in Legal AI | OpenAI"
+ },
+ "https://www.youtube.com/shorts/9CW96_X7LIk": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-14",
+  "snippet": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Uber's AI Takes On 9,000 Bugs a Month"
  },
  "https://www.youtube.com/shorts/Wanw4woz7zc": {
   "first_seen": "2026-10-27",
@@ -35134,6 +35606,15 @@
   "title": "We're building a way for AI models to connect to any device and run real experiments.",
   "what": "Anthropic's announcement of the Model Hardware Standard (MHS) for connecting AI models to lab and manufacturing devices",
   "why": "Not enough technical detail to guide implementation or buildable use cases"
+ },
+ "https://www.youtube.com/shorts/gboSk6VDdxU": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-12",
+  "snippet": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Uber's AI Fixed It Mid-Ride"
  },
  "https://www.youtube.com/shorts/kYJO0y8fVTA": {
   "first_seen": "2026-11-02",
@@ -35582,6 +36063,15 @@
   "source": "yt-openai",
   "status": "passed",
   "title": "Experiment with SVG & 3D Design with the Codex Plugin"
+ },
+ "https://www.youtube.com/watch?v=1w44xzGvPtc": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-10",
+  "snippet": "​One year of building the foundation for agentic AI. One evening to celebrate the people making it happen. ​Join us virtually in San Francisco as we celebrate the first anniversary of the Agentic AI Foundation (AAIF). ​Over the past year, AAIF has brought together organizations, developers, researchers, and open source communities working to advance open and interoperable agentic AI. This…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "AAIF First Anniversary Party - LIVE from San Francisco"
  },
  "https://www.youtube.com/watch?v=20IRGgQwPkc": {
   "first_seen": "2026-10-22",
@@ -39090,6 +39580,15 @@
   "status": "dropped:keyword",
   "title": "Meet Itamar Holder - Speaker at KubeCon + CloudNativeCon North America"
  },
+ "https://www.youtube.com/watch?v=RJLJ9Uz0x98": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "snippet": "​On Thursday, Dec 17th at 4pm PT we'll be hosting our next episode of The Context - a live stream focused on the MCP ecosystem. This episode will feature: ​➡️ OpenSandbox Project Yutian (Sky) Tao, Sandbox Infrastructure Lead, Alibaba & Core Maintainer, OpenSandbox https://open-sandbox.ai/ https://www.linkedin.com/in/yutian-tao-179142a/ ​Join us for an hour of incredible presentations on how the…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "The Context ft. OpenSandbox"
+ },
  "https://www.youtube.com/watch?v=ROF2Nv_KjOM": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -42066,6 +42565,7 @@
   "first_seen": "2026-12-16",
   "kind": "watch",
   "published": "2026-12-14",
+  "shown": "2026-12-18",
   "snippet": "Ishaan Lal, Education Engineer at LangChain, built Quinn, a QA engineer agent, with Managed Agents in about ten minutes. His team's homemade Tetris game gets a preview link on every pull request, but nobody clicks it, so bugs turn up after they ship. When he tags Quinn in Slack on a PR that adds a share button for high scores, Quinn reads the PR and opens the preview in a browser, where it plays…",
   "source": "yt-langchain",
   "status": "passed",
@@ -43989,6 +44489,24 @@
   "source": "yt-ai-engineer",
   "status": "dropped:keyword",
   "title": "Research to Reality with Google DeepMind — Paige Bailey, Google DeepMind"
+ },
+ "https://www.youtube.com/watch?v=zRCfh7qjHG8": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "snippet": "​On Thursday, Dec 10th we'll be hosting our next episode of The Context - a live stream focused on the MCP ecosystem. This episode will feature: ​➡️ Project Byre and Agent Sandboxes Peter Sergeant, Director of AI - ddx Transformation https://github.com/pjlsergeant/byre?utm_source=luma ​Join us for an hour of incredible presentations on how the MCP project is enabling the next generation of AI!…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "The Context ft. Byre"
+ },
+ "https://www.youtube.com/watch?v=zUle9hrkafQ": {
+  "first_seen": "2026-12-18",
+  "kind": "watch",
+  "published": "2026-12-17",
+  "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Keynote: Towards Building Safe & Secure Agentic AI - Dawn Song, UC Berkeley; Berkeley RDI; Meta"
  },
  "https://www.youtube.com/watch?v=zUybw-9ejZ4": {
   "first_seen": "2026-10-27",

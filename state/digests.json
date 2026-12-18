@@ -452,6 +452,13 @@
    "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
    "https://www.youtube.com/watch?v=65RiSOu0ZX0",
    "https://www.youtube.com/watch?v=ovEpyYxKJPg"
+  ],
+  "2026-12-18": [
+   "https://www.langchain.com/blog/building-a-cli-for-coding-agents",
+   "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1",
+   "https://www.anthropic.com/engineering/managed-agents",
+   "https://www.youtube.com/shorts/1AbJDzpefWo",
+   "https://www.youtube.com/watch?v=jqRJYfaDUGs"
   ]
  },
  "rollup": {
@@ -575,7 +582,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
