@@ -459,6 +459,13 @@
    "https://www.anthropic.com/engineering/managed-agents",
    "https://www.youtube.com/shorts/1AbJDzpefWo",
    "https://www.youtube.com/watch?v=jqRJYfaDUGs"
+  ],
+  "2026-12-19": [
+   "https://openai.com/index/how-we-built-intelligent-ui",
+   "https://www.langchain.com/blog/interrupt-2026-overview",
+   "https://www.anthropic.com/research/managed-agents",
+   "https://www.youtube.com/watch?v=uAgMfRIM4Wg",
+   "https://www.youtube.com/watch?v=1tyywaRhWck"
   ]
  },
  "rollup": {
@@ -582,7 +589,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
