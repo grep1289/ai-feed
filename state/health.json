@@ -20,7 +20,7 @@
   "fetched": 27,
   "id": "openai-engineering",
   "name": "OpenAI Engineering",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -28,7 +28,7 @@
   "fetched": 368,
   "id": "claude-blog",
   "name": "Claude Blog",
-  "new": 3,
+  "new": 0,
   "ok": true
  },
  {
@@ -36,7 +36,7 @@
   "fetched": 10,
   "id": "google-developers-ai",
   "name": "Google Developers Blog (AI)",
-  "new": 4,
+  "new": 0,
   "ok": true
  },
  {
@@ -60,7 +60,7 @@
   "fetched": 98,
   "id": "langchain-blog",
   "name": "LangChain Blog",
-  "new": 3,
+  "new": 1,
   "ok": true
  },
  {
@@ -76,7 +76,7 @@
   "fetched": 10,
   "id": "cncf-blog",
   "name": "CNCF Blog",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -84,7 +84,7 @@
   "fetched": 50,
   "id": "kubernetes-blog",
   "name": "Kubernetes Blog",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -92,7 +92,7 @@
   "fetched": 100,
   "id": "huggingface-blog",
   "name": "Hugging Face Blog",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -100,23 +100,23 @@
   "fetched": 10,
   "id": "github-blog-ai",
   "name": "GitHub Blog (AI and ML)",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
-  "error": "HTTP 503",
-  "fetched": 0,
+  "error": null,
+  "fetched": 15,
   "id": "yt-aaif",
   "name": "Agentic AI Foundation",
-  "new": 0,
-  "ok": false
+  "new": 2,
+  "ok": true
  },
  {
   "error": null,
   "fetched": 15,
   "id": "yt-cncf",
   "name": "CNCF",
-  "new": 2,
+  "new": 0,
   "ok": true
  },
  {
@@ -124,32 +124,32 @@
   "fetched": 15,
   "id": "yt-anthropic",
   "name": "Anthropic",
-  "new": 4,
+  "new": 0,
   "ok": true
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-langchain",
   "name": "LangChain",
-  "new": 3,
-  "ok": true
+  "new": 0,
+  "ok": false
  },
  {
   "error": null,
   "fetched": 15,
   "id": "yt-openai",
   "name": "OpenAI",
-  "new": 15,
+  "new": 2,
   "ok": true
  },
  {
-  "error": "HTTP 503",
-  "fetched": 0,
+  "error": null,
+  "fetched": 15,
   "id": "yt-ai-engineer",
   "name": "AI Engineer",
-  "new": 0,
-  "ok": false
+  "new": 1,
+  "ok": true
  },
  {
   "error": null,
@@ -164,7 +164,7 @@
   "fetched": 10,
   "id": "gh-modelcontextprotocol-python-sdk",
   "name": "modelcontextprotocol/python-sdk",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -180,7 +180,7 @@
   "fetched": 10,
   "id": "gh-modelcontextprotocol-registry",
   "name": "modelcontextprotocol/registry",
-  "new": 2,
+  "new": 3,
   "ok": true
  },
  {
@@ -204,7 +204,7 @@
   "fetched": 10,
   "id": "gh-agentgateway-agentgateway",
   "name": "agentgateway/agentgateway",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -220,7 +220,7 @@
   "fetched": 10,
   "id": "gh-anthropics-claude-agent-sdk-python",
   "name": "anthropics/claude-agent-sdk-python",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -236,7 +236,7 @@
   "fetched": 10,
   "id": "gh-openai-openai-agents-python",
   "name": "openai/openai-agents-python",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -244,7 +244,7 @@
   "fetched": 10,
   "id": "gh-openai-codex",
   "name": "openai/codex",
-  "new": 4,
+  "new": 1,
   "ok": true
  },
  {
@@ -252,7 +252,7 @@
   "fetched": 10,
   "id": "gh-langchain-ai-langgraph",
   "name": "langchain-ai/langgraph",
-  "new": 2,
+  "new": 0,
   "ok": true
  },
  {
@@ -276,7 +276,7 @@
   "fetched": 10,
   "id": "gh-microsoft-agent-framework",
   "name": "microsoft/agent-framework",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -292,7 +292,7 @@
   "fetched": 10,
   "id": "gh-pydantic-pydantic-ai",
   "name": "pydantic/pydantic-ai",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -300,7 +300,7 @@
   "fetched": 10,
   "id": "gh-crewaiinc-crewai",
   "name": "crewAIInc/crewAI",
-  "new": 2,
+  "new": 0,
   "ok": true
  },
  {
@@ -308,7 +308,7 @@
   "fetched": 10,
   "id": "gh-kagent-dev-kagent",
   "name": "kagent-dev/kagent",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -372,7 +372,7 @@
   "fetched": 10,
   "id": "gh-arize-ai-phoenix",
   "name": "Arize-ai/phoenix",
-  "new": 5,
+  "new": 0,
   "ok": true
  },
  {
@@ -396,7 +396,7 @@
   "fetched": 216,
   "id": "anthropic-research",
   "name": "Anthropic Research",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -404,7 +404,7 @@
   "fetched": 215,
   "id": "openai-research",
   "name": "OpenAI Research",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {

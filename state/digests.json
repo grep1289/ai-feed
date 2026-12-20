@@ -466,6 +466,13 @@
    "https://www.anthropic.com/research/managed-agents",
    "https://www.youtube.com/watch?v=uAgMfRIM4Wg",
    "https://www.youtube.com/watch?v=1tyywaRhWck"
+  ],
+  "2026-12-20": [
+   "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+   "https://developers.openai.com/blog/realtime-perplexity-computer",
+   "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity",
+   "https://www.youtube.com/shorts/ZEz3wMS1HWM",
+   "https://www.youtube.com/watch?v=WROpppUJ_Hc"
   ]
  },
  "rollup": {
@@ -589,7 +596,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

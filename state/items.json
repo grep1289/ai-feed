@@ -5988,6 +5988,7 @@
   "first_seen": "2026-12-19",
   "kind": "read",
   "published": "2026-12-18",
+  "shown": "2026-12-20",
   "snippet": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
   "source": "google-developers-ai",
   "status": "passed",
@@ -6686,6 +6687,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-03-25",
+  "shown": "2026-12-20",
   "snippet": "Lessons from how Perplexity Computer's voice agent was built with the Realtime API.",
   "source": "openai-developer",
   "status": "passed",
@@ -14222,6 +14224,15 @@
   "status": "passed",
   "title": "v1.8.38"
  },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.39": {
+  "first_seen": "2026-12-20",
+  "kind": "release",
+  "published": "2026-12-19",
+  "snippet": "What's Changed Promote registry v1.8.38 with hosted MCP discovery in preview mode by @rdimitrov in #2030 Allow admins to approve verified findings through sweep enforcement by @rdimitrov in #2031 Full Changelog : v1.8.38...v1.8.39",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.39"
+ },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.4": {
   "first_seen": "2026-10-24",
   "kind": "release",
@@ -14230,6 +14241,24 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.4"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.40": {
+  "first_seen": "2026-12-20",
+  "kind": "release",
+  "published": "2026-12-19",
+  "snippet": "What's Changed Promote registry v1.8.39 with explicit sweep approvals by @rdimitrov in #2032 Review website setup options before recommending broken-package holds by @rdimitrov in #2035 Full Changelog : v1.8.39...v1.8.40",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.40"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.41": {
+  "first_seen": "2026-12-20",
+  "kind": "release",
+  "published": "2026-12-19",
+  "snippet": "What's Changed Promote registry v1.8.40 with website setup checks in preview mode by @rdimitrov in #2036 Flag website setup references to known malware for manual review by @rdimitrov in #2038 Full Changelog : v1.8.40...v1.8.41",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.41"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.5": {
   "first_seen": "2026-10-27",
@@ -16652,6 +16681,14 @@
   "status": "dropped:prerelease",
   "title": "rust-v0.180.0-alpha.1"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10": {
+  "first_seen": "2026-12-20",
+  "kind": "release",
+  "published": "2026-12-19",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "rust-v0.180.0-alpha.10"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2": {
   "first_seen": "2026-12-16",
   "kind": "release",
@@ -17515,6 +17552,15 @@
   "source": "gh-pydantic-pydantic-ai",
   "status": "passed",
   "title": "v2.82.0 (2026-12-16)"
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0": {
+  "first_seen": "2026-12-20",
+  "kind": "release",
+  "published": "2026-12-19",
+  "snippet": "What's Changed 🚀 Features Record Guardrails spans through the shared telemetry helpers and name the deciding guard by @adtyavrdhn in #14249 Name Pax as the coding agent in the version check's User-Agent by @DouweM in #18307 Append ManagedPrompt changes via InstructionPart(on_change='append') and document the literal form by @DouweM in #16581 Warn when CodeMode 's max_duration_seconds is ignored…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v2.83.0 (2026-12-19)"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.1.2": {
   "first_seen": "2026-10-05",
@@ -35277,6 +35323,16 @@
   "what": "An overview of LangChain’s paid media agent and its use in ad campaign analysis and optimization",
   "why": "It shows a concrete example of an agent built with LangChain, but offers limited actionable guidance for engineers"
  },
+ "https://www.langchain.com/blog/patterns-for-building-persistent-agents": {
+  "first_seen": "2026-12-20",
+  "kind": "read",
+  "published": "2026-12-19",
+  "shown": "2026-12-20",
+  "snippet": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "Patterns for building persistent agents"
+ },
  "https://www.langchain.com/blog/plan-and-execute-agents": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -35925,6 +35981,24 @@
   "status": "passed",
   "title": "Uber's AI Takes On 9,000 Bugs a Month"
  },
+ "https://www.youtube.com/shorts/EwzbLgHGjj8": {
+  "first_seen": "2026-12-20",
+  "kind": "watch",
+  "published": "2026-12-19",
+  "snippet": "82 projects. One day at OpenAI HQ. Developers built ChatGPT plugins that can compare the cost of owning two cars, figure out whether a desk fits in your apartment and even turn MRI scans into interactive 3D models of the brain. Meet the builders behind the Built for ChatGPT Hackathon. #ChatGPT #Codex #Hackathon",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "What would you build inside ChatGPT in one day?"
+ },
+ "https://www.youtube.com/shorts/Ps77ESL9D4g": {
+  "first_seen": "2026-12-20",
+  "kind": "watch",
+  "published": "2026-12-18",
+  "snippet": "On stage at AGNTCon + MCPCon North America 2026 in San Jose 🎤 What if your agent never had to sit and wait on a tool call again? David Soria Parra of Anthropic, co-creator of MCP, shows how MCP Tasks let tool calls run for “minutes, hours, and even days” while Claude keeps working. Ready to retire your polling tools? #AGNTCon #MCPCon #mcp #anthropic #claudecode mcptasks aiagents…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "@claude Tool Calls Can Now Run for Days!"
+ },
  "https://www.youtube.com/shorts/Wanw4woz7zc": {
   "first_seen": "2026-10-27",
   "kind": "watch",
@@ -35941,6 +36015,16 @@
   "title": "How Sullivan & Cromwell builds legal tools with Codex | OpenAI",
   "what": "YouTube short showcasing a legal tool built with Codex at Sullivan & Cromwell.",
   "why": "Insufficient technical detail for a developer to replicate or learn from."
+ },
+ "https://www.youtube.com/shorts/ZEz3wMS1HWM": {
+  "first_seen": "2026-12-20",
+  "kind": "watch",
+  "published": "2026-12-19",
+  "shown": "2026-12-20",
+  "snippet": "On stage at AGNTCon + MCPCon North America 2026 in San Jose 🎤 What happens when your agents write the code and you open the pull request? Thomas Dohmke, former CEO of GitHub and now co-founder and CEO of Entire, says: ”With teams using coding agents at 57 pull requests a week, who’s reading them all? #AGNTCon #MCPCon #github #thomasdohmke #codingagents",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "GitHub’s Ex-CEO: “No Idea What All That Code Does”"
  },
  "https://www.youtube.com/shorts/dIn_lUn68fM": {
   "first_seen": "2026-12-17",
@@ -38146,6 +38230,15 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "Welcome to KubeVirt Summit - Andrew Burden, KubeVirt"
+ },
+ "https://www.youtube.com/watch?v=ENfIOhcxbWg": {
+  "first_seen": "2026-12-20",
+  "kind": "watch",
+  "published": "2026-12-17",
+  "snippet": "A personal agent needs web search, memory, browser access and a way to message its owner. Jakub Hojsan connects OpenRouter, Exa search highlights, Kernel and Mem0 in a local starter repository, then walks through Linq messaging and webhooks. When messaging onboarding hits a waitlist, he discusses terminal testing and Telegram as alternatives. He closes with rich link cards, reactions and voice…",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa"
  },
  "https://www.youtube.com/watch?v=EQHbmhPT4oY": {
   "first_seen": "2026-12-04",
@@ -40752,6 +40845,7 @@
   "first_seen": "2026-12-19",
   "kind": "watch",
   "published": "2026-12-17",
+  "shown": "2026-12-20",
   "snippet": "LangChain launched Raven-1, a first of its kind trajectory model. What are trajectories? They are the steps an agent took to accomplish its goal What can you do by looking at trajectories? You can tell places it messed up, where you steered it with feedback (it can remember that for other threads), where you corrected a skill (it can update skill), where it ran into issues (it can remember how to…",
   "source": "yt-langchain",
   "status": "passed",
@@ -44066,6 +44160,15 @@
   "title": "Your LLM App Returned 200 OK. It Was Still Wrong. — Marina Petzel, Datadog",
   "what": "Marina Petzel discusses metrics beyond golden signals for generative AI apps.",
   "why": "No actionable buildable content for the engineer."
+ },
+ "https://www.youtube.com/watch?v=rULRmRt6UT0": {
+  "first_seen": "2026-12-20",
+  "kind": "watch",
+  "published": "2026-12-19",
+  "snippet": "Romain Huet, Head of Developer Experience at OpenAI, walks you through what’s new in GPT-6.3 Astra and how to use it in Codex and the OpenAI API. See Astra’s frontier coding capabilities in action and learn how the new Persistent mode in Codex helps you tackle ambitious projects like 3D modeling. Explore the model’s sharper eye for frontend design before Romain picks up his guitar to put Astra’s…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "GPT-6.3 Astra for Developers"
  },
  "https://www.youtube.com/watch?v=rWtbOgl5FTU": {
   "first_seen": "2026-10-30",
