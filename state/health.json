@@ -60,7 +60,7 @@
   "fetched": 98,
   "id": "langchain-blog",
   "name": "LangChain Blog",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -104,12 +104,12 @@
   "ok": true
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-aaif",
   "name": "Agentic AI Foundation",
-  "new": 2,
-  "ok": true
+  "new": 0,
+  "ok": false
  },
  {
   "error": null,
@@ -120,12 +120,12 @@
   "ok": true
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-anthropic",
   "name": "Anthropic",
   "new": 0,
-  "ok": true
+  "ok": false
  },
  {
   "error": "HTTP 503",
@@ -140,7 +140,7 @@
   "fetched": 15,
   "id": "yt-openai",
   "name": "OpenAI",
-  "new": 2,
+  "new": 1,
   "ok": true
  },
  {
@@ -148,7 +148,7 @@
   "fetched": 15,
   "id": "yt-ai-engineer",
   "name": "AI Engineer",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -180,7 +180,7 @@
   "fetched": 10,
   "id": "gh-modelcontextprotocol-registry",
   "name": "modelcontextprotocol/registry",
-  "new": 3,
+  "new": 0,
   "ok": true
  },
  {
@@ -244,7 +244,7 @@
   "fetched": 10,
   "id": "gh-openai-codex",
   "name": "openai/codex",
-  "new": 1,
+  "new": 5,
   "ok": true
  },
  {
@@ -260,7 +260,7 @@
   "fetched": 10,
   "id": "gh-langchain-ai-deepagents",
   "name": "langchain-ai/deepagents",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -292,7 +292,7 @@
   "fetched": 10,
   "id": "gh-pydantic-pydantic-ai",
   "name": "pydantic/pydantic-ai",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {

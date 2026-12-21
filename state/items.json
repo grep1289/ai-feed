@@ -6195,6 +6195,7 @@
   "first_seen": "2026-12-19",
   "kind": "read",
   "published": "2026-12-18",
+  "shown": "2026-12-21",
   "snippet": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to…",
   "source": "google-developers-ai",
   "status": "passed",
@@ -11574,6 +11575,15 @@
   "status": "passed",
   "title": "deepagents==0.7.53"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.54": {
+  "first_seen": "2026-12-21",
+  "kind": "release",
+  "published": "2026-12-21",
+  "snippet": "Bug Fixes Keep CRLF files editable and searchable across backends. ( #8553 ) Stop shortening write_file and edit_file arguments by default. ( #8463 ) Ensure forked agents inherit the parent's automatically created async subagent tools. ( #7738 ) Correctly offload oversized prompts when followed by a notification. ( #8641 ) Fix local grep to search dot-prefixed files and directories and honor…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents==0.7.54"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-acp%3D%3D0.0.13": {
   "first_seen": "2026-10-13",
   "kind": "release",
@@ -16688,6 +16698,46 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "rust-v0.180.0-alpha.10"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11": {
+  "first_seen": "2026-12-21",
+  "kind": "release",
+  "published": "2026-12-20",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "rust-v0.180.0-alpha.11"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12": {
+  "first_seen": "2026-12-21",
+  "kind": "release",
+  "published": "2026-12-20",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.12"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13": {
+  "first_seen": "2026-12-21",
+  "kind": "release",
+  "published": "2026-12-21",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.13"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14": {
+  "first_seen": "2026-12-21",
+  "kind": "release",
+  "published": "2026-12-21",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.14"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15": {
+  "first_seen": "2026-12-21",
+  "kind": "release",
+  "published": "2026-12-21",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.15"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2": {
   "first_seen": "2026-12-16",
@@ -29980,6 +30030,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-03-25",
+  "shown": "2026-12-21",
   "snippet": "Claude Code users approve 93% of permission prompts. We built classifiers to automate some decisions, increasing safety while reducing approval fatigue. Here's what it catches, and what it misses.\\n",
   "source": "anthropic-engineering",
   "status": "passed",
@@ -35077,6 +35128,7 @@
   "first_seen": "2026-12-19",
   "kind": "read",
   "published": "2026-12-18",
+  "shown": "2026-12-21",
   "snippet": "Deploy Deep Agents to a managed LangSmith runtime with durable execution, memory, sandboxes, channels, evals, and production-ready infrastructure.",
   "source": "langchain-blog",
   "status": "passed",
@@ -35994,6 +36046,7 @@
   "first_seen": "2026-12-20",
   "kind": "watch",
   "published": "2026-12-18",
+  "shown": "2026-12-21",
   "snippet": "On stage at AGNTCon + MCPCon North America 2026 in San Jose 🎤 What if your agent never had to sit and wait on a tool call again? David Soria Parra of Anthropic, co-creator of MCP, shows how MCP Tasks let tool calls run for “minutes, hours, and even days” while Claude keeps working. Ready to retire your polling tools? #AGNTCon #MCPCon #mcp #anthropic #claudecode mcptasks aiagents…",
   "source": "yt-aaif",
   "status": "passed",
@@ -39583,6 +39636,14 @@
   "status": "passed",
   "title": "Should This Be an AI Agent? A Product Framework for Enterprise Adoption - Takeshwari Kamal, Uber"
  },
+ "https://www.youtube.com/watch?v=OA4coY6IbQ4": {
+  "first_seen": "2026-12-21",
+  "kind": "watch",
+  "published": "2026-12-20",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Introducing Skydive"
+ },
  "https://www.youtube.com/watch?v=OAe8pB6VVBE": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -42228,6 +42289,7 @@
   "first_seen": "2026-12-19",
   "kind": "watch",
   "published": "2026-12-17",
+  "shown": "2026-12-21",
   "snippet": "Jean-Denis Greze is co-founder and CEO of Town, the AI assistant built for teamwork, which recently raised $108M at a $1B valuation. He previously spent four years at Dropbox as the Director of Engineering, then became the CTO at Plaid. In this conversation, Jean-Denis walks through how Town's agents work with each other and with other companies' agents, where Town spends its tokens and where it…",
   "source": "yt-langchain",
   "status": "passed",
