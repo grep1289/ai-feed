@@ -192,6 +192,16 @@
   "status": "passed",
   "title": "More agents, fewer blind spots: Inside GitHub Copilot code review"
  },
+ "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "shown": "2026-12-22",
+  "snippet": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+  "source": "github-blog-ai",
+  "status": "passed",
+  "title": "These are the Copilot skills GitHub employees use every day"
+ },
  "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": {
   "first_seen": "2026-12-18",
   "kind": "read",
@@ -240,6 +250,14 @@
   "source": "github-blog-ai",
   "status": "dropped:keyword",
   "title": "These are the gifts developers will actually want"
+ },
+ "https://blog.github.com/open-source/git/highlights-from-git-2-98": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "Highlights from Git 2.98"
  },
  "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes": {
   "first_seen": "2026-12-03",
@@ -3187,6 +3205,14 @@
   "source": "claude-blog",
   "status": "dropped:category",
   "title": "Claude 2 on Amazon Bedrock"
+ },
+ "https://claude.com/resources/articles/claude-3d-builds": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "source": "claude-blog",
+  "status": "dropped:category",
+  "title": "Turn ideas into physical objects with Claude 3D Builds"
  },
  "https://claude.com/resources/articles/claude-and-slack": {
   "first_seen": "2026-10-07",
@@ -6346,6 +6372,15 @@
   "status": "dropped:keyword",
   "title": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps"
  },
+ "https://developers.googleblog.com/using-decision-models-with-a2ui": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "snippet": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+  "source": "google-developers-ai",
+  "status": "passed",
+  "title": "Using decision models with A2UI"
+ },
  "https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models": {
   "first_seen": "2026-11-10",
   "kind": "read",
@@ -6821,6 +6856,14 @@
   "source": "openai-developer",
   "status": "passed",
   "title": "Updates for developers building with voice"
+ },
+ "https://developers.openai.com/blog/webmcp-with-dots": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "source": "openai-developer",
+  "status": "dropped:title_rule",
+  "title": "Web-based agent collaboration with dots"
  },
  "https://developers.openai.com/blog/what-makes-a-great-chatgpt-app": {
   "first_seen": "2026-10-05",
@@ -9403,6 +9446,24 @@
   "status": "passed",
   "title": "v0.2.200"
  },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.201": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "snippet": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.201/ pip install claude-agent-sdk==0.2.201",
+  "source": "gh-anthropics-claude-agent-sdk-python",
+  "status": "passed",
+  "title": "v0.2.201"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.202": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-22",
+  "snippet": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.202/ pip install claude-agent-sdk==0.2.202",
+  "source": "gh-anthropics-claude-agent-sdk-python",
+  "status": "passed",
+  "title": "v0.2.202"
+ },
  "https://github.com/anthropics/skills/commit/0a64e398ec6bb34a494f0c347e8ccae53a862f8e": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -11029,6 +11090,15 @@
   "status": "passed",
   "title": "v1.0.2"
  },
+ "https://github.com/kagent-dev/kagent/releases/tag/v1.0.3": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "snippet": "What's Changed Other Changes [backport] fix(deps): bump x/net to v0.64.0 on release/v1.0.x by @foxj77 in #4068 [backport] fix(python): import kagent.core without fastapi by @sujay2306 in #4028 New Contributors @sujay2306 made their first contribution in #4028 Full Changelog : v1.0.2...v1.0.3",
+  "source": "gh-kagent-dev-kagent",
+  "status": "passed",
+  "title": "v1.0.3"
+ },
  "https://github.com/kagent-dev/kagent/releases/tag/v1.1.0": {
   "first_seen": "2026-12-19",
   "kind": "release",
@@ -11916,6 +11986,24 @@
   "source": "gh-langchain-ai-deepagents",
   "status": "passed",
   "title": "deepagents-code==0.2.27"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.28": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "snippet": "Features Enable MCP tool dispatch by default, except when using Anthropic native search. ( #8629 ) Show deferred MCP tools in /tools and dcode tools list , and show the dispatch tool pair in /tools . ( #8630 , #8633 ) Make /context-doctor more actionable: rank rows, identify the largest contributors, list costly MCP servers' costliest tools, name sections grouped under other prompt text, and…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.28"
+ },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.29": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-22",
+  "snippet": "Features Allow pre-registered OAuth clients for any MCP server ( #8708 ). Bug Fixes Prevent project .env files from setting Runloop and Modal sandbox endpoints ( #8688 ). Review resolved MCP tool calls in Auto mode ( #8758 ). Give subagents the same MCP tool search capabilities as the main agent ( #8706 ). Exclude searched MCP tools from the compaction budget ( #8738 ). Hide the MCP SDK traceback…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents-code==0.2.29"
  },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.3": {
   "first_seen": "2026-11-03",
@@ -13793,6 +13881,15 @@
   "status": "passed",
   "title": "v1.30.0"
  },
+ "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "snippet": "⚡ Maintenance fixes for validation, OAuth, logging, and error handling mcp 1.30.1 is a maintenance release of the 1.x line ( 2.x is the current stable line; 1.x docs live at https://py.sdk.modelcontextprotocol.io/v1/ ). It speeds up Pydantic and OAuth scope validation, binds stored OAuth tokens to their issuing authorization server, avoids leaking unhandled server exception messages on the wire,…",
+  "source": "gh-modelcontextprotocol-python-sdk",
+  "status": "passed",
+  "title": "v1.30.1 - Validation, OAuth, logging, and error handling fixes"
+ },
  "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -13864,6 +13961,15 @@
   "source": "gh-modelcontextprotocol-python-sdk",
   "status": "passed",
   "title": "v2.4.0"
+ },
+ "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "snippet": "⚡ Bounded JSON decoding, elicitation lists, and Rich logging mcp 2.4.1 tightens request parsing and logging bounds on the 2.x line and refreshes the getting-started documentation. pip install --upgrade mcp==2.4.1 Decode 2026-07-28 Streamable HTTP bodies with pydantic_core.from_json() ( #4170 ). Modern Streamable HTTP request decoding now matches the legacy transport by using…",
+  "source": "gh-modelcontextprotocol-python-sdk",
+  "status": "passed",
+  "title": "v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.7.2": {
   "first_seen": "2026-10-05",
@@ -16739,6 +16845,38 @@
   "status": "dropped:prerelease",
   "title": "0.180.0-alpha.15"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.16"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "rust-v0.180.0-alpha.17"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.18"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.19"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.2": {
   "first_seen": "2026-12-16",
   "kind": "release",
@@ -16746,6 +16884,38 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.180.0-alpha.2"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-22",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.20"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-22",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.21"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-22",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.22"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-22",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.180.0-alpha.23"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3": {
   "first_seen": "2026-12-18",
@@ -16979,6 +17149,15 @@
   "source": "gh-openai-openai-agents-python",
   "status": "passed",
   "title": "v0.28.0"
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0": {
+  "first_seen": "2026-12-22",
+  "kind": "release",
+  "published": "2026-12-21",
+  "snippet": "0.29.0 (2026-12-21) Features add an optional A2A Agent executor ( #6670 ) ( 838fd6d ) add camera-assisted clothing stock checks to the GPT-Live example ( c671013 ) add cooperative cancellation for non-streaming Runner tasks ( #6778 ) ( efd5a2d ) expose Agents SDK runs through an optional A2A executor ( 838fd6d ) Bug Fixes a2a: reject malformed agent card entries before RPC dispatch ( #6870 ) (…",
+  "source": "gh-openai-openai-agents-python",
+  "status": "passed",
+  "title": "v0.29.0"
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1": {
   "first_seen": "2026-11-21",
@@ -18727,6 +18906,14 @@
   "source": "huggingface-blog",
   "status": "dropped:keyword",
   "title": "Build specialized multimodal models with LFM3"
+ },
+ "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "source": "huggingface-blog",
+  "status": "dropped:keyword",
+  "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
  },
  "https://huggingface.co/blog/LiquidAI/open-d1": {
   "first_seen": "2026-10-08",
@@ -23676,6 +23863,15 @@
   "status": "dropped:keyword",
   "title": "Build a Domain-Specific Embedding Model in Under a Day"
  },
+ "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "snippet": "",
+  "source": "huggingface-blog",
+  "status": "passed",
+  "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano"
+ },
  "https://huggingface.co/blog/nvidia/gr00t-n1-5-so101-tuning": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -27139,6 +27335,14 @@
   "status": "dropped:keyword",
   "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files"
  },
+ "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "source": "kubernetes-blog",
+  "status": "dropped:keyword",
+  "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable"
+ },
  "https://martinfowler.com/articles/2026-dont-like-llms.html": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -27612,6 +27816,15 @@
   "source": "martinfowler",
   "status": "passed",
   "title": "Fragments: December 15"
+ },
+ "https://martinfowler.com/fragments/2026-12-21.html": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "snippet": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that…",
+  "source": "martinfowler",
+  "status": "passed",
+  "title": "Fragments: December 21"
  },
  "https://martinfowler.com/rachels-ramblings/citizens-agents-experts.html": {
   "first_seen": "2026-10-05",
@@ -30496,6 +30709,15 @@
   "what": "Research article on how AI agents influence experts’ judgment calls",
   "why": "Provides limited insights into agent influence but offers little actionable guidance for builders"
  },
+ "https://www.anthropic.com/research/ai-changing-ai-research": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "snippet": "We share new data on how research work is changing at Anthropic. Humans increasingly act as managers of AI agents, and no area of our research is fully automated.",
+  "source": "anthropic-research",
+  "status": "passed",
+  "title": "How AI is changing AI research"
+ },
  "https://www.anthropic.com/research/ai-expectations-gap": {
   "first_seen": "2026-10-17",
   "kind": "read",
@@ -30509,6 +30731,15 @@
   "title": "The AI expectations gap",
   "what": "An analysis of the mismatch between AI expectations and reality presented by Anthropic researchers.",
   "why": "The piece offers high‑level discussion without concrete technical guidance or code, so it provides little actionable insight for an engineering lead looking to build or adopt agentic solutions."
+ },
+ "https://www.anthropic.com/research/aligning-claude": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "snippet": "We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, and the other describes our alignment evaluations.",
+  "source": "anthropic-research",
+  "status": "passed",
+  "title": "Sharing our current approach to aligning Claude"
  },
  "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents": {
   "first_seen": "2026-10-05",
@@ -30795,6 +31026,7 @@
   "first_seen": "2026-10-21",
   "kind": "read",
   "published": "2026-03-25",
+  "shown": "2026-12-22",
   "snippet": "Claude Code users approve 93% of permission prompts. We built classifiers to automate some decisions, increasing safety while reducing approval fatigue. Here's what it catches, and what it misses.",
   "source": "anthropic-engineering",
   "status": "passed",
@@ -33372,6 +33604,31 @@
   "status": "dropped:keyword",
   "title": "Istio PQC Update"
  },
+ "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "snippet": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...",
+  "source": "cncf-blog",
+  "status": "passed",
+  "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes"
+ },
+ "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3"
+ },
+ "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management": {
+  "first_seen": "2026-12-22",
+  "kind": "read",
+  "published": "2026-12-21",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "Fluid-Sinapis: Intelligent cloud native cache management"
+ },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -35855,6 +36112,7 @@
   "first_seen": "2026-12-19",
   "kind": "read",
   "published": "2026-12-18",
+  "shown": "2026-12-22",
   "snippet": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.",
   "source": "langchain-blog",
   "status": "passed",
@@ -36033,6 +36291,15 @@
   "status": "passed",
   "title": "Uber's AI Takes On 9,000 Bugs a Month"
  },
+ "https://www.youtube.com/shorts/Cg0-Z08xt1I": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-07",
+  "snippet": "LangChain Academy offers courses and certification programs for agent engineers, and this is a quick guide to finding the right one. The course library follows the agent development lifecycle. Courses on building agents use LangChain's open-source frameworks, including LangGraph and Deep Agents, and courses on taking an agent to production use LangSmith. If you're not sure where to begin, start…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Learn with LangChain Academy"
+ },
  "https://www.youtube.com/shorts/EwzbLgHGjj8": {
   "first_seen": "2026-12-20",
   "kind": "watch",
@@ -36041,6 +36308,15 @@
   "source": "yt-openai",
   "status": "passed",
   "title": "What would you build inside ChatGPT in one day?"
+ },
+ "https://www.youtube.com/shorts/O9zBMb9QWlw": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-11",
+  "snippet": "Give an agent ten companies to research and by company seven its context window is buried in notes from the first six. Deep Agents, LangChain's open-source agent harness, has subagents built in, so the main agent can hand each task to a separate agent with a fresh context window and get back only the final result. The short also shows how to run subagents in parallel and when you shouldn't use…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Why Agents Get Worse Over Time and How Subagents Fix It"
  },
  "https://www.youtube.com/shorts/Ps77ESL9D4g": {
   "first_seen": "2026-12-20",
@@ -36157,6 +36433,16 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "CNCF 2026 Wrapped: 4.3M Contributions Across 241 Projects"
+ },
+ "https://www.youtube.com/shorts/tv1LrsDuzfw": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "shown": "2026-12-22",
+  "snippet": "",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "800 Miles for His Dog’s Cancer Vaccine!"
  },
  "https://www.youtube.com/shorts/uVS88gnaxcg": {
   "first_seen": "2026-11-02",
@@ -37384,6 +37670,15 @@
   "what": "A talk on building robust evaluation pipelines for high‑stakes AI systems",
   "why": "It offers concrete steps, metrics, and checks that an engineer can implement today to improve agent safety and reliability"
  },
+ "https://www.youtube.com/watch?v=7XXHDXxkvLg": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "snippet": "Join us at AGNTCon + MCPCon NA 2026, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/ Keynote: Building the Git…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Ex-GitHub CEO: Better Git Collaboration | Thomas Dohmke, Entire"
+ },
  "https://www.youtube.com/watch?v=7eptMZ5J064": {
   "first_seen": "2026-12-01",
   "kind": "watch",
@@ -37413,6 +37708,15 @@
   "title": "AI Agents Don't Read Your Policy Docs. They Hit Your APIs — Gravitee",
   "what": "A demo of how the Gravitee API gateway can enforce policy governance for AI agents that otherwise ignore markdown rules",
   "why": "Engineers can learn to shift policy enforcement to an open-source gateway, reducing agent-side complexity and enabling runtime governance"
+ },
+ "https://www.youtube.com/watch?v=7vnPC2dtgNc": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "snippet": "Join us at AGNTCon + MCPCon NA 2026, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/ Keynote: Shipping Autonomous…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Keynote: Shipping Autonomous Agents Safely with Open Standards,... - Rao Surapaneni, Google"
  },
  "https://www.youtube.com/watch?v=7wYfZvEIMnk": {
   "first_seen": "2026-10-05",
@@ -38498,6 +38802,14 @@
   "source": "yt-openai",
   "status": "dropped:keyword",
   "title": "Make room in your day | with ChatGPT"
+ },
+ "https://www.youtube.com/watch?v=Fe1KhJWR-UI": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "The future of game development"
  },
  "https://www.youtube.com/watch?v=Fp9zjCrabvQ": {
   "first_seen": "2026-11-20",
@@ -39995,6 +40307,14 @@
   "what": "A CNCF talk by Sohan Kunkerkar on retrofitting a stable gRPC API to address streaming and reliability issues",
   "why": "Engineers can learn practical patterns for evolving gRPC services, including versioning, fallback streams, and error handling, to build robust cloud-native APIs this month"
  },
+ "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "source": "yt-openai",
+  "status": "dropped:title_rule",
+  "title": "How Qodo uses GPT-6 to improve AI code review"
+ },
  "https://www.youtube.com/watch?v=QFxDF30qf_4": {
   "first_seen": "2026-10-05",
   "kind": "watch",
@@ -40137,6 +40457,15 @@
   "source": "yt-cncf",
   "status": "dropped:keyword",
   "title": "The CNCF Platform Engineering User Group & Platform Factors - Colin Griffin & Avinash Sabat"
+ },
+ "https://www.youtube.com/watch?v=RAUrxkxI_Qw": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "snippet": "Join us at AGNTCon + MCPCon North America 2027 with keynote speakers Harrison Chase, Ethan Mollick, Jack Dorsey, Jesse Vincent, and Lin Sun: https://hubs.la/Q04G15Rl0 Keynote: Tokenomics: Energy to Intelligence to Value - J.R. Storment, Tokenomics Foundation Every autonomous agent you ship is also an autonomous buyer, spending tokens on models, tools, and retries that nobody explicitly approved.…",
+  "source": "yt-aaif",
+  "status": "passed",
+  "title": "Stop Counting Tokens. Start Measuring Outcomes"
  },
  "https://www.youtube.com/watch?v=RC1AzBS3MLQ": {
   "first_seen": "2026-10-05",
@@ -40963,6 +41292,14 @@
   "source": "yt-cncf",
   "status": "passed",
   "title": "Kubernetes: Engineering PromQL Queries for Prometheus and OpenTelemetry... Serena Kei & Stephen Lang"
+ },
+ "https://www.youtube.com/watch?v=X4SyCMN4P8Y": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "How physicists are using GPT-Ada"
  },
  "https://www.youtube.com/watch?v=X4w2Pkz5tDY": {
   "first_seen": "2026-10-07",
@@ -43269,6 +43606,14 @@
   "what": "A CNCF YouTube talk about per-pod energy telemetry for Kubernetes.",
   "why": "It lacks actionable details for engineers to apply this month."
  },
+ "https://www.youtube.com/watch?v=k6k-l4MAPCg": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Introducing OpenAI Voyager"
+ },
  "https://www.youtube.com/watch?v=k72eLcYpVys": {
   "first_seen": "2026-10-12",
   "kind": "watch",
@@ -43619,6 +43964,7 @@
   "first_seen": "2026-12-19",
   "kind": "watch",
   "published": "2026-12-17",
+  "shown": "2026-12-22",
   "snippet": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace. Our producer caught up with the team ahead of a big announcement. What do you want to know about AI? Send your questions to podcast@anthropic.com. https://anthropic.com/podcast/the-latest-from-our-biology-team",
   "source": "yt-anthropic",
   "status": "passed",
@@ -44941,6 +45287,14 @@
   "source": "yt-aaif",
   "status": "passed",
   "title": "Multi-Agent SRE: What Happens When Your Agents Want Opposite Things - Aditi Mewada, Apple"
+ },
+ "https://www.youtube.com/watch?v=xEXg5UPsouw": {
+  "first_seen": "2026-12-22",
+  "kind": "watch",
+  "published": "2026-12-21",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Last One Out | A Skydive Holiday Short"
  },
  "https://www.youtube.com/watch?v=xIEzjwReF2s": {
   "first_seen": "2026-10-22",
