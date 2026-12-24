@@ -494,6 +494,13 @@
    "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
    "https://www.youtube.com/watch?v=NA2RAuZ3rZU",
    "https://www.youtube.com/watch?v=7XXHDXxkvLg"
+  ],
+  "2026-12-24": [
+   "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+   "https://www.anthropic.com/research/harness-design-long-running-apps",
+   "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all",
+   "https://www.youtube.com/watch?v=7vnPC2dtgNc",
+   "https://www.youtube.com/shorts/1I5ty4lQl2c"
   ]
  },
  "rollup": {
@@ -623,7 +630,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

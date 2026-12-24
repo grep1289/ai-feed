@@ -8080,6 +8080,15 @@
   "status": "passed",
   "title": "arize-phoenix: v23.2.0"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.3.0": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "snippet": "23.3.0 (2026-12-23) Features evaluators: add an Evaluations tab to project evaluator details ( #18707 ) ( 265213d ) evaluators: guard, gate and describe inputs on dataset evaluator forms ( #18694 ) ( b4facfd ) evaluators: let PXI edit dataset decision and built-in evaluators ( #18696 ) ( 7ffed4d ) evaluators: list a project evaluator's evaluations in GraphQL ( #18801 ) ( 3589cc8 ) settings: usage…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix: v23.3.0"
+ },
  "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.266": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -9516,6 +9525,15 @@
   "source": "gh-anthropics-claude-agent-sdk-python",
   "status": "passed",
   "title": "v0.2.204"
+ },
+ "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.205": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-24",
+  "snippet": "PyPI: https://pypi.org/project/claude-agent-sdk/0.2.205/ pip install claude-agent-sdk==0.2.205",
+  "source": "gh-anthropics-claude-agent-sdk-python",
+  "status": "passed",
+  "title": "v0.2.205"
  },
  "https://github.com/anthropics/skills/commit/0a64e398ec6bb34a494f0c347e8ccae53a862f8e": {
   "first_seen": "2026-10-05",
@@ -11210,6 +11228,15 @@
   "source": "gh-kagent-dev-kagent",
   "status": "dropped:prerelease",
   "title": "v1.1.0-rc1"
+ },
+ "https://github.com/kagent-dev/kagent/releases/tag/v1.1.1": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "snippet": "What's Changed Other Changes [backport] fix(adk): reject malformed tool call arguments from OpenAI chat completions by @EItanya in #4075 [backport] test(upgrade): run one upgrade and rollback scenario on the user path by @iplay88keys in #4108 [backport] feat(egress): exchange the Actor JWT for a token at an RFC 8693 endpoint by @EItanya in #4109 Full Changelog : v1.1.0...v1.1.1",
+  "source": "gh-kagent-dev-kagent",
+  "status": "passed",
+  "title": "v1.1.1"
  },
  "https://github.com/kubernetes-sigs/agent-sandbox/releases/tag/v0.5.3": {
   "first_seen": "2026-10-05",
@@ -13136,6 +13163,15 @@
   "source": "gh-langfuse-langfuse",
   "status": "passed",
   "title": "v4.103.0"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.104.0": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "snippet": "What's Changed Features feat(ai-gateway): add OpenCode MCP setup and model discovery by @wochinge in #22828 feat(evals): test code evaluators on a session by @marliessophie in #22812 feat(ui): filter dashboards and traces for missing values by @nkabardin in #22720 feat(ai-gateway): use brand logo pills in virtual servers empty state by @leonardwolters in #22845 feat(dashboards): add a saved log…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.104.0"
  },
  "https://github.com/langfuse/langfuse/releases/tag/v4.45.0": {
   "first_seen": "2026-10-05",
@@ -17148,6 +17184,54 @@
   "status": "dropped:prerelease",
   "title": "0.181.0-alpha.1"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.10"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.11"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.12"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.13"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.14"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.15"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2": {
   "first_seen": "2026-12-23",
   "kind": "release",
@@ -17187,6 +17271,30 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.181.0-alpha.6"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.7"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.8"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.9"
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v0.19.4": {
   "first_seen": "2026-10-05",
@@ -18150,6 +18258,15 @@
   "status": "passed",
   "title": "harness-cli/v0.7.1"
  },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.7.2": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "snippet": "harness-cli/v0.7.2 Auto-drafted from commits in harness-cli/v0.7.1..harness-cli/v0.7.2 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(models): add gemini-helium to shared model info ( #7406 ) ( bf09542 ) feat(graph): add max_concurrency cap to Python Graph (port of TS…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-cli/v0.7.2"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.1.2": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -18555,6 +18672,15 @@
   "status": "passed",
   "title": "python/v1.70.0"
  },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.71.0": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "snippet": "python/v1.71.0 Auto-drafted from commits in python/v1.70.0..python/v1.71.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(models): add gemini-helium to shared model info ( #7406 ) ( bf09542 ) feat(graph): add max_concurrency cap to Python Graph (port of TS…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "python/v1.71.0"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/rust%2Fv0.1.0": {
   "first_seen": "2026-12-01",
   "kind": "release",
@@ -18662,6 +18788,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "typescript/v1.29.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/typescript%2Fv1.30.0": {
+  "first_seen": "2026-12-24",
+  "kind": "release",
+  "published": "2026-12-23",
+  "snippet": "typescript/v1.30.0 Auto-drafted from commits in typescript/v1.29.0..typescript/v1.30.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(models): add gemini-helium to shared model info ( #7406 ) ( bf09542 ) feat(graph): add max_concurrency cap to Python Graph (port of TS…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "typescript/v1.30.0"
  },
  "https://hamel.dev/": {
   "first_seen": "2026-10-05",
@@ -27575,6 +27710,14 @@
   "status": "dropped:keyword",
   "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)"
  },
+ "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits": {
+  "first_seen": "2026-12-24",
+  "kind": "read",
+  "published": "2026-12-23",
+  "source": "kubernetes-blog",
+  "status": "dropped:keyword",
+  "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha"
+ },
  "https://martinfowler.com/articles/2026-dont-like-llms.html": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -28216,6 +28359,15 @@
   "source": "openai-research",
   "status": "passed",
   "title": "A near-autonomous AI chemist improves a challenging reaction in medicinal chemistry"
+ },
+ "https://openai.com/index/animating-worlds": {
+  "first_seen": "2026-12-24",
+  "kind": "read",
+  "published": "2026-12-23",
+  "snippet": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+  "source": "openai-research",
+  "status": "passed",
+  "title": "Animating worlds"
  },
  "https://openai.com/index/asymmetric-actor-critic-for-image-based-robot-learning": {
   "first_seen": "2026-10-05",
@@ -32010,6 +32162,7 @@
   "first_seen": "2026-10-21",
   "kind": "read",
   "published": "2026-03-24",
+  "shown": "2026-12-24",
   "snippet": "Harness design is key to performance at the frontier of agentic coding. Here's how we pushed Claude further in frontend design and long-running autonomous software engineering.",
   "source": "anthropic-engineering",
   "status": "passed",
@@ -32834,6 +32987,15 @@
   "title": "The missing map of the sky",
   "what": "An Anthropic research paper that maps the distribution of agents' knowledge across the sky of AI capabilities.",
   "why": "It provides concrete architectural patterns and data that an engineer can use to design and benchmark their own agent systems this month."
+ },
+ "https://www.anthropic.com/research/tools-for-a-golden-library": {
+  "first_seen": "2026-12-24",
+  "kind": "read",
+  "published": "2026-12-23",
+  "snippet": "Our engineers have been working with mathematicians to formalize the current state of quantum topology in Lean. In a guest post, the quantum topologist David Jordan discusses building this library and how he hopes it might help mathematicians.",
+  "source": "anthropic-research",
+  "status": "passed",
+  "title": "Tools for building a golden library for all of mathematics"
  },
  "https://www.anthropic.com/research/towards-measuring-the-representation-of-subjective-global-opinions-in-language-models": {
   "first_seen": "2026-10-05",
@@ -33887,6 +34049,24 @@
   "status": "dropped:keyword",
   "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City"
  },
+ "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all": {
+  "first_seen": "2026-12-24",
+  "kind": "read",
+  "published": "2026-12-23",
+  "shown": "2026-12-24",
+  "snippet": "AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...",
+  "source": "cncf-blog",
+  "status": "passed",
+  "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all"
+ },
+ "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack": {
+  "first_seen": "2026-12-24",
+  "kind": "read",
+  "published": "2026-12-23",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "Remediating CVEs across the stack"
+ },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -34695,6 +34875,16 @@
   "what": "An evaluation of the WikiBench framework showing that adding a generated wiki improves coding agent performance.",
   "why": "Engineers can adopt WikiBench to build lightweight knowledge bases that boost agent code accuracy while keeping costs low."
  },
+ "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production": {
+  "first_seen": "2026-12-24",
+  "kind": "read",
+  "published": "2026-12-23",
+  "shown": "2026-12-24",
+  "snippet": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "Everything You Need to Take an Agent to Production"
+ },
  "https://www.langchain.com/blog/financial-ai-that-investigates-macro-trends-eu-economic-analysis-with-you-com-and-langchain": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -34808,6 +34998,15 @@
   "title": "How Credit Genie keeps codebase docs fresh with OpenWiki",
   "what": "A LangChain blog post describing how Credit Genie uses the open-source OpenWiki tool to keep codebase documentation up-to-date and searchable via coding agents.",
   "why": "Engineers can adopt OpenWiki to automate documentation generation, reduce knowledge silos, and provide agents with up‑to‑date code context in their own projects."
+ },
+ "https://www.langchain.com/blog/how-current-models-misbehave": {
+  "first_seen": "2026-12-24",
+  "kind": "read",
+  "published": "2026-12-23",
+  "snippet": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "How current models misbehave"
  },
  "https://www.langchain.com/blog/how-do-i-speed-up-my-agent": {
   "first_seen": "2026-10-05",
@@ -35616,6 +35815,15 @@
   "source": "langchain-blog",
   "status": "dropped:title_rule",
   "title": "How Lyft Built a Self-Serve AI Agent Platform with LangGraph and LangSmith"
+ },
+ "https://www.langchain.com/blog/machine-learning-eval-scores": {
+  "first_seen": "2026-12-24",
+  "kind": "read",
+  "published": "2026-12-23",
+  "snippet": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "What classic machine learning finds in your eval scores"
  },
  "https://www.langchain.com/blog/making-data-ingestion-production-ready-a-langchain-powered-airbyte-destination": {
   "first_seen": "2026-10-05",
@@ -36458,6 +36666,7 @@
   "first_seen": "2026-12-19",
   "kind": "watch",
   "published": "2026-12-16",
+  "shown": "2026-12-24",
   "snippet": "Could AI compress a century of scientific progress into a decade? Meet the scientists trying to make that happen, and hear the story behind one of their first findings. Listen to Inside Anthropic wherever you get your podcasts. https://www.anthropic.com/podcast",
   "source": "yt-anthropic",
   "status": "passed",
@@ -37998,6 +38207,7 @@
   "first_seen": "2026-12-22",
   "kind": "watch",
   "published": "2026-12-21",
+  "shown": "2026-12-24",
   "snippet": "Join us at AGNTCon + MCPCon NA 2026, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/ Keynote: Shipping Autonomous…",
   "source": "yt-aaif",
   "status": "passed",
