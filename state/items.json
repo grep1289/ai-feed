@@ -6089,6 +6089,7 @@
   "first_seen": "2026-12-23",
   "kind": "read",
   "published": "2026-12-22",
+  "shown": "2026-12-25",
   "snippet": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.",
   "source": "google-developers-ai",
   "status": "passed",
@@ -6587,6 +6588,7 @@
   "first_seen": "2026-10-05",
   "kind": "read",
   "published": "2026-03-20",
+  "shown": "2026-12-25",
   "snippet": "Practical techniques for steering GPT-5.4 toward polished, production-ready frontend designs.",
   "source": "openai-developer",
   "status": "passed",
@@ -13173,6 +13175,15 @@
   "status": "passed",
   "title": "v4.104.0"
  },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.105.0": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-24",
+  "snippet": "What's Changed fix(web): show ClickHouse progress on multi-query charts by @nkabardin in #22868 feat(web): persist environment filter selection in the URL by @nkabardin in #22871 fix(dashboards): top lists use one colour by @nmtrang29 in #22873 fix(charts): label each day once under hourly bars, in local time by @nmtrang29 in #22614 feat(home): at a glance chart, time range and jump back in by…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.105.0"
+ },
  "https://github.com/langfuse/langfuse/releases/tag/v4.45.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14545,6 +14556,15 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.41"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.42": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-24",
+  "snippet": "What's Changed Promote registry v1.8.41 with website advisory checks in preview mode by @rdimitrov in #2039 Enforce confirmed missing npm releases through the broken package rule by @rdimitrov in #2058 Full Changelog : v1.8.41...v1.8.42",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.42"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.5": {
   "first_seen": "2026-10-27",
@@ -17232,6 +17252,38 @@
   "status": "dropped:prerelease",
   "title": "0.181.0-alpha.15"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.16"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.17"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.18"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-24",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.19"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2": {
   "first_seen": "2026-12-23",
   "kind": "release",
@@ -17239,6 +17291,30 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.181.0-alpha.2"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-25",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.20"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-25",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.21"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-25",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.22"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3": {
   "first_seen": "2026-12-23",
@@ -17481,6 +17557,15 @@
   "source": "gh-openai-openai-agents-python",
   "status": "passed",
   "title": "v0.29.0"
+ },
+ "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0": {
+  "first_seen": "2026-12-25",
+  "kind": "release",
+  "published": "2026-12-24",
+  "snippet": "0.30.0 (2026-12-24) Features configure the input format for initial guardrails ( #6951 ) ( f16f532 ) Bug Fixes allow input before a pending handoff on resume ( #6957 ) ( c5b16f3 ) allow RunState.add_input before a pending handoff ( #6962 ) ( f8bbbe9 ) avoid repeated output scans when restoring legacy RunState checkpoints ( #6917 ) ( e027576 ) compact only session history retained after appends (…",
+  "source": "gh-openai-openai-agents-python",
+  "status": "passed",
+  "title": "v0.30.0"
  },
  "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1": {
   "first_seen": "2026-11-21",
@@ -34067,6 +34152,14 @@
   "status": "dropped:keyword",
   "title": "Remediating CVEs across the stack"
  },
+ "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas": {
+  "first_seen": "2026-12-25",
+  "kind": "read",
+  "published": "2026-12-24",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "How to build your own DBaaS"
+ },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -35003,6 +35096,7 @@
   "first_seen": "2026-12-24",
   "kind": "read",
   "published": "2026-12-23",
+  "shown": "2026-12-25",
   "snippet": "We ran 13 models through four realistic agent scenarios and recorded when they used a teammate's credentials or money, and when their reports left it out.",
   "source": "langchain-blog",
   "status": "passed",
@@ -36786,6 +36880,15 @@
   "status": "passed",
   "title": "What would you build inside ChatGPT in one day?"
  },
+ "https://www.youtube.com/shorts/HW7Z91FmVYU": {
+  "first_seen": "2026-12-25",
+  "kind": "watch",
+  "published": "2026-12-23",
+  "snippet": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169 jurisdictions. 🎬 Descript brought video editing to ChatGPT via MCP. Your turn.…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "What did you ship in 2026 that you’re most proud of?"
+ },
  "https://www.youtube.com/shorts/O9zBMb9QWlw": {
   "first_seen": "2026-12-22",
   "kind": "watch",
@@ -37109,6 +37212,15 @@
   "source": "yt-ai-engineer",
   "status": "passed",
   "title": "Engineer Your Coding Agents Like Any Other System — Zach Lloyd, Warp"
+ },
+ "https://www.youtube.com/watch?v=0R96QvzoPfI": {
+  "first_seen": "2026-12-25",
+  "kind": "watch",
+  "published": "2026-12-24",
+  "snippet": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive website. On Plus, Pro, and eligible Business plans, you get about 3× the included…",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "Get the most out of GPT-6.3 Astra"
  },
  "https://www.youtube.com/watch?v=0S0Z8i9UoTQ": {
   "first_seen": "2026-12-03",
@@ -40984,6 +41096,7 @@
   "first_seen": "2026-12-22",
   "kind": "watch",
   "published": "2026-12-21",
+  "shown": "2026-12-25",
   "snippet": "Join us at AGNTCon + MCPCon North America 2027 with keynote speakers Harrison Chase, Ethan Mollick, Jack Dorsey, Jesse Vincent, and Lin Sun: https://hubs.la/Q04G15Rl0 Keynote: Tokenomics: Energy to Intelligence to Value - J.R. Storment, Tokenomics Foundation Every autonomous agent you ship is also an autonomous buyer, spending tokens on models, tools, and retries that nobody explicitly approved.…",
   "source": "yt-aaif",
   "status": "passed",
@@ -43948,6 +44061,16 @@
   "what": "A LiveKit engineer explains how to build human‑like voice agents by measuring and optimizing pipeline latency.",
   "why": "Engineers can apply LiveKit’s latency‑budget framework to improve user experience in their own voice‑AI systems."
  },
+ "https://www.youtube.com/watch?v=j4viXafrtXQ": {
+  "first_seen": "2026-12-25",
+  "kind": "watch",
+  "published": "2026-12-23",
+  "shown": "2026-12-25",
+  "snippet": "Personal assistants like Muse and Instinct have taken off, but getting them to work inside the workplace is still blocked on governance (tool access, shared memory). LangSmith Managed Agents solves those governance problems, so its a perfect fit for building an \"AI teammate\" (personal agent for the company). You can build an AI teammate that you can connect to all your work apps, can learn over…",
+  "source": "yt-langchain",
+  "status": "passed",
+  "title": "Building an AI Teammate with LangSmith Managed Agents"
+ },
  "https://www.youtube.com/watch?v=j5fVujCZtu8": {
   "first_seen": "2026-12-14",
   "kind": "watch",
@@ -45663,6 +45786,14 @@
   "title": "What's new in gRPC Observability - Eric Anderson & Madhav Bissa, Google",
   "what": "A talk by Google engineers on new observability features in gRPC",
   "why": "Provides practical guidance and code samples for instrumenting gRPC services in production"
+ },
+ "https://www.youtube.com/watch?v=wEkJ3qe5adM": {
+  "first_seen": "2026-12-25",
+  "kind": "watch",
+  "published": "2026-12-23",
+  "source": "yt-openai",
+  "status": "dropped:keyword",
+  "title": "Holiday Fireplace with dots"
  },
  "https://www.youtube.com/watch?v=wIPr9GmLRaQ": {
   "first_seen": "2026-11-12",

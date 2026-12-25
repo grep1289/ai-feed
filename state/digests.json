@@ -501,6 +501,13 @@
    "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all",
    "https://www.youtube.com/watch?v=7vnPC2dtgNc",
    "https://www.youtube.com/shorts/1I5ty4lQl2c"
+  ],
+  "2026-12-25": [
+   "https://www.langchain.com/blog/how-current-models-misbehave",
+   "https://developers.openai.com/blog/designing-delightful-frontends-with-gpt-5-4",
+   "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+   "https://www.youtube.com/watch?v=j4viXafrtXQ",
+   "https://www.youtube.com/watch?v=RAUrxkxI_Qw"
   ]
  },
  "rollup": {
@@ -630,7 +637,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
