@@ -6412,6 +6412,7 @@
   "first_seen": "2026-12-22",
   "kind": "read",
   "published": "2026-12-21",
+  "shown": "2026-12-26",
   "snippet": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
   "source": "google-developers-ai",
   "status": "passed",
@@ -24311,6 +24312,7 @@
   "first_seen": "2026-12-22",
   "kind": "read",
   "published": "2026-12-21",
+  "shown": "2026-12-26",
   "snippet": "",
   "source": "huggingface-blog",
   "status": "passed",
@@ -34160,6 +34162,22 @@
   "status": "dropped:keyword",
   "title": "How to build your own DBaaS"
  },
+ "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm": {
+  "first_seen": "2026-12-26",
+  "kind": "read",
+  "published": "2026-12-25",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "When can you retire a signing algorithm?"
+ },
+ "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt": {
+  "first_seen": "2026-12-26",
+  "kind": "read",
+  "published": "2026-12-25",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "When OpenTelemetry context survives a message broker, and when it doesn’t"
+ },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -35914,6 +35932,7 @@
   "first_seen": "2026-12-24",
   "kind": "read",
   "published": "2026-12-23",
+  "shown": "2026-12-26",
   "snippet": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
   "source": "langchain-blog",
   "status": "passed",
@@ -36893,6 +36912,7 @@
   "first_seen": "2026-12-22",
   "kind": "watch",
   "published": "2026-12-11",
+  "shown": "2026-12-26",
   "snippet": "Give an agent ten companies to research and by company seven its context window is buried in notes from the first six. Deep Agents, LangChain's open-source agent harness, has subagents built in, so the main agent can hand each task to a separate agent with a fresh context window and get back only the final result. The short also shows how to run subagents in parallel and when you shouldn't use…",
   "source": "yt-langchain",
   "status": "passed",
@@ -46211,6 +46231,7 @@
   "first_seen": "2026-12-18",
   "kind": "watch",
   "published": "2026-12-17",
+  "shown": "2026-12-26",
   "snippet": "Join us at AGNTCon + MCPCon North America 2027: https://hubs.la/Q04G15Rl0 April 28–29, 2027 | Moscone Center, San Francisco Keynote speakers include Simon Willison, Harrison Chase (LangChain co-founder), and Jesse Vincent (creator of Superpowers). Meet the engineers and maintainers building the agentic stack, with technical sessions and workshops on MCP, evals, security, and production AI agents.…",
   "source": "yt-aaif",
   "status": "passed",

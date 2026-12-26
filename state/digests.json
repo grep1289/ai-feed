@@ -508,6 +508,13 @@
    "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
    "https://www.youtube.com/watch?v=j4viXafrtXQ",
    "https://www.youtube.com/watch?v=RAUrxkxI_Qw"
+  ],
+  "2026-12-26": [
+   "https://www.langchain.com/blog/machine-learning-eval-scores",
+   "https://developers.googleblog.com/using-decision-models-with-a2ui",
+   "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "https://www.youtube.com/watch?v=zUle9hrkafQ",
+   "https://www.youtube.com/shorts/O9zBMb9QWlw"
   ]
  },
  "rollup": {
@@ -637,7 +644,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
