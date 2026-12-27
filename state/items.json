@@ -10330,6 +10330,15 @@
   "status": "passed",
   "title": "1.15.54"
  },
+ "https://github.com/crewAIInc/crewAI/releases/tag/1.15.55": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-26",
+  "snippet": "What's Changed Features Add XLSXSearchTool for semantic search over Excel files Implement reasoning_effort for GPT-6 Luna when it uses tools Strengthen the standalone kickoff loop for agents Allow agents to read the files of an always-on skill Export spans with CrewAI's own OTLP encoder Replace the MCP SDK with CrewAI's own client Send older tool results as outlines the agent can reread Show how…",
+  "source": "gh-crewaiinc-crewai",
+  "status": "passed",
+  "title": "1.15.55"
+ },
  "https://github.com/github/github-mcp-server/releases/tag/latest-release": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -11773,6 +11782,15 @@
   "status": "passed",
   "title": "deepagents==0.7.56"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.57": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-26",
+  "snippet": "Bug Fixes Resolve available context before asking. ( #8889 ) Cap wcmatch below 12.0, pending a fix for a behavioral breaking change. ( #8836 ) Dependencies (5 changes) langchain-anthropic : >=1.9.2,<2.0.0 → >=1.9.3,<2.0.0 langchain-core : >=1.9.6,<2.0.0 → >=1.9.7,<2.0.0 langgraph : >=1.3.5,<2.0.0 → >=1.3.6,<2.0.0 langsmith : >=0.18.2 → >=0.18.3 wcmatch : >=11.0 → >=11.0,<12.0 Full changelog…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents==0.7.57"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-acp%3D%3D0.0.13": {
   "first_seen": "2026-10-13",
   "kind": "release",
@@ -13185,6 +13203,15 @@
   "status": "passed",
   "title": "v4.105.0"
  },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.106.0": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-27",
+  "snippet": "What's Changed refactor(datasets): decouple web router and tests from dataset service strategy flags by @marliessophie in #22892 feat(worker): match session rules and buffer session activity at ingestion by @marliessophie in #22404 test(mcp): cover missing-scope and cross-project denials for task reads by @wochinge in #22940 test(llm-connections): cover foreign connections and private endpoints…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.106.0"
+ },
  "https://github.com/langfuse/langfuse/releases/tag/v4.45.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14566,6 +14593,24 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.42"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.43": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-26",
+  "snippet": "What's Changed Promote registry v1.8.42 for confirmed missing npm releases by @rdimitrov in #2059 build(deps): bump the github-actions group with 2 updates by @dependabot [bot] in #2053 build(deps): bump the go-dependencies group across 1 directory with 6 updates by @dependabot [bot] in #2037 build(deps): bump the deploy-go-dependencies group across 1 directory with 3 updates by @dependabot [bot]…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.43"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.44": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-26",
+  "snippet": "This maintenance release updates the registry server. Existing publisher commands and API versions remain supported.",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.44"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.5": {
   "first_seen": "2026-10-27",
@@ -17316,6 +17361,54 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.181.0-alpha.22"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-26",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.23"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.24"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.25"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.26"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.27"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28": {
+  "first_seen": "2026-12-27",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "rust-v0.181.0-alpha.28"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3": {
   "first_seen": "2026-12-23",
@@ -25280,6 +25373,7 @@
   "first_seen": "2026-12-19",
   "kind": "read",
   "published": "2026-12-18",
+  "shown": "2026-12-27",
   "snippet": "",
   "source": "huggingface-blog",
   "status": "passed",
@@ -34107,6 +34201,7 @@
   "first_seen": "2026-12-22",
   "kind": "read",
   "published": "2026-12-21",
+  "shown": "2026-12-27",
   "snippet": "Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...",
   "source": "cncf-blog",
   "status": "passed",
@@ -36352,6 +36447,7 @@
   "first_seen": "2026-12-17",
   "kind": "read",
   "published": "2026-12-16",
+  "shown": "2026-12-27",
   "snippet": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
   "source": "langchain-blog",
   "status": "passed",
@@ -36789,6 +36885,7 @@
   "first_seen": "2026-12-18",
   "kind": "watch",
   "published": "2026-12-16",
+  "shown": "2026-12-27",
   "snippet": "",
   "source": "yt-aaif",
   "status": "passed",
@@ -36881,6 +36978,14 @@
   "status": "passed",
   "title": "Uber's AI Takes On 9,000 Bugs a Month"
  },
+ "https://www.youtube.com/shorts/CFDid-L4ZOE": {
+  "first_seen": "2026-12-27",
+  "kind": "watch",
+  "published": "2026-12-26",
+  "source": "yt-ai-engineer",
+  "status": "dropped:keyword",
+  "title": "Eight Claude Code Sessions, One Conversation"
+ },
  "https://www.youtube.com/shorts/Cg0-Z08xt1I": {
   "first_seen": "2026-12-22",
   "kind": "watch",
@@ -36889,6 +36994,15 @@
   "source": "yt-langchain",
   "status": "passed",
   "title": "Learn with LangChain Academy"
+ },
+ "https://www.youtube.com/shorts/DMhL3UD7x5I": {
+  "first_seen": "2026-12-27",
+  "kind": "watch",
+  "published": "2026-12-27",
+  "snippet": "Simon Willison (@swillison) puts the turning point in November 2025. What changed with Claude Opus 4.5 from @anthropic-ai and GPT-5.1 from @OpenAI? Full talk from AI Engineer Code Summit https://youtu.be/9RKrSF9d2SE",
+  "source": "yt-ai-engineer",
+  "status": "passed",
+  "title": "When Coding Agents Became an Everyday Tool"
  },
  "https://www.youtube.com/shorts/EwzbLgHGjj8": {
   "first_seen": "2026-12-20",
@@ -37015,6 +37129,7 @@
   "first_seen": "2026-12-19",
   "kind": "watch",
   "published": "2026-12-11",
+  "shown": "2026-12-27",
   "snippet": "How can AI make our lives better? How could it go wrong? And how can we make sure we build it safely? We started Anthropic to answer questions like these. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way. Learn more: https://anthropic.com/podcast Spotify:…",
   "source": "yt-anthropic",
   "status": "passed",

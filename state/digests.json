@@ -515,6 +515,13 @@
    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "https://www.youtube.com/watch?v=zUle9hrkafQ",
    "https://www.youtube.com/shorts/O9zBMb9QWlw"
+  ],
+  "2026-12-27": [
+   "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+   "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes",
+   "https://huggingface.co/blog/qwen4-harness-adapters",
+   "https://www.youtube.com/shorts/2IMs1v3t7tc",
+   "https://www.youtube.com/shorts/qLA1x2ytak8"
   ]
  },
  "rollup": {
@@ -644,7 +651,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
