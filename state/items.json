@@ -5670,6 +5670,7 @@
   "first_seen": "2026-12-17",
   "kind": "read",
   "published": "2026-12-16",
+  "shown": "2026-12-28",
   "snippet": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use…",
   "source": "google-developers-ai",
   "status": "passed",
@@ -10339,6 +10340,15 @@
   "status": "passed",
   "title": "1.15.55"
  },
+ "https://github.com/crewAIInc/crewAI/releases/tag/1.15.56": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-27",
+  "snippet": "What's Changed Features Add model notes under LLM list items. Add individual settings for models in the LLM object. Bug Fixes Fix project files from replacing NumPy and other libraries during deployment checks. Harden create_model_from_schema against untrusted schemas. Fix SeleniumScrapingTool to send cookies only to its own site. Ensure a planned chat turn retains its tool results and can…",
+  "source": "gh-crewaiinc-crewai",
+  "status": "passed",
+  "title": "1.15.56"
+ },
  "https://github.com/github/github-mcp-server/releases/tag/latest-release": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -11791,6 +11801,15 @@
   "status": "passed",
   "title": "deepagents==0.7.57"
  },
+ "https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.58": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-27",
+  "snippet": "Bug Fixes Upgraded wcmatch in the SDK to address CVE-2026-141598 ( #8840 ). Performance Improvements Deferred SDK imports for OpenAI, Bedrock, and Fireworks prompt-caching middleware ( #8979 ). Dependencies (2 changes) Added bracex >=3.2.3 wcmatch : >=11.0,<12.0 → >=13.0 Full changelog Internal maintainers: Mukil Loganathan (@langchain-infra) , Mason Daugherty (@mdrxy) Released by: Mukil…",
+  "source": "gh-langchain-ai-deepagents",
+  "status": "passed",
+  "title": "deepagents==0.7.58"
+ },
  "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-acp%3D%3D0.0.13": {
   "first_seen": "2026-10-13",
   "kind": "release",
@@ -13148,6 +13167,15 @@
   "source": "gh-langfuse-langfuse",
   "status": "passed",
   "title": "v3.227.1"
+ },
+ "https://github.com/langfuse/langfuse/releases/tag/v3.227.3": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-27",
+  "snippet": "What's Changed fix(storage): retire idle S3 connections on v3 by @sumerman in #20535 chore: update field mapping by @Steffen911 in #22974 fix(release): cut v3 releases through the release GitHub App by @Steffen911 in #22976 Full Changelog : v3.227.1...v3.227.3",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v3.227.3"
  },
  "https://github.com/langfuse/langfuse/releases/tag/v4.100.0": {
   "first_seen": "2026-12-18",
@@ -14611,6 +14639,15 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.44"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.45": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-27",
+  "snippet": "The registry sweep prioritizes repeat checks for missing image tags and can verify healthy sibling tags on Docker Hub and GHCR. Container recommendations remain preview-only. The existing sweep schedule and enforcement rules are unchanged.",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.45"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.5": {
   "first_seen": "2026-10-27",
@@ -17410,6 +17447,14 @@
   "status": "dropped:prerelease",
   "title": "rust-v0.181.0-alpha.28"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.29"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3": {
   "first_seen": "2026-12-23",
   "kind": "release",
@@ -17417,6 +17462,38 @@
   "source": "gh-openai-codex",
   "status": "dropped:prerelease",
   "title": "0.181.0-alpha.3"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.30"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.31"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-27",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.32"
+ },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33": {
+  "first_seen": "2026-12-28",
+  "kind": "release",
+  "published": "2026-12-28",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.33"
  },
  "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4": {
   "first_seen": "2026-12-23",
@@ -23883,6 +23960,7 @@
   "first_seen": "2026-12-18",
   "kind": "read",
   "published": "2026-12-17",
+  "shown": "2026-12-28",
   "snippet": "",
   "source": "huggingface-blog",
   "status": "passed",
@@ -36350,6 +36428,7 @@
   "first_seen": "2026-12-16",
   "kind": "read",
   "published": "2026-12-15",
+  "shown": "2026-12-28",
   "snippet": "Polly LangSmith integration now available everywhere. Debug complex agent traces, write evaluators, compare experiments, and get insights instantly.",
   "source": "langchain-blog",
   "status": "passed",
@@ -36926,6 +37005,7 @@
   "first_seen": "2026-12-18",
   "kind": "watch",
   "published": "2026-12-15",
+  "shown": "2026-12-28",
   "snippet": "",
   "source": "yt-aaif",
   "status": "passed",
@@ -36990,6 +37070,7 @@
   "first_seen": "2026-12-22",
   "kind": "watch",
   "published": "2026-12-07",
+  "shown": "2026-12-28",
   "snippet": "LangChain Academy offers courses and certification programs for agent engineers, and this is a quick guide to finding the right one. The course library follows the agent development lifecycle. Courses on building agents use LangChain's open-source frameworks, including LangGraph and Deep Agents, and courses on taking an agent to production use LangSmith. If you're not sure where to begin, start…",
   "source": "yt-langchain",
   "status": "passed",
