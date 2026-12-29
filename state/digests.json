@@ -529,6 +529,13 @@
    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents",
    "https://www.youtube.com/shorts/484DoByJwS8",
    "https://www.youtube.com/shorts/Cg0-Z08xt1I"
+  ],
+  "2026-12-29": [
+   "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+   "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform",
+   "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+   "https://www.youtube.com/shorts/9CW96_X7LIk",
+   "https://www.youtube.com/shorts/DMhL3UD7x5I"
   ]
  },
  "rollup": {
@@ -628,7 +635,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0

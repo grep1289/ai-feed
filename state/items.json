@@ -158,6 +158,7 @@
   "first_seen": "2026-12-16",
   "kind": "read",
   "published": "2026-12-15",
+  "shown": "2026-12-29",
   "snippet": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
   "source": "github-blog-ai",
   "status": "passed",
@@ -219,6 +220,14 @@
   "source": "github-blog-ai",
   "status": "dropped:keyword",
   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
+ },
+ "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack": {
+  "first_seen": "2026-12-29",
+  "kind": "read",
+  "published": "2026-12-28",
+  "source": "github-blog-ai",
+  "status": "dropped:keyword",
+  "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack"
  },
  "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices": {
   "first_seen": "2026-12-03",
@@ -5985,6 +5994,7 @@
   "first_seen": "2026-12-17",
   "kind": "read",
   "published": "2026-12-16",
+  "shown": "2026-12-29",
   "snippet": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned…",
   "source": "google-developers-ai",
   "status": "passed",
@@ -7777,6 +7787,15 @@
   "status": "passed",
   "title": "arize-phoenix-otel: v0.17.4"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.5": {
+  "first_seen": "2026-12-29",
+  "kind": "release",
+  "published": "2026-12-28",
+  "snippet": "0.17.5 (2026-12-28) Bug Fixes otel: emit file-endpoint credential warning in register and span processors ( #19144 ) ( f0e7077 ) otel: preserve env client headers when register gets api_key ( #19231 ) ( f65a1b4 ) Documentation state the Python 3.11 minimum on installation surfaces ( #19137 ) ( 55b7789 )",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix-otel: v0.17.5"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-sqlean-v0.2.0": {
   "first_seen": "2026-10-13",
   "kind": "release",
@@ -8092,6 +8111,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "arize-phoenix: v23.3.0"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.4.0": {
+  "first_seen": "2026-12-29",
+  "kind": "release",
+  "published": "2026-12-28",
+  "snippet": "23.4.0 (2026-12-28) Features cli: show supported fields and formats in px profile edit ( #19071 ) ( b366d79 ) Bug Fixes cost: update built-in model token prices ( #19140 ) ( 281badc ) cost: update built-in model token prices ( #19197 ) ( 562938e ) cost: update built-in model token prices ( #19207 ) ( 271cfbc ) cost: update built-in model token prices ( #19238 ) ( 43dc583 ) Documentation state the…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix: v23.4.0"
  },
  "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.266": {
   "first_seen": "2026-10-05",
@@ -12737,6 +12765,15 @@
   "status": "passed",
   "title": "langgraph-checkpoint-postgres==3.3.0"
  },
+ "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1": {
+  "first_seen": "2026-12-29",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "Changes since checkpointpostgres==3.3.0 release(checkpoint-postgres): 3.3.1 ( #10353 ) feat(checkpoint-postgres): prune threads that use a DeltaChannel ( #10351 ) release(checkpoint): 4.4.2, langgraph 1.3.6 ( #10290 ) release(checkpoint): 4.4.1 ( #10207 ) release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 ( #10136 ) chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in…",
+  "source": "gh-langchain-ai-langgraph",
+  "status": "passed",
+  "title": "langgraph-checkpoint-postgres==3.3.1"
+ },
  "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.1.1": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14648,6 +14685,33 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.45"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.46": {
+  "first_seen": "2026-12-29",
+  "kind": "release",
+  "published": "2026-12-28",
+  "snippet": "The registry sweep shares supplemental verification capacity across container images, bundles and other packages. Docker Hub availability checks get priority before ownership sampling, and deferred checks can be retried without reusing evidence. Container actions remain preview-only. Provider limits, the eight-hour schedule and existing enforcement rules are unchanged.",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.46"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.47": {
+  "first_seen": "2026-12-29",
+  "kind": "release",
+  "published": "2026-12-28",
+  "snippet": "After a GitHub rename or capitalization change, sign in again and keep using the exact server name already registered. A matching GitHub account or organization ID lets you publish new versions and update status. Use the current GitHub login for new servers. Existing server names, edit permissions, and moderation rules stay unchanged.",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.47"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.48": {
+  "first_seen": "2026-12-29",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "Registry operators can now require an exact GitHub grant alongside an account ID and reserve individual server names for publishing. Existing grants and API behavior stay unchanged by default. Upgrade all writers before enabling these controls.",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.48"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.5": {
   "first_seen": "2026-10-27",
@@ -17495,6 +17559,14 @@
   "status": "dropped:prerelease",
   "title": "0.181.0-alpha.33"
  },
+ "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34": {
+  "first_seen": "2026-12-29",
+  "kind": "release",
+  "published": "2026-12-28",
+  "source": "gh-openai-codex",
+  "status": "dropped:prerelease",
+  "title": "0.181.0-alpha.34"
+ },
  "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4": {
   "first_seen": "2026-12-23",
   "kind": "release",
@@ -18378,6 +18450,15 @@
   "source": "gh-pydantic-pydantic-ai",
   "status": "passed",
   "title": "v2.84.0 (2026-12-22)"
+ },
+ "https://github.com/pydantic/pydantic-ai/releases/tag/v2.85.0": {
+  "first_seen": "2026-12-29",
+  "kind": "release",
+  "published": "2026-12-28",
+  "snippet": "What's Changed 🚀 Features [voice-authority] Add a private excerpt hook to render_relabeled_history_as_data for term-aware cuts by @DouweM in #19388 Add DurableTraits.deferred_replay_patches , asked as the run starts for a capability loaded on demand, including one in a deferred group by @DouweM in #19534 Add RunContext.run_error , so on_deactivate can tell how the run ended by @DouweM in #19545…",
+  "source": "gh-pydantic-pydantic-ai",
+  "status": "passed",
+  "title": "v2.85.0 (2026-12-28)"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.1.2": {
   "first_seen": "2026-10-05",
@@ -34351,6 +34432,14 @@
   "status": "dropped:keyword",
   "title": "When OpenTelemetry context survives a message broker, and when it doesn’t"
  },
+ "https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api": {
+  "first_seen": "2026-12-29",
+  "kind": "read",
+  "published": "2026-12-28",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API"
+ },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -34994,6 +35083,16 @@
   "title": "Cube x LangChain: Building AI experiences with LLMs and the semantic layer",
   "what": "A LangChain blog post on integrating Cube’s semantic layer with LangChain to build conversational AI data experiences and reduce hallucinations",
   "why": "It shows concrete code patterns for plugging Cube’s semantic queries into LangChain chains, enabling developers to create natural‑language interfaces and guardrails for LLMs in their own data platforms"
+ },
+ "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines": {
+  "first_seen": "2026-12-29",
+  "kind": "read",
+  "published": "2026-12-29",
+  "shown": "2026-12-29",
+  "snippet": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines"
  },
  "https://www.langchain.com/blog/customers-factory": {
   "first_seen": "2026-10-05",
@@ -36803,6 +36902,15 @@
   "what": "An article explaining how to integrate Timescale Vector with LangChain for faster similarity search and time‑based RAG.",
   "why": "Engineers can apply the patterns and code snippets to build more efficient vector‑search agents on PostgreSQL in their own projects."
  },
+ "https://www.langchain.com/blog/towards-automating-eval-engineering": {
+  "first_seen": "2026-12-29",
+  "kind": "read",
+  "published": "2026-12-29",
+  "snippet": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces"
+ },
  "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents": {
   "first_seen": "2026-12-07",
   "kind": "read",
@@ -37053,6 +37161,7 @@
   "first_seen": "2026-12-18",
   "kind": "watch",
   "published": "2026-12-14",
+  "shown": "2026-12-29",
   "snippet": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/",
   "source": "yt-aaif",
   "status": "passed",
@@ -37080,6 +37189,7 @@
   "first_seen": "2026-12-27",
   "kind": "watch",
   "published": "2026-12-27",
+  "shown": "2026-12-29",
   "snippet": "Simon Willison (@swillison) puts the turning point in November 2025. What changed with Claude Opus 4.5 from @anthropic-ai and GPT-5.1 from @OpenAI? Full talk from AI Engineer Code Summit https://youtu.be/9RKrSF9d2SE",
   "source": "yt-ai-engineer",
   "status": "passed",
