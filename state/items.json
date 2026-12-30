@@ -318,6 +318,16 @@
   "status": "dropped:keyword",
   "title": "How do you build securely when AI is writing more of the code?"
  },
+ "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong": {
+  "first_seen": "2026-12-30",
+  "kind": "read",
+  "published": "2026-12-29",
+  "shown": "2026-12-30",
+  "snippet": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+  "source": "github-blog-ai",
+  "status": "passed",
+  "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
+ },
  "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure": {
   "first_seen": "2026-12-09",
   "kind": "read",
@@ -6668,6 +6678,16 @@
   "what": "A tutorial on building a game with OpenAI’s Astra framework.",
   "why": "It is primarily a product showcase with limited actionable guidance for building agentic systems."
  },
+ "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better": {
+  "first_seen": "2026-12-30",
+  "kind": "read",
+  "published": "2026-12-29",
+  "shown": "2026-12-30",
+  "snippet": "Create immersive soundscapes with ChatGPT and Codex.",
+  "source": "openai-developer",
+  "status": "passed",
+  "title": "How to make your 3D worlds sound better"
+ },
  "https://developers.openai.com/blog/intro": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -7760,6 +7780,15 @@
   "status": "passed",
   "title": "arize-phoenix-evals: v5.1.2"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-evals-v5.2.0": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "5.2.0 (2026-12-29) Features evals: add score_names to evaluators ( #19120 ) ( 8d8c09a ) Bug Fixes evals: detect f-string templates with format specs and indexing ( #18946 ) ( a0c0d11 ) evals: render template variables the way evaluators expect ( #18945 ) ( a5354bb ) evals: report decision model evaluations as the DECISION annotator kind ( #19059 ) ( 9d85306 ) Documentation state the Python 3.11…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix-evals: v5.2.0"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-otel-v0.17.2": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -8121,6 +8150,15 @@
   "status": "passed",
   "title": "arize-phoenix: v23.4.0"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-v23.5.0": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "23.5.0 (2026-12-29) Features annotations: link project evaluator annotations to their evaluator trace ( #18806 ) ( f404bfa ) playground: first-class OpenRouter support with chat and decision models ( #19121 ) ( 8f2f03f ) Bug Fixes deps: update arize-phoenix-otel to 0.17.5 ( #19246 ) ( 36c3e63 ) evaluators: reject LLM evaluators whose prompt can't answer every output ( #19228 ) ( 0c17989 )…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "arize-phoenix: v23.5.0"
+ },
  "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.266": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -8408,6 +8446,15 @@
   "source": "gh-ukgovernmentbeis-inspect_ai",
   "status": "passed",
   "title": "v0.3.298"
+ },
+ "https://github.com/UKGovernmentBEIS/inspect_ai/releases/tag/0.3.299": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "0.3.299 (2026-12-29) Breaking Changes On a local filesystem, writing a log to a path that is a symbolic link now raises an error where it wrote the linked file before. On Linux and macOS the same applies to logs.json , eval-set.json , .eval-set-id , listing.json and the embedded viewer files. To write to such a path again, remove the link or replace it with a regular file. Writes that this PR…",
+  "source": "gh-ukgovernmentbeis-inspect_ai",
+  "status": "passed",
+  "title": "v0.3.299"
  },
  "https://github.com/a2aproject/A2A/releases/tag/v0.2.1": {
   "first_seen": "2026-10-05",
@@ -8936,6 +8983,14 @@
   "source": "gh-agentgateway-agentgateway",
   "status": "dropped:prerelease",
   "title": "v1.9.0-alpha.1"
+ },
+ "https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0-alpha.2": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "source": "gh-agentgateway-agentgateway",
+  "status": "dropped:prerelease",
+  "title": "v1.9.0-alpha.2"
  },
  "https://github.com/agentsmd/agents.md/commit/0103409d8cd5937b2038b61df7c6d27ec97ce348": {
   "first_seen": "2026-10-05",
@@ -13277,6 +13332,15 @@
   "status": "passed",
   "title": "v4.106.0"
  },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.107.0": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "What's Changed ci(model-price-audit): allow platform.openai.com for OpenAI pricing sources by @hassiebp in #22635 fix(web): jump to the next trace with J and K by @nkabardin in #22916 test(worker): drop misleading compileTemplateString regex error test by @nkabardin in #22950 chore(web): replace tRPC OTel middleware with an in-house span middleware by @niklassemmler in #22859 fix(web): skip the…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.107.0"
+ },
  "https://github.com/langfuse/langfuse/releases/tag/v4.45.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14721,6 +14785,96 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.5"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.50": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "What's Changed Promote registry v1.8.49 with setup checks in preview by @rdimitrov in #2089 Preview endpoint reuse across registry publications and sweeps by @rdimitrov in #2090 Full Changelog : v1.8.49...v1.8.50",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.50"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.51": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "What's Changed Promote registry v1.8.50 with endpoint reuse in preview by @rdimitrov in #2091 Preview repository availability and support opt-in exact endpoint enforcement by @rdimitrov in #2092 Full Changelog : v1.8.50...v1.8.51",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.51"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.52": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "What's Changed Promote registry v1.8.51 with repository checks in preview by @rdimitrov in #2093 Add opt-in moderation for confirmed missing Docker Hub and GHCR tags by @rdimitrov in #2094 Full Changelog : v1.8.51...v1.8.52",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.52"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.53": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "What's Changed Promote registry v1.8.52 with both image moderation rules in preview by @rdimitrov in #2095 Guard sweep decisions against provider outages and flag recoveries by @rdimitrov in #2096 Full Changelog : v1.8.52...v1.8.53",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.53"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.54": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "What's Changed Promote registry v1.8.53 with sweep provider safeguards by @rdimitrov in #2097 Preview local MCP alternatives with verified release metadata and isolated discovery by @rdimitrov in #2098 Full Changelog : v1.8.53...v1.8.54",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.54"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.55": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "What's Changed Promote registry v1.8.54 with local MCP setup checks in preview by @rdimitrov in #2099 Retain sweep evidence across ecosystems within the existing byte budget by @rdimitrov in #2100 Full Changelog : v1.8.54...v1.8.55",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.55"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.56": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "What's Changed Promote registry v1.8.55 with expanded sweep coverage by @rdimitrov in #2101 Share publisher preflight and API checks and refresh sweep pull tokens by @rdimitrov in #2104 Full Changelog : v1.8.55...v1.8.56",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.56"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.57": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "This patch updates package validation in the Registry and improves credential cleanup in the publisher CLI. No database migration or configuration changes are required.",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.57"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.58": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-29",
+  "snippet": "This release updates Registry sign-in compatibility and publisher CLI guidance. Existing DNS and HTTP publisher keys continue to work. For GitHub login, use the final HTTPS registry URL directly. No database migration is required.",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.58"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.59": {
+  "first_seen": "2026-12-30",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "This release updates DNS and HTTP sign-in in mcp-publisher. Hosted Registry users can keep their existing keys and DNS or HTTP records. For self-hosted registries, upgrade all server replicas to v1.8.58 or later and configure MCP_REGISTRY_DOMAIN_AUTH_URL before updating the CLI. Use the final HTTPS base URL directly. Domain sign-in no longer follows redirects. See the authentication guide for…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.59"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.6": {
   "first_seen": "2026-10-28",
@@ -28058,6 +28212,14 @@
   "status": "dropped:keyword",
   "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha"
  },
+ "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput": {
+  "first_seen": "2026-12-30",
+  "kind": "read",
+  "published": "2026-12-29",
+  "source": "kubernetes-blog",
+  "status": "dropped:keyword",
+  "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations"
+ },
  "https://martinfowler.com/articles/2026-dont-like-llms.html": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -34440,6 +34602,15 @@
   "status": "dropped:keyword",
   "title": "Policy as code for multi-tenant AI inference with Kyverno and the Gateway API"
  },
+ "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails": {
+  "first_seen": "2026-12-30",
+  "kind": "read",
+  "published": "2026-12-29",
+  "snippet": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
+  "source": "cncf-blog",
+  "status": "passed",
+  "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails"
+ },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
   "kind": "read",
@@ -35237,6 +35408,16 @@
   "title": "Eden AI x LangChain: Harnessing LLMs, Embeddings, and AI",
   "what": "Eden AI's new LangChain integration for unified AI tool access.",
   "why": "It is a product announcement with no technical depth for implementation."
+ },
+ "https://www.langchain.com/blog/engineering-leaders-roi": {
+  "first_seen": "2026-12-30",
+  "kind": "read",
+  "published": "2026-12-29",
+  "shown": "2026-12-30",
+  "snippet": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+  "source": "langchain-blog",
+  "status": "passed",
+  "title": "5 Questions Engineering Leaders Should Ask to Drive ROI"
  },
  "https://www.langchain.com/blog/evaluating-openwiki-with-wikibench": {
   "first_seen": "2026-10-05",
@@ -37104,6 +37285,7 @@
   "first_seen": "2026-12-18",
   "kind": "watch",
   "published": "2026-12-13",
+  "shown": "2026-12-30",
   "snippet": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/ #agenticaifoundation",
   "source": "yt-aaif",
   "status": "passed",
@@ -37543,6 +37725,7 @@
   "first_seen": "2026-12-25",
   "kind": "watch",
   "published": "2026-12-24",
+  "shown": "2026-12-30",
   "snippet": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive website. On Plus, Pro, and eligible Business plans, you get about 3× the included…",
   "source": "yt-openai",
   "status": "passed",

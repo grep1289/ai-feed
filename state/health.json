@@ -9,10 +9,10 @@
  },
  {
   "error": null,
-  "fetched": 43,
+  "fetched": 44,
   "id": "openai-developer",
   "name": "OpenAI Developer Blog",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -60,7 +60,7 @@
   "fetched": 98,
   "id": "langchain-blog",
   "name": "LangChain Blog",
-  "new": 2,
+  "new": 1,
   "ok": true
  },
  {
@@ -84,7 +84,7 @@
   "fetched": 50,
   "id": "kubernetes-blog",
   "name": "Kubernetes Blog",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -104,52 +104,52 @@
   "ok": true
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-aaif",
   "name": "Agentic AI Foundation",
   "new": 0,
-  "ok": true
+  "ok": false
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-cncf",
   "name": "CNCF",
   "new": 0,
-  "ok": true
+  "ok": false
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-anthropic",
   "name": "Anthropic",
   "new": 0,
-  "ok": true
+  "ok": false
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-langchain",
   "name": "LangChain",
   "new": 0,
-  "ok": true
+  "ok": false
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-openai",
   "name": "OpenAI",
   "new": 0,
-  "ok": true
+  "ok": false
  },
  {
-  "error": null,
-  "fetched": 15,
+  "error": "HTTP 503",
+  "fetched": 0,
   "id": "yt-ai-engineer",
   "name": "AI Engineer",
   "new": 0,
-  "ok": true
+  "ok": false
  },
  {
   "error": null,
@@ -180,7 +180,7 @@
   "fetched": 10,
   "id": "gh-modelcontextprotocol-registry",
   "name": "modelcontextprotocol/registry",
-  "new": 3,
+  "new": 10,
   "ok": true
  },
  {
@@ -204,7 +204,7 @@
   "fetched": 10,
   "id": "gh-agentgateway-agentgateway",
   "name": "agentgateway/agentgateway",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -244,7 +244,7 @@
   "fetched": 10,
   "id": "gh-openai-codex",
   "name": "openai/codex",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -252,7 +252,7 @@
   "fetched": 10,
   "id": "gh-langchain-ai-langgraph",
   "name": "langchain-ai/langgraph",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -292,7 +292,7 @@
   "fetched": 10,
   "id": "gh-pydantic-pydantic-ai",
   "name": "pydantic/pydantic-ai",
-  "new": 1,
+  "new": 0,
   "ok": true
  },
  {
@@ -364,7 +364,7 @@
   "fetched": 10,
   "id": "gh-langfuse-langfuse",
   "name": "langfuse/langfuse",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {
@@ -388,7 +388,7 @@
   "fetched": 10,
   "id": "gh-ukgovernmentbeis-inspect_ai",
   "name": "UKGovernmentBEIS/inspect_ai",
-  "new": 0,
+  "new": 1,
   "ok": true
  },
  {

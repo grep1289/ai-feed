@@ -536,6 +536,13 @@
    "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
    "https://www.youtube.com/shorts/9CW96_X7LIk",
    "https://www.youtube.com/shorts/DMhL3UD7x5I"
+  ],
+  "2026-12-30": [
+   "https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better",
+   "https://www.langchain.com/blog/engineering-leaders-roi",
+   "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+   "https://www.youtube.com/shorts/3JV_8rx8d2A",
+   "https://www.youtube.com/watch?v=0R96QvzoPfI"
   ]
  },
  "rollup": {
@@ -635,7 +642,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
