@@ -146,6 +146,16 @@
   "status": "passed",
   "title": "Copilot Fusion: #1 among coding agents, at one-third the cost"
  },
+ "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": {
+  "first_seen": "2026-12-31",
+  "kind": "read",
+  "published": "2026-12-30",
+  "shown": "2026-12-31",
+  "snippet": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+  "source": "github-blog-ai",
+  "status": "passed",
+  "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026"
+ },
  "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing": {
   "first_seen": "2026-12-10",
   "kind": "read",
@@ -7318,6 +7328,15 @@
   "status": "passed",
   "title": "@arizeai/phoenix-cli@1.27.0"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-cli%401.29.0": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "Minor Changes b366d79 : px profile edit now opens the editor with every supported profile field, set to null when the profile doesn't set it, and prints what each field is for before opening the editor. A profile made with a bare px profile create <name> no longer opens as {} . Fields left null are unset on save. OAuth tokens from px auth login are no longer shown in the editor and are kept on…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-cli@1.29.0"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%407.15.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -7446,6 +7465,15 @@
   "status": "passed",
   "title": "@arizeai/phoenix-client@8.1.0"
  },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-client%408.3.0": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "Minor Changes 9e6eb96 : Render MUSTACHE prompts with the mustache library so they match the Phoenix server. Dotted names such as {{ input.query }} now read nested values, so pass { input: { query: \"hello\" } } instead of a flat { \"input.query\": \"hello\" } key. Sections, inverted sections, and comments now render, a value that contains {{...}} is no longer rendered as a template, and partials render…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-client@8.3.0"
+ },
  "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-config%400.5.1": {
   "first_seen": "2026-10-22",
   "kind": "release",
@@ -7463,6 +7491,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "@arizeai/phoenix-config@0.5.2"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.10.0": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "Minor Changes 9d85306 : Report decision-model classifications with the DECISION evaluation kind. A ClassificationEvaluator backed by a decision model ( isDecisionModel ) previously inherited kind: \"LLM\" , so its annotations logged to Phoenix as annotatorKind: \"LLM\" , indistinguishable from an LLM judge. The kind is now derived from the judge type at construction — \"DECISION\" for a decision model,…",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-evals@2.10.0"
  },
  "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-evals%402.7.0": {
   "first_seen": "2026-10-22",
@@ -7609,6 +7646,15 @@
   "source": "gh-arize-ai-phoenix",
   "status": "passed",
   "title": "@arizeai/phoenix-otel@3.1.1"
+ },
+ "https://github.com/Arize-ai/phoenix/releases/tag/%40arizeai%2Fphoenix-otel%403.1.3": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "Patch Changes 52596b1 : Raise the @arizeai/openinference-vercel dependency floor to 3.3.8.",
+  "source": "gh-arize-ai-phoenix",
+  "status": "passed",
+  "title": "@arizeai/phoenix-otel@3.1.3"
  },
  "https://github.com/Arize-ai/phoenix/releases/tag/arize-phoenix-client-v3.6.0": {
   "first_seen": "2026-10-30",
@@ -8975,6 +9021,15 @@
   "source": "gh-agentgateway-agentgateway",
   "status": "passed",
   "title": "v1.8.1"
+ },
+ "https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "🎉 Welcome to the 1.9.0 release of the agentgateway project! Before we get into the release notes I wanted to start off with a personal note. 2026 has been an exciting (and somewhat crazy) year for the industry, but especially so for Agentgateway. In just this last year, we have grown from a niche project into a thriving open source community. I'm incredibly proud of what we've built together and…",
+  "source": "gh-agentgateway-agentgateway",
+  "status": "passed",
+  "title": "v1.9.0"
  },
  "https://github.com/agentgateway/agentgateway/releases/tag/v1.9.0-alpha.1": {
   "first_seen": "2026-12-19",
@@ -11086,6 +11141,15 @@
   "source": "gh-kagent-dev-kagent",
   "status": "passed",
   "title": "v0.10.7"
+ },
+ "https://github.com/kagent-dev/kagent/releases/tag/v0.10.8": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "What's Changed Bug Fixes fix(deps): fix v0.10.7 image CVEs on release/v0.10.x by @foxj77 in #3864 Other Changes fix(python): keep request headers out of stored session state on release/v0.10.x by @shashankram in #3990 fix(deps): resolve image CVEs on release/v0.10.x by @danielle-mustillo in #4167 Full Changelog : v0.10.7...v0.10.8",
+  "source": "gh-kagent-dev-kagent",
+  "status": "passed",
+  "title": "v0.10.8"
  },
  "https://github.com/kagent-dev/kagent/releases/tag/v1.0.0": {
   "first_seen": "2026-11-10",
@@ -14884,6 +14948,42 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.6"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.60": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "The Registry can now check declared package versions against OSV every 30 minutes. Signed OSV-only reports use the existing moderation policy and rate limits while preserving the comprehensive sweep’s evidence and approval history. Self-hosted operators can opt in after upgrading and applying migration 034. See the deployment guide . The publisher also improves guidance for waiting for npm…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.60"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.61": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "Missing image references now go to manual review when MCPB bundles are the only verified alternatives. Image removal requires another verified package or a successful hosted MCP handshake. The registry checks this again before applying an edit. Existing rule settings and schedules are unchanged. This release also includes bounded Cargo response handling, improved cleanup of publication probes and…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.61"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.62": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "Optional website, repository and hosted MCP checks now share a 300 ms budget when publishing. For the full five-second advisory window, use online validation. Required security checks retain their existing deadlines. Both scheduled sweep workloads now request protection from node scale-down. Operators can use the new probe timings and alert rules to spot publishing delays, database connection…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.62"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.63": {
+  "first_seen": "2026-12-31",
+  "kind": "release",
+  "published": "2026-12-30",
+  "snippet": "Version history on both /v0 and /v0.1 now returns at most 100 versions per request, newest publication first. This limits the work needed for a single read of a long history. Client action required for complete histories. Follow metadata.nextCursor until it is absent. URL-encode the cursor and keep the same server name and include_deleted setting. metadata.count covers the current page. For the…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.63"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.7": {
   "first_seen": "2026-10-31",
@@ -34606,10 +34706,19 @@
   "first_seen": "2026-12-30",
   "kind": "read",
   "published": "2026-12-29",
+  "shown": "2026-12-31",
   "snippet": "Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that’s fine....",
   "source": "cncf-blog",
   "status": "passed",
   "title": "Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails"
+ },
+ "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub": {
+  "first_seen": "2026-12-31",
+  "kind": "read",
+  "published": "2026-12-30",
+  "source": "cncf-blog",
+  "status": "dropped:keyword",
+  "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub"
  },
  "https://www.langchain.com/blog/access-control-updates-for-langsmith": {
   "first_seen": "2026-10-05",
@@ -37087,6 +37196,7 @@
   "first_seen": "2026-12-29",
   "kind": "read",
   "published": "2026-12-29",
+  "shown": "2026-12-31",
   "snippet": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
   "source": "langchain-blog",
   "status": "passed",
@@ -37390,6 +37500,7 @@
   "first_seen": "2026-12-25",
   "kind": "watch",
   "published": "2026-12-23",
+  "shown": "2026-12-31",
   "snippet": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169 jurisdictions. 🎬 Descript brought video editing to ChatGPT via MCP. Your turn.…",
   "source": "yt-openai",
   "status": "passed",
@@ -37484,6 +37595,7 @@
   "first_seen": "2026-12-18",
   "kind": "watch",
   "published": "2026-12-12",
+  "shown": "2026-12-31",
   "snippet": "Join us at AGNTCon + MCPCon NA 2027, the premier event for people building, operating, researching, or supporting agent systems. Where developers, architects, and AI practitioners come together to explore the latest in agentic AI, tool protocols, and production-ready MCP architectures. Learn more here: https://events.linuxfoundation.org/agntcon-mcpcon-north-america/",
   "source": "yt-aaif",
   "status": "passed",

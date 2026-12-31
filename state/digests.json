@@ -543,6 +543,13 @@
    "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
    "https://www.youtube.com/shorts/3JV_8rx8d2A",
    "https://www.youtube.com/watch?v=0R96QvzoPfI"
+  ],
+  "2026-12-31": [
+   "https://www.langchain.com/blog/towards-automating-eval-engineering",
+   "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+   "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails",
+   "https://www.youtube.com/shorts/gboSk6VDdxU",
+   "https://www.youtube.com/shorts/HW7Z91FmVYU"
   ]
  },
  "rollup": {
@@ -642,7 +649,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
