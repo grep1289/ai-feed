@@ -13405,6 +13405,15 @@
   "status": "passed",
   "title": "v4.107.0"
  },
+ "https://github.com/langfuse/langfuse/releases/tag/v4.108.0": {
+  "first_seen": "2027-01-01",
+  "kind": "release",
+  "published": "2026-12-31",
+  "snippet": "What's Changed fix(rbac): let Application API keys make traces public by @marksalpeter in #23054 chore(deps): bump Compose ClickHouse to 26.3.87.14 by @nimarb in #23061 fix(shared): join scores_agg on trace_id and observation_id in events row selection by @IcodeHZShreyashGZ in #23016 chore(deps): bump @grpc/grpc-js to 1.14.6 by @langfuse-pr-automation[bot] in #23065 feat(sessions): show per-turn…",
+  "source": "gh-langfuse-langfuse",
+  "status": "passed",
+  "title": "v4.108.0"
+ },
  "https://github.com/langfuse/langfuse/releases/tag/v4.45.0": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -14984,6 +14993,24 @@
   "source": "gh-modelcontextprotocol-registry",
   "status": "passed",
   "title": "v1.8.63"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.64": {
+  "first_seen": "2027-01-01",
+  "kind": "release",
+  "published": "2026-12-31",
+  "snippet": "Optional hosted MCP and website checks now share request limits across registry replicas. Publishing and authenticated online validation use the same limits. The comprehensive sweep also limits requests to a single destination across hostnames and stops on throttling. Administrators can use tools/admin/moderation.py oauth-preview to review protected hosted alternatives. The report cannot…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.64"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.65": {
+  "first_seen": "2027-01-01",
+  "kind": "release",
+  "published": "2027-01-01",
+  "snippet": "Website setup checks now separate code examples from neighboring prose and table cells. Troubleshooting text such as “npx is missing” no longer flags the npm package is . Explicit package commands and version pins remain detectable. The /v0/servers and /v0.1/servers endpoints return HTTP 400 for search terms containing malformed UTF-8 or NUL bytes before querying PostgreSQL. Existing…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.65"
  },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.7": {
   "first_seen": "2026-10-31",
@@ -18858,6 +18885,15 @@
   "status": "passed",
   "title": "harness-cli/v0.7.2"
  },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli%2Fv0.7.3": {
+  "first_seen": "2027-01-01",
+  "kind": "release",
+  "published": "2026-12-31",
+  "snippet": "harness-cli/v0.7.3 Auto-drafted from commits in harness-cli/v0.7.2..harness-cli/v0.7.3 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bidi): support ElevenLabs Realtime through OpenAIRealtimeModel ( #7594 ) ( ccc1de4 ) feat(python): add namespace option to Cedar…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-cli/v0.7.3"
+ },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.1.2": {
   "first_seen": "2026-10-05",
   "kind": "release",
@@ -18965,6 +19001,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "harness-python/v0.8.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-python%2Fv0.9.0": {
+  "first_seen": "2027-01-01",
+  "kind": "release",
+  "published": "2026-12-31",
+  "snippet": "harness-python/v0.9.0 Auto-drafted from commits in harness-python/v0.8.0..harness-python/v0.9.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bidi): support ElevenLabs Realtime through OpenAIRealtimeModel ( #7594 ) ( ccc1de4 ) feat(python): add namespace option to Cedar…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-python/v0.9.0"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/harness-rust%2Fv0.1.0": {
   "first_seen": "2026-12-01",
@@ -19082,6 +19127,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "harness-typescript/v0.8.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/harness-typescript%2Fv0.9.0": {
+  "first_seen": "2027-01-01",
+  "kind": "release",
+  "published": "2026-12-31",
+  "snippet": "harness-typescript/v0.9.0 Auto-drafted from commits in harness-typescript/v0.8.0..harness-typescript/v0.9.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bidi): support ElevenLabs Realtime through OpenAIRealtimeModel ( #7594 ) ( ccc1de4 ) feat(python): add namespace…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "harness-typescript/v0.9.0"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/mcp%2Fv0.3.0": {
   "first_seen": "2026-10-05",
@@ -19271,6 +19325,15 @@
   "source": "gh-strands-agents-sdk-python",
   "status": "passed",
   "title": "python/v1.71.0"
+ },
+ "https://github.com/strands-agents/harness-sdk/releases/tag/python%2Fv1.72.0": {
+  "first_seen": "2027-01-01",
+  "kind": "release",
+  "published": "2026-12-31",
+  "snippet": "python/v1.72.0 Auto-drafted from commits in python/v1.71.0..python/v1.72.0 , grouped by conventional-commit type. Edit on the release page after publish if you want a polished writeup; the canonical release notes live on the website. 🚀 Features feat(bidi): support ElevenLabs Realtime through OpenAIRealtimeModel ( #7594 ) ( ccc1de4 ) feat(python): add namespace option to Cedar authorization (…",
+  "source": "gh-strands-agents-sdk-python",
+  "status": "passed",
+  "title": "python/v1.72.0"
  },
  "https://github.com/strands-agents/harness-sdk/releases/tag/rust%2Fv0.1.0": {
   "first_seen": "2026-12-01",
@@ -20240,6 +20303,16 @@
   "source": "huggingface-blog",
   "status": "passed",
   "title": "How to build and maintain an agentic evaluation"
+ },
+ "https://huggingface.co/blog/agentic-resource-discovery": {
+  "first_seen": "2027-01-01",
+  "kind": "read",
+  "published": "2026-12-30",
+  "shown": "2027-01-01",
+  "snippet": "",
+  "source": "huggingface-blog",
+  "status": "passed",
+  "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data"
  },
  "https://huggingface.co/blog/agentic-resource-discovery-launch": {
   "first_seen": "2026-10-05",
@@ -28319,6 +28392,14 @@
   "source": "kubernetes-blog",
   "status": "dropped:keyword",
   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations"
+ },
+ "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions": {
+  "first_seen": "2027-01-01",
+  "kind": "read",
+  "published": "2026-12-31",
+  "source": "kubernetes-blog",
+  "status": "dropped:keyword",
+  "title": "Kubernetes v1.38: Reporting Node Drain Progress"
  },
  "https://martinfowler.com/articles/2026-dont-like-llms.html": {
   "first_seen": "2026-10-05",
@@ -37178,6 +37259,7 @@
   "minutes": 10,
   "published": "2026-08-26",
   "score": 13,
+  "shown": "2027-01-01",
   "snippet": "Build faster AI apps with Timescale Vector for LangChain. Get 243% faster similarity search, time-based RAG, and PostgreSQL simplicity. Free 90-day trial.",
   "source": "langchain-blog",
   "status": "passed",
@@ -44737,6 +44819,16 @@
   "title": "Why We Deleted Our MCP Server and Rebuilt It — Abhi Arya, Reducto",
   "what": "Reducto engineer explains why they rebuilt their MCP server and shares lessons on building agent-first software.",
   "why": "The reader can apply the three approach frameworks and design choices to better structure agent interactions and cost responsibilities in their own projects."
+ },
+ "https://www.youtube.com/watch?v=jL8TOX4IxLQ": {
+  "first_seen": "2027-01-01",
+  "kind": "watch",
+  "published": "2026-12-30",
+  "shown": "2027-01-01",
+  "snippet": "You can now prototype and preview iPhone apps from your iPhone. On desktop or mobile, describe your iOS app idea in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go. No Xcode setup required. Previews support iPhone and iPad app development. On ChatGPT Plus, Pro, or Business plans, select a cloud environment in Codex and start building.",
+  "source": "yt-openai",
+  "status": "passed",
+  "title": "Preview iOS apps in Codex Cloud"
  },
  "https://www.youtube.com/watch?v=jLJGfYAe09o": {
   "first_seen": "2026-11-13",

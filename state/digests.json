@@ -550,6 +550,11 @@
    "https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails",
    "https://www.youtube.com/shorts/gboSk6VDdxU",
    "https://www.youtube.com/shorts/HW7Z91FmVYU"
+  ],
+  "2027-01-01": [
+   "https://www.langchain.com/blog/timescale-vector-x-langchain-making-postgresql-a-better-vector-database-for-ai-applications",
+   "https://huggingface.co/blog/agentic-resource-discovery",
+   "https://www.youtube.com/watch?v=jL8TOX4IxLQ"
   ]
  },
  "rollup": {
@@ -649,7 +654,7 @@
  },
  "scoring": {
   "calls": 3,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "error": "model HTTP 401",
   "failed": 3,
   "rejected": 0
