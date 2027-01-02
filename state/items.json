@@ -15012,6 +15012,42 @@
   "status": "passed",
   "title": "v1.8.65"
  },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.66": {
+  "first_seen": "2027-01-02",
+  "kind": "release",
+  "published": "2027-01-01",
+  "snippet": "The registry now previews possible migrations between GitHub repositories and replacement listings under the same namespace. Administrators can review the exact versions and a suggested deprecation message after two qualifying sweeps. Repository transfers and conflicting identities are flagged for security review. Authenticated online validation can show advisory notices for existing versions of…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.66"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.67": {
+  "first_seen": "2027-01-02",
+  "kind": "release",
+  "published": "2027-01-01",
+  "snippet": "Repository previews now distinguish verified GitHub username changes from possible ownership transfers. When the repository name stays the same, the registry checks the GitHub account ID against a verified namespace binding or previous direct observations of the owner and repository IDs. Namespace comparisons ignore case. Verified renames produce a publisher advisory during authenticated online…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.67"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.68": {
+  "first_seen": "2027-01-02",
+  "kind": "release",
+  "published": "2027-01-01",
+  "snippet": "The registry now retains all distinct publisher notices from the bounded sweep samples. Publishers who appeared late in a large report could previously miss warnings after the first 100 notices. Authenticated online validation continues to show up to five warnings for the same server while affected versions are active and unchanged. This change takes effect as new comprehensive reports arrive.…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.68"
+ },
+ "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.69": {
+  "first_seen": "2027-01-02",
+  "kind": "release",
+  "published": "2027-01-01",
+  "snippet": "Registry operators can preview a temporary hold when a GitHub-hosted MCPB bundle is the only installation option and both the download and repository repeatedly return 404 during widespread download failures. The preview requires healthy controls, two matching comprehensive sweeps and a current listing check. It uses the existing request budget and creates no automatic actions or publisher…",
+  "source": "gh-modelcontextprotocol-registry",
+  "status": "passed",
+  "title": "v1.8.69"
+ },
  "https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.7": {
   "first_seen": "2026-10-31",
   "kind": "release",
@@ -37300,6 +37336,7 @@
   "minutes": 20,
   "published": "2026-08-26",
   "score": 13,
+  "shown": "2027-01-02",
   "snippet": "Learn how to fine-tune and evaluate LLMs with LangSmith for dataset management. Complete guide covers LLaMA2 and GPT-3.5 fine-tuning with practical examples.",
   "source": "langchain-blog",
   "status": "passed",
@@ -40911,6 +40948,7 @@
   "first_seen": "2026-12-23",
   "kind": "watch",
   "published": "2026-12-22",
+  "shown": "2027-01-02",
   "snippet": "Andoni Tsougarakis, Head of GTM Strategy at Hebbia, shares how his team tests AI agents that help deal teams work across financial filings, credit agreements, and data rooms. On the financial analysis tasks Hebbia tested, GPT-6.3 Astra reached the same answers in about five steps, compared with nine for earlier OpenAI models. Read the full story:…",
   "source": "yt-openai",
   "status": "passed",
